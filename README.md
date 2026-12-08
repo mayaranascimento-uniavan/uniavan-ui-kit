@@ -11,11 +11,23 @@ Como montar uma página nova nas duas versões visuais, com exemplos que abrem d
 | Ícones | Flaticon UIcons Regular Rounded 2.6.0 | Font Awesome (arquivos locais) |
 | Referência completa | `design-system.html` e `DESIGN-SYSTEM-NUCLEOS.md`, no projeto das páginas dos núcleos | projeto `uniavan-project` (`src/ds/assets`) |
 
+## Atenção: finalidade e uso
+
+Este repositório destina-se à equipe de desenvolvimento de conteúdo, para padronizar e criar materiais conforme a identidade e a qualidade da empresa.
+
+**Não apliquem as recomendações de forma automática.** Criem o conteúdo, executem os testes e obtenham 100% de aprovação antes de publicar ou implantar o material, em qualquer meio.
+
+Antes de qualquer alteração, leiam o [AGENTS.md](AGENTS.md), os [relatórios](relatorios/README.md) e os [erros conhecidos](sitemap/ERROS.md).
+
 ## Hub de modelos
 
 - [index.html](index.html): um modelo de referência de cada frente.
 - [mapa.html](mapa.html): todos os links reunidos.
-- [sitemap/](sitemap/README.md): a mesma lista em tabela e em `sitemap.xml`.
+- [sitemap/](sitemap/README.md): a mesma lista em tabela e em `sitemap.xml`, e os [erros conhecidos](sitemap/ERROS.md).
+
+No hub, o botão **Copiar para o agente** copia o título do modelo, o link de referência e a indicação das regras.
+
+Para mudar os links ou os modelos do hub, edite `sitemap/modelos.json` e rode `node ferramentas/gerar-sitemap.mjs`. Não edite à mão `mapa.html`, `comum/hub-dados.js`, `sitemap/README.md` nem `sitemap.xml`.
 
 ## Obrigatório em toda página
 
@@ -124,6 +136,12 @@ São testadas `index.html`, `mapa.html` e todas as páginas de `nucleo/` e `cont
 | `ferramentas/auditar-contraste.mjs` | cálculo de contraste WCAG |
 | `ferramentas/rodar.mjs` | bateria de testes |
 | `conteudo/assets/` | cópia de CSS, fontes, scripts e logos (as logos servem às duas versões) |
+| `index.html`, `comum/hub.*` | hub de modelos |
+| `mapa.html`, `comum/mapa.js` | mapa de links com busca |
+| `sitemap/` | lista de links, `sitemap.xml` e erros conhecidos |
+| `relatorios/` | um relatório por alteração ou inconsistência |
+| `nucleo/design-system.html` | cópia do Design System dos Núcleos (componentes e ícones) |
+| `ferramentas/gerar-sitemap.mjs` | gera o mapa, o sitemap e os dados do hub |
 | `nucleo/assets/` | cópia do CSS, do script e das imagens da versão núcleo |
 | [AGENTS.md](AGENTS.md) | regras para agentes de IA |
 

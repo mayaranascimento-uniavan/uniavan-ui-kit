@@ -2,6 +2,23 @@
 
 Vale para qualquer agente (Claude Code, OpenCode, Hermes, Codex, Cursor, Gemini CLI e outros). Leia este arquivo e o [README.md](README.md) antes de gerar ou alterar uma página.
 
+## Atenção: leia antes de alterar qualquer coisa
+
+Este repositório destina-se à equipe de desenvolvimento de conteúdo, para padronizar e criar materiais conforme a identidade e a qualidade da empresa.
+
+**Não aplique as recomendações de forma automática.** Crie o conteúdo, execute os testes e obtenha 100% de aprovação antes de publicar ou implantar o material, em qualquer meio. Publicação inclui site, WordPress, servidor, repositório público, e-mail e impressão.
+
+Antes de qualquer alteração, leia `relatorios/` e `sitemap/ERROS.md` e diga ao usuário o que afeta o pedido.
+
+## Relatório obrigatório
+
+Sempre que alterar o projeto, adicionar arquivos ou identificar uma inconsistência nos dados apresentados, crie um arquivo em `relatorios/` (mesmo que não corrija nada).
+
+- Nome: `AAAA-MM-DD-assunto.md`, sem acentos nem espaços.
+- Conteúdo: o que foi pedido; o que mudou (arquivos); inconsistências encontradas; testes executados e resultado; o que falta aprovar.
+- Não registre nomes de pessoas, dados pessoais, senhas ou chaves.
+- Não apague relatórios anteriores.
+
 ## O que é este repositório
 
 Padrões de página da Uniavan em duas versões, cada uma com um exemplo que abre direto no navegador, sem build.

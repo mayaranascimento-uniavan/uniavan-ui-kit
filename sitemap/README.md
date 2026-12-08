@@ -2,6 +2,8 @@
 
 Todos os links por frente. A versão navegável é [mapa.html](../mapa.html) e a versão para buscadores é [sitemap.xml](sitemap.xml).
 
+Erros e inconsistências conhecidos: [ERROS.md](ERROS.md).
+
 Para mudar a lista, edite [modelos.json](modelos.json) e rode `node ferramentas/gerar-sitemap.mjs`.
 
 ## Uniavan Academy

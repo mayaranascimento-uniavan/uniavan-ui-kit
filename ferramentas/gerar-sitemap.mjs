@@ -15,7 +15,7 @@ await grava(
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${grupos.flatMap((g) => g.itens).map((i) => `  <url><loc>${esc(i.url)}</loc></url>`).join("\n")}\n</urlset>\n`,
 );
 
-const md = ["# Sitemap", "", "Todos os links por frente. A versão navegável é [mapa.html](../mapa.html) e a versão para buscadores é [sitemap.xml](sitemap.xml).", "", "Para mudar a lista, edite [modelos.json](modelos.json) e rode `node ferramentas/gerar-sitemap.mjs`.", ""];
+const md = ["# Sitemap", "", "Todos os links por frente. A versão navegável é [mapa.html](../mapa.html) e a versão para buscadores é [sitemap.xml](sitemap.xml).", "", "Erros e inconsistências conhecidos: [ERROS.md](ERROS.md).", "", "Para mudar a lista, edite [modelos.json](modelos.json) e rode `node ferramentas/gerar-sitemap.mjs`.", ""];
 for (const g of grupos) {
   md.push(`## ${g.nome}`, "", "| Página | Publicada em |", "| --- | --- |", ...g.itens.map((i) => `| ${i.nome.replace(/\|/g, "-")} | <${i.url}> |`), "");
 }
