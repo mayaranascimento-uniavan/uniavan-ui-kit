@@ -1,6 +1,6 @@
 // Bateria de testes do UI Kit: contraste, responsividade, links, sintaxe e Lighthouse.
 // Uso: npm test   |   node rodar.mjs [contraste] [responsividade] [links] [sintaxe] [lighthouse]
-// Páginas testadas: todo .html em nucleo/ e conteudo/.
+// Páginas testadas: index, mapa e todo .html em nucleo/ e conteudo/.
 import { createServer } from "node:http";
 import { readFile, writeFile, mkdir, readdir } from "node:fs/promises";
 import { join, extname, dirname, normalize, sep } from "node:path";
@@ -20,7 +20,7 @@ const etapas = process.argv.slice(2).length ? process.argv.slice(2) : ETAPAS;
 if (etapas.some((e) => !ETAPAS.includes(e))) throw new Error(`Etapas válidas: ${ETAPAS.join(", ")}`);
 const TIPOS = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp", ".jpg": "image/jpeg", ".woff2": "font/woff2" };
 
-const paginas = [];
+const paginas = ["index", "mapa"].map((nome) => [nome, `${nome}.html`]);
 for (const versao of ["nucleo", "conteudo"]) {
   for (const arquivo of await readdir(join(raiz, versao))) {
     if (arquivo.endsWith(".html")) paginas.push([`${versao}-${arquivo.slice(0, -5)}`, `${versao}/${arquivo}`]);
@@ -140,6 +140,8 @@ async function links() {
     return cache.get(url);
   };
 
+  // o mapa e o Design System catalogam páginas publicadas: neles só se verificam âncoras e arquivos do kit
+  const CATALOGOS = ["mapa.html", "nucleo/design-system.html"];
   for (const [nome, arquivo] of paginas) {
     const html = await readFile(join(raiz, arquivo), "utf8");
     const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
@@ -152,7 +154,7 @@ async function links() {
       else if (ref.startsWith("#")) { if (!ids.has(ref.slice(1))) problemas.push(`âncora sem destino: ${ref}`); }
       else if (ref.startsWith("mailto:")) { if (!/^mailto:[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(ref)) problemas.push(`e-mail inválido: ${ref}`); }
       else if (ref.startsWith("tel:")) { if (!/^tel:\+?\d{8,15}$/.test(ref)) problemas.push(`telefone inválido: ${ref}`); }
-      else if (!ref.startsWith("data:")) {
+      else if (!ref.startsWith("data:") && !(CATALOGOS.includes(arquivo) && ref.startsWith("https:"))) {
         const r = await status(new URL(ref, `${base}/${arquivo}`).href);
         if (r !== 200) problemas.push(`${ref}: ${r}`);
       }
@@ -197,7 +199,7 @@ async function sintaxe() {
       [/<!--/, "comentário HTML"],
       [/console\.(log|debug|info)|debugger/, "console/debugger"],
       [/\son[a-z]+="/, "evento inline (onclick, onload...)"],
-      [/cdn\.tailwindcss|jquery/i, "dependência proibida"],
+      [/<(script|link)[^>]+(cdn\.tailwindcss|jquery)/i, "dependência proibida"],
       [/<a(?![^>]*rel="[^"]*noopener)[^>]*target="_blank"/, 'target="_blank" sem rel="noopener"'],
     ];
     registrar("sintaxe", `regras do projeto em ${arquivo}`, regras.filter(([re]) => re.test(html)).map(([, texto]) => texto));

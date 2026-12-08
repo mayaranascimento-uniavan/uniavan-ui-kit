@@ -1,0 +1,821 @@
+{
+  "grupos": [
+    {
+      "id": "academy",
+      "nome": "Uniavan Academy",
+      "itens": [
+        {
+          "nome": "Design System das trilhas",
+          "url": "https://conteudo.uniavan.edu.br/ds/uniavanacademy/"
+        },
+        {
+          "nome": "Gestão e Orientação do Trabalho de Conclusão de Curso (TCC)",
+          "url": "https://conteudo.uniavan.edu.br/trilha-tcc/"
+        },
+        {
+          "nome": "Formação de Coordenadores de Curso",
+          "url": "https://conteudo.uniavan.edu.br/formacao-coordenadores/"
+        },
+        {
+          "nome": "Modelo de Oferta EAD e Semipresencial",
+          "url": "https://conteudo.uniavan.edu.br/modelo-de-oferta/"
+        },
+        {
+          "nome": "Gestão de Atividades Complementares, Convalidação e Estágio",
+          "url": "https://conteudo.uniavan.edu.br/atividades-convalidacao-estagio/"
+        },
+        {
+          "nome": "Gestão Estratégica do Currículo por Competências",
+          "url": "https://conteudo.uniavan.edu.br/gestao-estrategica-curriculo/"
+        },
+        {
+          "nome": "Marco Regulatório da Educação a Distância",
+          "url": "https://conteudo.uniavan.edu.br/modelo-regulatorio/"
+        },
+        {
+          "nome": "Aulas Síncronas, Notas e Frequências",
+          "url": "https://conteudo.uniavan.edu.br/notas-frequencias/"
+        },
+        {
+          "nome": "Atividades Práticas e Avaliações",
+          "url": "https://conteudo.uniavan.edu.br/avaliacoes/"
+        },
+        {
+          "nome": "Disciplina de Excelência",
+          "url": "https://conteudo.uniavan.edu.br/disciplina-excelencia"
+        },
+        {
+          "nome": "Gestão de Estágio Obrigatório",
+          "url": "https://conteudo.uniavan.edu.br/gestao-estagio-obrigatorio"
+        },
+        {
+          "nome": "O Papel do Regente e do Mediador",
+          "url": "https://conteudo.uniavan.edu.br/regente-mediador/"
+        },
+        {
+          "nome": "UNIMESTRE e EPS",
+          "url": "https://conteudo.uniavan.edu.br/sistema-ava/"
+        },
+        {
+          "nome": "Fundamentos, Sistemas e Rotinas da Pós-Graduação",
+          "url": "https://conteudo.uniavan.edu.br/trilha-fundamentos-pos-graduacao/"
+        },
+        {
+          "nome": "Abertura de Turmas da Pós-Graduação",
+          "url": "https://conteudo.uniavan.edu.br/trilha-abertura-turmas-pos-graduacao/"
+        },
+        {
+          "nome": "Operação e Acompanhamento Acadêmico",
+          "url": "https://conteudo.uniavan.edu.br/trilha-operacao-acompanhamento-academico/"
+        },
+        {
+          "nome": "Gestão Documental da Pós-Graduação",
+          "url": "https://conteudo.uniavan.edu.br/trilha-gestao-documental-pos-graduacao/"
+        },
+        {
+          "nome": "Ajustes Acadêmicos e Históricos",
+          "url": "https://conteudo.uniavan.edu.br/trilha-ajustes-academicos-historicos/"
+        },
+        {
+          "nome": "Certificação, Atas e Encerramento",
+          "url": "https://conteudo.uniavan.edu.br/trilha-certificacao-atas-encerramento/"
+        },
+        {
+          "nome": "Ajuste de Matrícula",
+          "url": "https://conteudo.uniavan.edu.br/trilha-ajuste-matricula/index.html"
+        },
+        {
+          "nome": "Trilha Financeiro Acadêmico",
+          "url": "https://conteudo.uniavan.edu.br/trilha_aprendizagem_financeiro/index.html"
+        },
+        {
+          "nome": "Conferência e Processamento de Documentos dos Alunos",
+          "url": "https://conteudo.uniavan.edu.br/trilha-arquivo/index.html"
+        },
+        {
+          "nome": "Bolsas, Financiamentos e Descontos",
+          "url": "https://conteudo.uniavan.edu.br/bolsas-financiamentos/index.html"
+        },
+        {
+          "nome": "Matrícula de Transferência Externa",
+          "url": "https://conteudo.uniavan.edu.br/trilha-transferencia-externa/index.html"
+        },
+        {
+          "nome": "Trilha de Rematrícula",
+          "url": "https://conteudo.uniavan.edu.br/trilha-de-rematricula/index.html"
+        }
+      ],
+      "exemplos": [
+        {
+          "nome": "Uniavan Academy",
+          "sub": "Trilhas de aprendizagem",
+          "url": "https://conteudo.uniavan.edu.br/trilha-tcc/"
+        }
+      ]
+    },
+    {
+      "id": "nucleos",
+      "nome": "Núcleos",
+      "itens": [
+        {
+          "nome": "Núcleos (início)",
+          "url": "https://uniavan.edu.br/nucleos/"
+        },
+        {
+          "nome": "NATEP",
+          "url": "https://uniavan.edu.br/natep/"
+        },
+        {
+          "nome": "NAIA",
+          "url": "https://uniavan.edu.br/naia/"
+        },
+        {
+          "nome": "NAP",
+          "url": "https://uniavan.edu.br/nap/"
+        },
+        {
+          "nome": "NPC",
+          "url": "https://uniavan.edu.br/npc/"
+        },
+        {
+          "nome": "NEEP",
+          "url": "https://uniavan.edu.br/neep/"
+        },
+        {
+          "nome": "NEXT",
+          "url": "https://uniavan.edu.br/next/"
+        },
+        {
+          "nome": "Comitê de Ética em Pesquisa",
+          "url": "https://uniavan.edu.br/comite-de-etica-em-pesquisa/"
+        },
+        {
+          "nome": "CEUA",
+          "url": "https://uniavan.edu.br/ceua/"
+        }
+      ],
+      "exemplos": [
+        {
+          "nome": "Páginas do site",
+          "sub": "Núcleos",
+          "url": "nucleo/design-system.html#comp-hub"
+        }
+      ]
+    },
+    {
+      "id": "cadernos",
+      "nome": "Cadernos Pedagógicos",
+      "itens": [
+        {
+          "nome": "Administração da Produção · EPS",
+          "url": "https://conteudo.uniavan.edu.br/ADMPR/index.html"
+        },
+        {
+          "nome": "Administração e Gestão de UAN · EPS",
+          "url": "https://conteudo.uniavan.edu.br/ADMGN/index.html"
+        },
+        {
+          "nome": "Administração Estratégica - Business Games · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/admbg/index.html"
+        },
+        {
+          "nome": "Administração Financeira · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/278/index.html"
+        },
+        {
+          "nome": "Algoritmos I · EPS",
+          "url": "https://conteudo.uniavan.edu.br/ALGO1/index-unii.html"
+        },
+        {
+          "nome": "Alimentos Funcionais, Nutracêuticos e Nutrigenômica · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1352/index.html"
+        },
+        {
+          "nome": "Alimentos Funcionais, Nutracêuticos e Nutrigenômica · EPS",
+          "url": "https://conteudo.uniavan.edu.br/AFN/index.html"
+        },
+        {
+          "nome": "Arquitetura de Interiores · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/ARQDI/index.html"
+        },
+        {
+          "nome": "Arquitetura em Projetos Complementares · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/AEPC/index.html"
+        },
+        {
+          "nome": "Arquitetura em Projetos Complementares · EPS",
+          "url": "https://conteudo.uniavan.edu.br/ARQPC/index.html"
+        },
+        {
+          "nome": "Arquitetura Sustentável e Eficiência Energética · EPS",
+          "url": "https://conteudo.uniavan.edu.br/ARQSE/index.html"
+        },
+        {
+          "nome": "Auditoria e Segurança de Sistemas · EPS",
+          "url": "https://conteudo.uniavan.edu.br/AUDIS/index.html"
+        },
+        {
+          "nome": "Automação Industrial · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/AI/index.html"
+        },
+        {
+          "nome": "Automação Industrial · EPS",
+          "url": "https://conteudo.uniavan.edu.br/105/index.html"
+        },
+        {
+          "nome": "Avaliação Educacional · EPS",
+          "url": "https://conteudo.uniavan.edu.br/AVE/index.html"
+        },
+        {
+          "nome": "Bacteriologia Clínica · EPS",
+          "url": "https://conteudo.uniavan.edu.br/BCLIN/index.html"
+        },
+        {
+          "nome": "Bioestatística e Epidemiologia · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/EPID/index.html"
+        },
+        {
+          "nome": "Biologia Humana · EPS",
+          "url": "https://conteudo.uniavan.edu.br/BIOHU/index.html"
+        },
+        {
+          "nome": "Biomedicina Aplicada à Estética (Prática) · EPS",
+          "url": "https://conteudo.uniavan.edu.br/BAEST/index.html"
+        },
+        {
+          "nome": "Biomedicina Aplicada à Estética l · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1121/index.html"
+        },
+        {
+          "nome": "Bioquímica Básica · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/NUT/index.html"
+        },
+        {
+          "nome": "Bioquímica Clínica · EPS",
+          "url": "https://conteudo.uniavan.edu.br/BIOQC/index.html"
+        },
+        {
+          "nome": "Building Information Modeling (BIM) · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1177/index.html"
+        },
+        {
+          "nome": "Circuitos Elétricos · EPS",
+          "url": "https://conteudo.uniavan.edu.br/CIREL/index.html"
+        },
+        {
+          "nome": "Citopatologia Geral e Clínica · EPS",
+          "url": "https://conteudo.uniavan.edu.br/CGCLI/index.html"
+        },
+        {
+          "nome": "Ciência do Ambiente · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/CIA/index.html"
+        },
+        {
+          "nome": "Compatibilização de Projetos · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/CDP/index.html"
+        },
+        {
+          "nome": "Competências Socioemocionais · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/COS-ADM/index.html"
+        },
+        {
+          "nome": "Concreto Armado I · EPS",
+          "url": "https://conteudo.uniavan.edu.br/COAR1/index.html"
+        },
+        {
+          "nome": "Concreto Armado II · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/ENGC/index.html"
+        },
+        {
+          "nome": "Conforto Lumínico e Acústico · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/COLAC/index.html"
+        },
+        {
+          "nome": "Contabilidade Internacional · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/CINTE/index.html"
+        },
+        {
+          "nome": "Controladoria · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/CLT/index.html"
+        },
+        {
+          "nome": "Controladoria · EPS",
+          "url": "https://conteudo.uniavan.edu.br/279/index.html"
+        },
+        {
+          "nome": "Corporate Resource Management (CRM) · EPS",
+          "url": "https://conteudo.uniavan.edu.br/1052/index.html"
+        },
+        {
+          "nome": "Cultura Bíblica: Livros Históricos e Poéticos · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/TEO_CHP/index.html"
+        },
+        {
+          "nome": "Desenho de Projetos Auxiliado por Computador · EPS",
+          "url": "https://conteudo.uniavan.edu.br/DPAUX/index-univ.html"
+        },
+        {
+          "nome": "Detalhamento Arquitetônico e Urbanístico · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/DAEU/index.html"
+        },
+        {
+          "nome": "Dietoterapia I · EPS",
+          "url": "https://conteudo.uniavan.edu.br/DIET1/index.html"
+        },
+        {
+          "nome": "Dietoterapia II · EPS",
+          "url": "https://conteudo.uniavan.edu.br/DIET2/index.html"
+        },
+        {
+          "nome": "Dificuldades na Aprendizagem · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/DA/index.html"
+        },
+        {
+          "nome": "Dificuldades na Aprendizagem · EPS",
+          "url": "https://conteudo.uniavan.edu.br/DIF21/index.html"
+        },
+        {
+          "nome": "Direito Digital · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1320/index.html"
+        },
+        {
+          "nome": "Direito Financeiro · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/DIRFIN/index.html"
+        },
+        {
+          "nome": "Direitos Humanos · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/332/index.html"
+        },
+        {
+          "nome": "Economia e Desenvolvimento · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/ECOFIN/index.html"
+        },
+        {
+          "nome": "Economia · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1187/index.html"
+        },
+        {
+          "nome": "Educação Alimentar e Nutricional e Promoção de Saúde no SUS · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/EANP/index.html"
+        },
+        {
+          "nome": "Educação Ambiental e Sustentabilidade · Autoestudo (CAERO_1207)",
+          "url": "https://conteudo.uniavan.edu.br/CAERO_1207/index.html"
+        },
+        {
+          "nome": "Educação Ambiental e Sustentabilidade · Autoestudo (EME)",
+          "url": "https://conteudo.uniavan.edu.br/EME/index.html"
+        },
+        {
+          "nome": "Educação Cristã: Discipulado e Formação de Líderes · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/EFL/index.html"
+        },
+        {
+          "nome": "Educação e sua Interface com a Terapia Ocupacional · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1684/index.html"
+        },
+        {
+          "nome": "Elaboração e Gestão de Projetos Educativos · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/EGP01/index.html"
+        },
+        {
+          "nome": "Eletromagnetismo · EPS",
+          "url": "https://conteudo.uniavan.edu.br/122/index.html"
+        },
+        {
+          "nome": "Eletrônica Digital · EPS",
+          "url": "https://conteudo.uniavan.edu.br/ELEDI/index.html"
+        },
+        {
+          "nome": "Empreendedorismo, Inovação e Criatividade · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/EIC/index.html"
+        },
+        {
+          "nome": "Engenharia de Software · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/EDS/index.html"
+        },
+        {
+          "nome": "Engenharia Econômica · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/ENGECO/index.html"
+        },
+        {
+          "nome": "Estudos Ambientais e Planejamento Urbano e Regional II · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/EAPUR/index.html"
+        },
+        {
+          "nome": "Estudos Ambientais e Planejamento Urbano e Regional II · EPS",
+          "url": "https://conteudo.uniavan.edu.br/1178/index.html"
+        },
+        {
+          "nome": "Estudos Ambientais e Planejamento Urbano e Regional III · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1188/index.html"
+        },
+        {
+          "nome": "Estética Aplicada: Pré e Pós Intervenções Médicas · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/ESAPO/index.html"
+        },
+        {
+          "nome": "Estética e História das Artes · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1163/index.html"
+        },
+        {
+          "nome": "Farmacologia II · EPS",
+          "url": "https://conteudo.uniavan.edu.br/1116/index.html"
+        },
+        {
+          "nome": "Fatores Humanos e Psicologia Aplicada à Aviação · EPS",
+          "url": "https://conteudo.uniavan.edu.br/FAHUM/index.html"
+        },
+        {
+          "nome": "Filosofia da Educação · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/FILEDU/index.html"
+        },
+        {
+          "nome": "Filosofia Geral e do Direito · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/FGD/index.html"
+        },
+        {
+          "nome": "Filosofia, Ética, Direitos Humanos e Cidadania · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/FEDH/index.html"
+        },
+        {
+          "nome": "Fundamentos e Vivências em Fisioterapia · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/FEVF/index.html"
+        },
+        {
+          "nome": "Gerenciamento de Empresas Ligadas à Aviação e Desenvolvimento Pessoal em Aviação Civil · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/GELADPAC/index.html"
+        },
+        {
+          "nome": "Gerenciamento de Empresas Ligadas à Aviação e Desenvolvimento Pessoal em Aviação Civil · EPS",
+          "url": "https://conteudo.uniavan.edu.br/GEAVA/index.html"
+        },
+        {
+          "nome": "Gestão de Pessoas e Equipes · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/GEPES/index.html"
+        },
+        {
+          "nome": "Gestão de Projetos · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/GEPRO/index.html"
+        },
+        {
+          "nome": "Gestão Financeira e Orçamentária · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/GEFIN/index.html"
+        },
+        {
+          "nome": "Gestão Laboratorial: Controle de Qualidade, Instrumentação, Equipamentos e Tecnologias · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1108/index.html"
+        },
+        {
+          "nome": "Hemoterapia e Banco de Sangue · EPS",
+          "url": "https://conteudo.uniavan.edu.br/HBSAN/index.html"
+        },
+        {
+          "nome": "Hermenêutica e Argumentação Jurídica · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/HEAJ/index.html"
+        },
+        {
+          "nome": "Histologia Aplicada · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1097/index.html"
+        },
+        {
+          "nome": "História e Legislação da Educação Brasileira · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/HLB/index.html"
+        },
+        {
+          "nome": "História e Teoria da Contabilidade · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/HTCT/index.html"
+        },
+        {
+          "nome": "Homilética e Hermenêutica · EPS",
+          "url": "https://conteudo.uniavan.edu.br/HH/index.html"
+        },
+        {
+          "nome": "Imunologia Clínica · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/FARM/index.html"
+        },
+        {
+          "nome": "Inglês Técnico · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/INGB42/index.html"
+        },
+        {
+          "nome": "Inspeções e Serviços de Manutenção de Aeronaves · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1048/index.html"
+        },
+        {
+          "nome": "Instalações Elétricas e Preventivo de Incêndio · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/IEPIN/index.html"
+        },
+        {
+          "nome": "Intervenções da terapia ocupacional da saúde do adulto · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1665/index.html"
+        },
+        {
+          "nome": "Intervenções da Terapia Ocupacional na Infância e Adolescência · EPS",
+          "url": "https://conteudo.uniavan.edu.br/1663/index.html"
+        },
+        {
+          "nome": "Intervenções da terapia ocupacional na saúde mental e reabilitação psicossocial · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1666/index.html"
+        },
+        {
+          "nome": "Introdução ao Antigo e Novo Testamento · EPS",
+          "url": "https://conteudo.uniavan.edu.br/IAT/index.html"
+        },
+        {
+          "nome": "Introdução à Ciência Atuarial · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/INTAT/index-univ.html"
+        },
+        {
+          "nome": "Legislação Social, Trabalhista e Previdência · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/LETPV/index.html"
+        },
+        {
+          "nome": "Legislação Trabalhista e Relações Sindicais · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/LTRS/index.html"
+        },
+        {
+          "nome": "Libras · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/468/index.html"
+        },
+        {
+          "nome": "Liderança e Competitividade · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/LDCC/index.html"
+        },
+        {
+          "nome": "Liderança e Competitividade · EPS",
+          "url": "https://conteudo.uniavan.edu.br/LICOM/index.html"
+        },
+        {
+          "nome": "Marketing de Serviços e E-Commerce · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/MSE/index.html"
+        },
+        {
+          "nome": "Matemática Básica e Financeira · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/MBF/index.html"
+        },
+        {
+          "nome": "Materiais de Construção Civil · EPS",
+          "url": "https://conteudo.uniavan.edu.br/56/index.html"
+        },
+        {
+          "nome": "Metodologia da Pesquisa Científica · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/88/index.html"
+        },
+        {
+          "nome": "Micologia Geral e Clínica · EPS",
+          "url": "https://conteudo.uniavan.edu.br/1117/index.html"
+        },
+        {
+          "nome": "Microbiologia, Imunologia e Parasitologia · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/MPI/index.html"
+        },
+        {
+          "nome": "Modalidades da Educação · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/EFEME/index.html"
+        },
+        {
+          "nome": "Máquinas Elétricas · EPS",
+          "url": "https://conteudo.uniavan.edu.br/MAQEL/index.html"
+        },
+        {
+          "nome": "Navegação via GPS: PBN - RNAV - RNP Training · EPS",
+          "url": "https://conteudo.uniavan.edu.br/NGPS/index.html"
+        },
+        {
+          "nome": "Negociação e Processo Decisório · EPS",
+          "url": "https://conteudo.uniavan.edu.br/NDECI/index.html"
+        },
+        {
+          "nome": "Nivelamento de Comunicação e Produção Textual · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/2245/index.html"
+        },
+        {
+          "nome": "Nivelamento de Informática · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/NDI/index.html"
+        },
+        {
+          "nome": "Nivelamento de Língua Inglesa I · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/2247/index.html"
+        },
+        {
+          "nome": "Nivelamento de Matemática · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/2248/index.html"
+        },
+        {
+          "nome": "Nutrição da Criança e do Adolescente · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1341/index.html"
+        },
+        {
+          "nome": "Nutrição do Adulto e do Idoso · EPS",
+          "url": "https://conteudo.uniavan.edu.br/NAIDO/index.html"
+        },
+        {
+          "nome": "Nutrição em Atividades Físicas e Desportivas · EPS",
+          "url": "https://conteudo.uniavan.edu.br/NAFID/index.html"
+        },
+        {
+          "nome": "Nutrição Esportiva · EPS",
+          "url": "https://conteudo.uniavan.edu.br/NUESP/index.html"
+        },
+        {
+          "nome": "Paisagismo · EPS",
+          "url": "https://conteudo.uniavan.edu.br/PAISA/index.html"
+        },
+        {
+          "nome": "Parasitologia Geral e Clínica · EPS",
+          "url": "https://conteudo.uniavan.edu.br/PGCLI/index.html"
+        },
+        {
+          "nome": "Patologia · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/PATOL/index.html"
+        },
+        {
+          "nome": "Pentateuco · EPS",
+          "url": "https://conteudo.uniavan.edu.br/PET/index.html"
+        },
+        {
+          "nome": "Políticas Públicas de Saúde e Educação Ambiental · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1094/index.html"
+        },
+        {
+          "nome": "Políticas Públicas, Saúde Global e Sustentabilidade · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/PPSGS/index.html"
+        },
+        {
+          "nome": "Prevenção de Acidentes Aeronáuticos e Segurança da Aviação Civil · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1044/index.html"
+        },
+        {
+          "nome": "Probabilidade e Estatística · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/PBEST/index.html"
+        },
+        {
+          "nome": "Profetas Maiores e Menores · EPS",
+          "url": "https://conteudo.uniavan.edu.br/PRM/index.html"
+        },
+        {
+          "nome": "Projeto de Arquitetura III · EPS",
+          "url": "https://conteudo.uniavan.edu.br/PARQ3/index.html"
+        },
+        {
+          "nome": "Projeto de Arquitetura IV · EPS",
+          "url": "https://conteudo.uniavan.edu.br/PARQ4/index.html"
+        },
+        {
+          "nome": "Projeto de Arquitetura V · EPS",
+          "url": "https://conteudo.uniavan.edu.br/PARQ5/index.html"
+        },
+        {
+          "nome": "Projetos e Gestão na Qualidade na Aviação · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/PGDQA/index.html"
+        },
+        {
+          "nome": "Projetos e Gestão na Qualidade na Aviação · EPS",
+          "url": "https://conteudo.uniavan.edu.br/PGQUA/index.html"
+        },
+        {
+          "nome": "Proteção de Sistemas Elétricos · EPS",
+          "url": "https://conteudo.uniavan.edu.br/PSELE/index.html"
+        },
+        {
+          "nome": "Psicologia do Desenvolvimento Humano · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/PDH/index.html"
+        },
+        {
+          "nome": "Psicologia Organizacional · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1210/index.html"
+        },
+        {
+          "nome": "Recursos Manuais Diferenciados e SPA Urbanos · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1270/index.html"
+        },
+        {
+          "nome": "Recursos Terapêuticos I · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1660/index.html"
+        },
+        {
+          "nome": "Recursos Terapêuticos II · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/TO_1667/index.html"
+        },
+        {
+          "nome": "Redes de Computadores · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/RDC/index.html"
+        },
+        {
+          "nome": "Responsabilidade Civil e Mitigação de Riscos na Aviação Civil · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/RCMRAC/index.html"
+        },
+        {
+          "nome": "Responsabilidade Civil e Mitigação de Riscos na Aviação Civil · EPS",
+          "url": "https://conteudo.uniavan.edu.br/RCIVIL/index.html"
+        },
+        {
+          "nome": "Saúde Mental e Atenção Psicossocial · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1662/index.html"
+        },
+        {
+          "nome": "Semiologia em Terapia Ocupacional · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1661/index.html"
+        },
+        {
+          "nome": "Sistema de Gerenciamento de Segurança Operacional (SGSO) · EPS",
+          "url": "https://conteudo.uniavan.edu.br/1049/index.html"
+        },
+        {
+          "nome": "Sistemas Computacionais · EPS",
+          "url": "https://conteudo.uniavan.edu.br/1322/index.html"
+        },
+        {
+          "nome": "Sociologia, Estudos Antropológicos e Relações Étnico-Raciais · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/SEARE/index.html"
+        },
+        {
+          "nome": "Tecnologia Assistiva I · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/TO_1664/index.html"
+        },
+        {
+          "nome": "Teologia Sistemática: Cristologia, Antropologia e Hamartiologia · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/TEOL_TS/index.html"
+        },
+        {
+          "nome": "Teoria e História da Arquitetura, Urbanismo e Paisagismo · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1176/index.html"
+        },
+        {
+          "nome": "Terapia Ocupacional Social · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1668/index.html"
+        },
+        {
+          "nome": "Toxicologia Geral e Forense · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/TXGFO/index.html"
+        },
+        {
+          "nome": "Treinamento Esportivo · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/TRESP/index.html"
+        },
+        {
+          "nome": "Tricologia Capilar · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/1267/index.html"
+        },
+        {
+          "nome": "Técnica Dietética II · EPS",
+          "url": "https://conteudo.uniavan.edu.br/TECD2/index.html"
+        },
+        {
+          "nome": "Técnicas de Predição para Análises de Dados · EPS",
+          "url": "https://conteudo.uniavan.edu.br/2116/index.html"
+        },
+        {
+          "nome": "Técnicas Retrospectivas e Patrimônio · Autoestudo",
+          "url": "https://conteudo.uniavan.edu.br/TERPA/index.html"
+        },
+        {
+          "nome": "Urinálise e Fluídos Corporais · EPS",
+          "url": "https://conteudo.uniavan.edu.br/UFCOR/index.html"
+        }
+      ],
+      "exemplos": [
+        {
+          "nome": "Cadernos pedagógicos - Autoestudo",
+          "tag": "2026",
+          "url": "https://conteudo.uniavan.edu.br/admbg/index.html"
+        },
+        {
+          "nome": "Cadernos pedagógicos",
+          "tag": "2026",
+          "url": "https://conteudo.uniavan.edu.br/COS-ADM/index.html#topico1"
+        }
+      ]
+    },
+    {
+      "id": "ead",
+      "nome": "Equipe Multidisciplinar EAD",
+      "itens": [
+        {
+          "nome": "Início do site",
+          "url": "https://conteudo.uniavan.edu.br/"
+        },
+        {
+          "nome": "Publicações",
+          "url": "https://conteudo.uniavan.edu.br/publicacoes/"
+        },
+        {
+          "nome": "Manual do Conteudista",
+          "url": "https://conteudo.uniavan.edu.br/manual-conteudista/"
+        },
+        {
+          "nome": "Estrutura da equipe",
+          "url": "https://conteudo.uniavan.edu.br/estrutura/"
+        }
+      ],
+      "exemplos": [
+        {
+          "nome": "Modelo de Publicações",
+          "sub": "Equipe Multidisciplinar EAD",
+          "url": "https://conteudo.uniavan.edu.br/publicacoes/como-o-analytics-e-o-novo-design-system-elevaram-a-qualidade-dos-nossos-cadernos-digitais/"
+        }
+      ]
+    }
+  ]
+}

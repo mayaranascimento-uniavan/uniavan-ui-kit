@@ -24,6 +24,10 @@ Se o pedido não disser a versão, pergunte. Não misture componentes das duas n
 
 A bateria (`cd ferramentas && npm test`) só roda depois que o usuário aprovar o visual da página. Se algo falhar, corrija e rode de novo; não reduza metas nem remova verificações para passar.
 
+## Ícones
+
+Na versão núcleo, use só o Flaticon UIcons Regular Rounded 2.6.0 (`fi fi-rr-*`), conforme a seção "Ícones" de [nucleo/design-system.html](nucleo/design-system.html#icones). Os componentes e seus códigos estão na mesma página; use `nucleo/exemplo.html` como base para copiar. Ícones são decorativos (`aria-hidden="true"`) e nunca substituem texto. A versão conteúdo usa o Font Awesome de `conteudo/assets/`, que contém apenas os ícones já usados no site.
+
 ## Obrigatório
 
 - Logo da Uniavan no cabeçalho e no rodapé (`alt="Uniavan"`, 120 × 49 px, sem distorcer nem recolorir).

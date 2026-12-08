@@ -24,7 +24,9 @@
 .gp-header a:focus-visible,.gp-footer a:focus-visible{outline:3px solid var(--gp-focus);outline-offset:2px}
 
 /* Ajustes de contraste (AAA) sobre os CSS originais */
-.gp-nucleo .unv-nucleos{--unv-primary:#005c29;--unv-subtle:#4b5563}
+.gp-nucleo .unv-nucleos{--unv-primary:#005c29;--unv-muted:#374151;--unv-subtle:#374151}
+.gp-nucleo .unv-nucleos .ds-callout--warning .ds-callout__text{color:#78350f}
+.gp-nucleo .unv-nucleos .ds-code__copy{min-height:44px}
 body.gp-conteudo{--ua-gold-warning:#f6e184;--text-muted-l:#454545;--ua-green-btn:#1d5c1b}
 
 /* Layout da versão conteúdo (o header acima não usa <nav> para não herdar o menu fixo do inicio.css) */
@@ -43,4 +45,18 @@ body.gp-conteudo [class*="ua-consent"] button{min-height:44px}
 .gp-card h3{color:var(--title-l);margin-bottom:8px}
 .gp-btn:focus-visible,.gp-sec a:focus-visible{outline:3px solid #39027c;outline-offset:2px}
 .gp-hero .gp-btn:focus-visible{outline-color:#f6e184}
+/* Mapa de links (mapa.html): estrutura do modelo de núcleo + busca e cartões */
+.gp-mapa{margin:0}
+.gp-mapa [hidden]{display:none!important}
+.mapa-busca{margin-bottom:16px}
+.mapa-busca label{display:block;margin-bottom:8px;font-weight:700;color:#004d25}
+.mapa-busca input{box-sizing:border-box;width:100%;min-height:52px;padding:0 20px;border:2px solid #005c29;border-radius:9999px;background:#fff;color:#1f2933;font:inherit}
+.mapa-busca p{margin:8px 0 0;min-height:1.5em;color:#4b5563}
+.gp-mapa .unv-nucleos .mapa-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px;list-style:none;margin:0;padding:0}
+.gp-mapa .unv-nucleos .mapa-lista li{margin:0;padding:0}
+.gp-mapa .unv-nucleos .mapa-lista a{box-sizing:border-box;display:block;height:100%;min-height:44px;padding:12px 16px;border:1px solid #e2e8e5;border-radius:12px;background:#f5f7f6;color:#005c29;font-weight:700;text-decoration:none}
+.gp-mapa .unv-nucleos .mapa-lista a:hover{text-decoration:underline}
+.gp-mapa .unv-nucleos .mapa-lista span{display:block;color:#4b5563;font-size:.8125rem;font-weight:400;overflow-wrap:anywhere}
+.mapa-busca input:focus-visible,.gp-mapa .unv-nucleos .mapa-lista a:focus-visible{outline:3px solid #005c29;outline-offset:2px}
+
 @media print{.gp-header,.gp-skip{display:none}.gp-footer{background:#fff;color:#000}.gp-footer a{color:#000}}

@@ -4,12 +4,18 @@ Como montar uma página nova nas duas versões visuais, com exemplos que abrem d
 
 | | Núcleo | Conteúdo |
 | --- | --- | --- |
-| Exemplo | [nucleo/exemplo.html](nucleo/exemplo.html) | [conteudo/exemplo.html](conteudo/exemplo.html) |
+| Exemplo | [nucleo/exemplo.html](nucleo/exemplo.html) (base para copiar) e [nucleo/design-system.html](nucleo/design-system.html) (referência) | [conteudo/exemplo.html](conteudo/exemplo.html) |
 | Para | páginas institucionais dos núcleos (WordPress/Elementor) | site estático da Equipe Multidisciplinar EAD |
 | Cor de marca | verde | roxo, com verde nos botões |
 | Fontes | Pacaembu/Onest (títulos), Roboto (texto) | Pacaembu (títulos), Montserrat (texto) |
 | Ícones | Flaticon UIcons Regular Rounded 2.6.0 | Font Awesome (arquivos locais) |
 | Referência completa | `design-system.html` e `DESIGN-SYSTEM-NUCLEOS.md`, no projeto das páginas dos núcleos | projeto `uniavan-project` (`src/ds/assets`) |
+
+## Hub de modelos
+
+- [index.html](index.html): um modelo de referência de cada frente.
+- [mapa.html](mapa.html): todos os links reunidos.
+- [sitemap/](sitemap/README.md): a mesma lista em tabela e em `sitemap.xml`.
 
 ## Obrigatório em toda página
 
@@ -43,7 +49,9 @@ Alguns valores são mais escuros que os originais para chegar a AAA. A troca é 
 | Token | Original | Neste guia |
 | --- | --- | --- |
 | `--unv-primary` | `#0b7a36` | `#005c29` |
-| `--unv-subtle` | `#6b7280` | `#4b5563` |
+| `--unv-subtle` | `#6b7280` | `#374151` |
+| `--unv-muted` | `#4b5563` | `#374151` |
+| texto do aviso de atenção | `#92400e` | `#78350f` |
 | `--text-muted-l` | `#666666` | `#454545` |
 | `--ua-green-btn` | `#2b7f28` | `#1d5c1b` |
 | `--ua-gold-warning` | `#f6e1849e` (semitransparente) | `#f6e184` |
@@ -102,11 +110,11 @@ npm test      # bateria completa
 | --- | --- | --- |
 | Contraste | `npm run contraste` | pares da paleta e texto renderizado (390 e 1280 px) em 7:1 ou mais |
 | Responsividade | `npm run responsividade` | sem rolagem horizontal de 320 a 1440 px e em zoom 200%; botões e links de cabeçalho e rodapé com 44 px; sem erro de script ou arquivo ausente |
-| Links | `npm run links` | âncoras com destino; arquivos e endereços externos (páginas e documentos .md) em HTTP 200; e-mail e telefone bem formados. Precisa de internet |
+| Links | `npm run links` | âncoras com destino; arquivos e endereços externos (páginas e documentos .md) em HTTP 200, menos os links catalogados em `mapa.html` e no Design System; e-mail e telefone bem formados. Precisa de internet |
 | Sintaxe | `npm run sintaxe` | html-validate, stylelint, ESLint e `node --check` sem erro; sem evento inline, `console`, comentário HTML, Tailwind CDN ou jQuery |
 | Lighthouse | `npm run lighthouse` | 90 ou mais em desempenho, acessibilidade, boas práticas e SEO, no celular e no computador (mediana de 3) |
 
-São testadas todas as páginas `.html` de `nucleo/` e `conteudo/`. O relatório e os prints ficam em `ferramentas/relatorios/` (não versionados). Texto sobre imagem não é medido automaticamente: confira os prints.
+São testadas `index.html`, `mapa.html` e todas as páginas de `nucleo/` e `conteudo/`. O relatório e os prints ficam em `ferramentas/relatorios/` (não versionados). Texto sobre imagem não é medido automaticamente: confira os prints.
 
 ## Arquivos
 

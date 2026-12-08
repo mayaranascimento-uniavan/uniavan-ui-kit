@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hub de modelos | Uniavan UI Kit</title>
+<meta name="description" content="Um modelo de referência de cada frente de páginas da Uniavan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
+<link rel="stylesheet" href="comum/hub.css">
+<script src="comum/hub-dados.js" defer></script>
+<script src="comum/hub.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#visualizacao">Ir para a visualização</a>
+<div class="fundo" id="fundo" hidden></div>
+<aside class="menu" id="menu" aria-label="Modelos">
+  <div class="menu-topo">
+    <a href="https://uniavan.edu.br/"><img src="conteudo/assets/img/logo-uniavan-branco.webp" alt="Uniavan" width="120" height="49"></a>
+    <button type="button" class="so-gaveta" id="fechar"><i class="fi fi-rr-cross-small" aria-hidden="true"></i>Fechar</button>
+  </div>
+  <div class="menu-lista">
+    <nav aria-label="Modelos de referência"><ul id="modelos"></ul></nav>
+    <p><a class="mestre" href="mapa.html"><i class="fi fi-rr-link" aria-hidden="true"></i>Ver todos os links</a></p>
+    <noscript><p>Ative o JavaScript para trocar de modelo.</p></noscript>
+  </div>
+  <footer class="menu-rodape">
+    <p><a href="https://uniavan.edu.br/politica-de-cookies/">Política de cookies</a></p>
+    <p><a href="https://uniavan.edu.br/politica-de-privacidade/">Política de privacidade</a></p>
+    <p>Todos os direitos reservados à Sociedade Avantis de Ensino e Escola de Aviação Civil S.A.</p>
+    <p>Razão social: SOCIEDADE AVANTIS DE ENSINO E ESCOLA DE AVIACAO CIVIL S.A. · CNPJ: 04.204.407/0001-91</p>
+  </footer>
+</aside>
+<div class="area" id="area">
+  <header class="barra">
+    <button type="button" class="botao so-gaveta" id="abrir" aria-expanded="false" aria-controls="menu"><i class="fi fi-rr-menu-burger" aria-hidden="true"></i>Menu</button>
+    <div class="atual">
+      <h1 id="titulo">Modelos de página</h1>
+      <p id="endereco"></p>
+    </div>
+    <div class="telas" role="group" aria-label="Tamanho da tela">
+      <button type="button" data-tela="" aria-pressed="true"><i class="fi fi-rr-computer" aria-hidden="true"></i>Computador</button>
+      <button type="button" data-tela="tablet" aria-pressed="false"><i class="fi fi-rr-tablet" aria-hidden="true"></i>Tablet</button>
+      <button type="button" data-tela="celular" aria-pressed="false"><i class="fi fi-rr-smartphone" aria-hidden="true"></i>Celular</button>
+    </div>
+    <button type="button" class="botao" id="copiar"><i class="fi fi-rr-copy" aria-hidden="true"></i>Copiar para o agente</button>
+    <a class="botao principal" id="abrir-pagina" href="nucleo/exemplo.html" target="_blank" rel="noopener noreferrer"><i class="fi fi-rr-arrow-up-right-from-square" aria-hidden="true"></i>Abrir página</a>
+  </header>
+  <main class="palco" id="visualizacao">
+    <p class="copiado" id="copiado" role="status"></p>
+    <iframe id="quadro" title="Visualização do modelo" src="nucleo/exemplo.html"></iframe>
+  </main>
+</div>
+</body>
+</html>

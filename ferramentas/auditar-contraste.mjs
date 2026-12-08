@@ -4,6 +4,8 @@ const pares = [
   ['Núcleo', 'Corpo', '#1f2933', '#ffffff'],
   ['Núcleo', 'Texto secundário', '#4b5563', '#ffffff'],
   ['Núcleo', 'Texto secundário em card', '#4b5563', '#f5f7f6'],
+  ['Núcleo', 'Secundário em barra e tabela', '#374151', '#f4f6f5'],
+  ['Núcleo', 'Aviso de atenção', '#78350f', '#fef3c7'],
   ['Núcleo', 'Título de marca', '#004d25', '#ffffff'],
   ['Núcleo', 'Link', '#005c29', '#ffffff'],
   ['Núcleo', 'Botão (texto branco)', '#ffffff', '#005c29'],
