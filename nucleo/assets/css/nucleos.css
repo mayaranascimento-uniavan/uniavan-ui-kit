@@ -1,0 +1,3181 @@
+.unv-nucleos {
+  --unv-green-950: #00331a;
+  --unv-green-900: #003d1d;
+  --unv-green-800: #004d25;
+  --unv-green-700: #0b7a36;
+  --unv-green-700-alt: #0b7a3e;
+  --unv-green-600: #16a34a;
+  --unv-green-500: #22c55e;
+  --unv-green-200: #86efac;
+  --unv-green-100: #d8f5c8;
+  --unv-green-50: #e8f5ee;
+
+  --unv-primary: var(--unv-green-700);
+  --unv-primary-strong: var(--unv-green-800);
+  --unv-accent: var(--unv-green-600);
+
+  
+  --unv-gold: #b8860b;
+  --unv-gold-soft: #fef9e7;
+  --unv-gold-ink: #8a6508;
+
+  --unv-surface: #ffffff;
+  --unv-surface-alt: #f4f6f5;
+  --unv-surface-muted: #f5f7f6;
+  --unv-surface-inverse: #004d25;
+
+  --unv-ink: #1f2933;
+  --unv-ink-strong: #111827;
+  --unv-muted: #4b5563;
+  --unv-subtle: #6b7280;
+  --unv-on-inverse: #ffffff;
+
+  --unv-border: #e2e8e5;
+  --unv-border-strong: #d1d5db;
+  --unv-border-brand: #86efac;
+
+  --unv-danger-bg: #fde8e8;
+  --unv-danger-text: #8a1f1f;
+  --unv-danger-border: #fecaca;
+  --unv-warning-bg: #fef3c7;
+  --unv-warning-text: #92400e;
+  --unv-warning-border: #fde68a;
+  --unv-info-bg: #e8f5ee;
+  --unv-info-text: #004d25;
+  --unv-info-border: #bbf7d0;
+  --unv-success-bg: #ecfdf5;
+  --unv-success-text: #065f46;
+  --unv-success-border: #a7f3d0;
+
+  --unv-font-heading: "Pacaembu", "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --unv-font-body: "Roboto", "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --unv-font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --unv-text-xs: 0.75rem;
+  --unv-text-sm: 0.875rem;
+  --unv-text-base: 1rem;
+  --unv-text-md: 1.02rem;
+  --unv-text-lg: 1.125rem;
+  --unv-text-xl: 1.25rem;
+  --unv-text-2xl: clamp(1.5rem, 1.2rem + 1.2vw, 1.875rem);
+  --unv-text-3xl: clamp(1.75rem, 1.3rem + 1.8vw, 2.25rem);
+  --unv-text-4xl: clamp(2rem, 1.4rem + 2.4vw, 2.65rem);
+
+  --unv-leading-tight: 1.15;
+  --unv-leading-snug: 1.35;
+  --unv-leading-body: 1.7;
+  --unv-leading-toc: 1.45;
+
+  --unv-weight-regular: 400;
+  --unv-weight-medium: 500;
+  --unv-weight-bold: 700;
+  --unv-weight-black: 800;
+
+  --unv-tracking-tight: -0.015em;
+  --unv-tracking-wide: 0.08em;
+
+  --unv-space-1: 0.25rem;
+  --unv-space-2: 0.5rem;
+  --unv-space-3: 0.75rem;
+  --unv-space-4: 1rem;
+  --unv-space-5: 1.25rem;
+  --unv-space-6: 1.5rem;
+  --unv-space-8: 2rem;
+  --unv-space-10: 2.5rem;
+  --unv-space-12: 3rem;
+  --unv-space-16: 4rem;
+  --unv-space-20: 5rem;
+
+  --unv-section-y: clamp(2.5rem, 5vw, 4rem);
+  --unv-container: 72rem;
+  --unv-gutter: clamp(1.25rem, 4vw, 2rem);
+  --unv-toc-width: 18rem;
+  --unv-anchor-offset: clamp(4.5rem, 8vw, 5.75rem);
+
+  --unv-radius-sm: 0.5rem;
+  --unv-radius-md: 0.75rem;
+  --unv-radius-lg: 1rem;
+  --unv-radius-xl: 1.25rem;
+  --unv-radius-full: 9999px;
+
+  --unv-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --unv-shadow-md: 0 8px 24px rgba(16, 24, 40, 0.08);
+  --unv-focus-ring: 0 0 0 3px rgba(22, 163, 74, 0.35);
+
+  --unv-duration-fast: 180ms;
+  --unv-duration-base: 340ms;
+  --unv-duration-reveal: 550ms;
+  --unv-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --unv-z-toc: 20;
+  --unv-z-toast: 10000;
+  --unv-z-progress: 9990;
+  --unv-progress-h: 4px;
+  --unv-admin-bar: var(--wp-admin--admin-bar--height, 0px);
+
+  font-family: var(--unv-font-body);
+  font-size: var(--unv-text-md);
+  color: var(--unv-ink);
+  line-height: var(--unv-leading-body);
+  background: var(--unv-surface);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.unv-nucleos,
+.unv-nucleos *,
+.unv-nucleos *::before,
+.unv-nucleos *::after {
+  box-sizing: border-box;
+}
+
+.unv-nucleos :where(h1, h2, h3, h4, p, ul, ol, figure) {
+  margin: 0;
+}
+
+.unv-nucleos :where(ul, ol) {
+  padding-left: 1.25rem;
+}
+
+.unv-nucleos :where(img, svg) {
+  max-width: 100%;
+  height: auto;
+}
+
+.unv-nucleos :where(a) {
+  color: var(--unv-primary);
+  text-underline-offset: 0.2em;
+}
+
+.unv-nucleos :where(a):focus-visible {
+  outline: none;
+  border-radius: 0.25rem;
+  box-shadow: var(--unv-focus-ring);
+}
+
+.unv-nucleos :where(h1, h2, h3, h4) {
+  font-family: var(--unv-font-heading);
+  color: var(--unv-ink-strong);
+  letter-spacing: var(--unv-tracking-tight);
+  line-height: var(--unv-leading-tight);
+  text-wrap: balance;
+}
+
+.unv-nucleos :where(p) {
+  text-wrap: pretty;
+}
+
+.unv-nucleos [hidden] {
+  display: none !important;
+}
+
+.unv-nucleos .unv-container {
+  width: 100%;
+  max-width: var(--unv-container);
+  margin-inline: auto;
+  padding-inline: var(--unv-gutter);
+}
+
+.unv-nucleos .unv-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.unv-nucleos .fi {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.unv-nucleos :is(.natep-progress-track, .naia-progress-track, .nap-progress-track, .npc-progress-track, .cep-progress-track, .ceua-progress-track, .nuc-progress-track, .nex-progress-track, .da-progress-track, .imp-progress-track, .neep-progress-track, .inova-progress-track) {
+  position: fixed;
+  inset: var(--unv-admin-bar) 0 auto 0;
+  height: var(--unv-progress-h);
+  background: rgba(0, 77, 37, 0.12);
+  z-index: var(--unv-z-progress);
+  pointer-events: none;
+}
+
+.unv-nucleos :is(.natep-progress-bar, .naia-progress-bar, .nap-progress-bar, .npc-progress-bar, .cep-progress-bar, .ceua-progress-bar, .nuc-progress-bar, .nex-progress-bar, .da-progress-bar, .imp-progress-bar, .neep-progress-bar, .inova-progress-bar) {
+  height: 100%;
+  transform: scaleX(var(--progress, 0));
+  transform-origin: left center;
+  background: linear-gradient(90deg, var(--unv-primary) 0%, var(--unv-green-500) 100%);
+  transition: transform 100ms linear;
+  will-change: transform;
+}
+
+.unv-nucleos :is(.natep-hero, .naia-hero, .nap-hero, .npc-hero, .cep-hero, .ceua-hero, .nuc-hero, .nex-hero, .da-hero, .imp-hero, .neep-hero, .inova-hero) {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--unv-on-inverse);
+  background-color: #075a00;
+  background-image:
+    url("../img/hero-nucleos-lamina-desktop.png"),
+    linear-gradient(125deg, var(--unv-green-900) 0%, var(--unv-green-800) 45%, var(--unv-primary) 100%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right bottom, center;
+}
+
+.unv-nucleos :is(.natep-hero__inner, .naia-hero__inner, .nap-hero__inner, .npc-hero__inner, .cep-hero__inner, .ceua-hero__inner, .nuc-hero__inner, .nex-hero__inner, .da-hero__inner, .imp-hero__inner, .neep-hero__inner, .inova-hero__inner) {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: start;
+  gap: var(--unv-space-3);
+  padding-block: clamp(2rem, 5vw, 3.5rem);
+}
+
+:is(.unv-nucleos, .uniavan-neep-wrapper, .uniavan-next-wrapper, .uniavan-da-wrapper) .unv-hero-art {
+  aspect-ratio: 282 / 213;
+  background: url("../img/logo-uniavan-v.svg") right bottom / contain no-repeat;
+}
+
+.unv-nucleos :is(.natep-hero__art, .naia-hero__art, .nap-hero__art, .npc-hero__art, .cep-hero__art, .ceua-hero__art, .nuc-hero__art, .nex-hero__art, .da-hero__art, .imp-hero__art, .neep-hero__art, .inova-hero__art) {
+  position: absolute;
+  right: clamp(-4rem, -6vw, 0rem);
+  bottom: 0;
+  display: none;
+  height: 100%;
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+@media (min-width: 1024px) {
+  .unv-nucleos :is(.natep-hero__art, .naia-hero__art, .nap-hero__art, .npc-hero__art, .cep-hero__art, .ceua-hero__art, .nuc-hero__art, .nex-hero__art, .da-hero__art, .imp-hero__art, .neep-hero__art, .inova-hero__art) {
+    right: 0;
+    opacity: 0.2;
+  }
+}
+
+.unv-nucleos :is(.natep-hero__title, .naia-hero__title, .nap-hero__title, .npc-hero__title, .cep-hero__title, .ceua-hero__title, .nuc-hero__title, .nex-hero__title, .da-hero__title, .imp-hero__title, .neep-hero__title, .inova-hero__title) {
+  color: var(--unv-on-inverse);
+  font-size: var(--unv-text-4xl);
+  font-weight: var(--unv-weight-black);
+  max-width: 24ch;
+}
+
+.unv-nucleos :is(.natep-hero__lead, .naia-hero__lead, .nap-hero__lead, .npc-hero__lead, .cep-hero__lead, .ceua-hero__lead, .nuc-hero__lead, .nex-hero__lead, .da-hero__lead, .imp-hero__lead, .neep-hero__lead, .inova-hero__lead) {
+  max-width: 56ch;
+  color: var(--unv-on-inverse);
+  font-size: var(--unv-text-lg);
+  line-height: var(--unv-leading-snug);
+}
+
+.unv-nucleos :is(.natep-breadcrumb__list, .naia-breadcrumb__list, .nap-breadcrumb__list, .npc-breadcrumb__list, .cep-breadcrumb__list, .ceua-breadcrumb__list, .nuc-breadcrumb__list, .nex-breadcrumb__list, .da-breadcrumb__list, .imp-breadcrumb__list, .neep-breadcrumb__list, .inova-breadcrumb__list) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--unv-space-1) var(--unv-space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--unv-text-sm);
+  font-weight: var(--unv-weight-medium);
+  line-height: var(--unv-leading-snug);
+}
+
+.unv-nucleos :is(.natep-breadcrumb__item, .naia-breadcrumb__item, .nap-breadcrumb__item, .npc-breadcrumb__item, .cep-breadcrumb__item, .ceua-breadcrumb__item, .nuc-breadcrumb__item, .nex-breadcrumb__item, .da-breadcrumb__item, .imp-breadcrumb__item, .neep-breadcrumb__item, .inova-breadcrumb__item) {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--unv-space-3);
+  color: var(--unv-on-inverse);
+}
+
+.unv-nucleos :is(.natep-breadcrumb__item, .naia-breadcrumb__item, .nap-breadcrumb__item, .npc-breadcrumb__item, .cep-breadcrumb__item, .ceua-breadcrumb__item, .nuc-breadcrumb__item, .nex-breadcrumb__item, .da-breadcrumb__item, .imp-breadcrumb__item, .neep-breadcrumb__item, .inova-breadcrumb__item)::after {
+  content: "»" / "";
+  color: var(--unv-green-100);
+}
+
+.unv-nucleos :is(.natep-breadcrumb__link, .naia-breadcrumb__link, .nap-breadcrumb__link, .npc-breadcrumb__link, .cep-breadcrumb__link, .ceua-breadcrumb__link, .nuc-breadcrumb__link, .nex-breadcrumb__link, .da-breadcrumb__link, .imp-breadcrumb__link, .neep-breadcrumb__link, .inova-breadcrumb__link) {
+  display: inline-flex;
+  min-height: 1.75rem;
+  align-items: center;
+  border-radius: var(--unv-radius-sm);
+  color: var(--unv-on-inverse);
+  text-decoration: none;
+}
+
+.unv-nucleos :is(.natep-breadcrumb__link, .naia-breadcrumb__link, .nap-breadcrumb__link, .npc-breadcrumb__link, .cep-breadcrumb__link, .ceua-breadcrumb__link, .nuc-breadcrumb__link, .nex-breadcrumb__link, .da-breadcrumb__link, .imp-breadcrumb__link, .neep-breadcrumb__link, .inova-breadcrumb__link):hover {
+  text-decoration: underline;
+}
+
+.unv-nucleos :is(.natep-breadcrumb__link, .naia-breadcrumb__link, .nap-breadcrumb__link, .npc-breadcrumb__link, .cep-breadcrumb__link, .ceua-breadcrumb__link, .nuc-breadcrumb__link, .nex-breadcrumb__link, .da-breadcrumb__link, .imp-breadcrumb__link, .neep-breadcrumb__link, .inova-breadcrumb__link):focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.55);
+}
+
+.unv-nucleos :is(.natep-eyebrow, .naia-eyebrow, .nap-eyebrow, .npc-eyebrow, .cep-eyebrow, .ceua-eyebrow, .nuc-eyebrow, .nex-eyebrow, .da-eyebrow, .imp-eyebrow, .neep-eyebrow, .inova-eyebrow) {
+  color: var(--unv-green-100);
+  font-size: var(--unv-text-xs);
+  font-weight: var(--unv-weight-bold);
+  letter-spacing: var(--unv-tracking-wide);
+  text-transform: uppercase;
+}
+
+.unv-nucleos :is(.natep-utility-bar, .naia-utility-bar, .nap-utility-bar, .npc-utility-bar, .cep-utility-bar, .ceua-utility-bar, .nuc-utility-bar, .nex-utility-bar, .da-utility-bar, .imp-utility-bar, .neep-utility-bar, .inova-utility-bar) {
+  border-bottom: 1px solid var(--unv-border);
+  background: var(--unv-surface-alt);
+}
+
+.unv-nucleos :is(.natep-utility-bar__inner, .naia-utility-bar__inner, .nap-utility-bar__inner, .npc-utility-bar__inner, .cep-utility-bar__inner, .ceua-utility-bar__inner, .nuc-utility-bar__inner, .nex-utility-bar__inner, .da-utility-bar__inner, .imp-utility-bar__inner, .neep-utility-bar__inner, .inova-utility-bar__inner) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--unv-space-3);
+  padding-block: var(--unv-space-3);
+}
+
+.unv-nucleos :is(.natep-reading-time, .naia-reading-time, .nap-reading-time, .npc-reading-time, .cep-reading-time, .ceua-reading-time, .nuc-reading-time, .nex-reading-time, .da-reading-time, .imp-reading-time, .neep-reading-time, .inova-reading-time) {
+  margin: 0;
+  color: var(--unv-muted);
+  font-size: var(--unv-text-sm);
+  font-weight: var(--unv-weight-medium);
+}
+
+.unv-nucleos :is(.natep-actions, .naia-actions, .nap-actions, .npc-actions, .cep-actions, .ceua-actions, .nuc-actions, .nex-actions, .da-actions, .imp-actions, .neep-actions, .inova-actions) {
+  display: flex;
+  margin-left: auto;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--unv-space-2);
+}
+
+.unv-nucleos [data-js-only] {
+  display: none;
+}
+
+.js .unv-nucleos [data-js-only] {
+  display: flex;
+}
+
+.unv-nucleos .unv-btn,
+.unv-nucleos a.unv-btn,
+.unv-nucleos button.unv-btn {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: var(--unv-radius-full);
+  background: var(--unv-surface);
+  color: var(--unv-ink);
+  font: inherit;
+  font-size: var(--unv-text-sm);
+  font-weight: var(--unv-weight-bold);
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: none;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  transition:
+    background-color var(--unv-duration-fast) ease,
+    color var(--unv-duration-fast) ease,
+    border-color var(--unv-duration-fast) ease;
+}
+
+.unv-nucleos .unv-btn:hover,
+.unv-nucleos .unv-btn:focus,
+.unv-nucleos .unv-btn:active {
+  text-decoration: none;
+  box-shadow: none;
+  outline: none;
+}
+
+.unv-nucleos .unv-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--unv-focus-ring);
+}
+
+.unv-nucleos .unv-btn--soft {
+  background: var(--unv-green-50);
+  color: var(--unv-green-800);
+}
+
+.unv-nucleos .unv-btn--soft:hover {
+  background: var(--unv-green-100);
+}
+
+.unv-nucleos .unv-btn--ghost {
+  border-color: var(--unv-border);
+  background: transparent;
+  color: var(--unv-muted);
+}
+
+.unv-nucleos .unv-btn--ghost:hover {
+  background: var(--unv-surface);
+  color: var(--unv-green-800);
+}
+
+.unv-nucleos :is(.natep-shell, .naia-shell, .nap-shell, .npc-shell, .cep-shell, .ceua-shell, .nuc-shell, .nex-shell, .da-shell, .imp-shell, .neep-shell, .inova-shell) {
+  padding-block: var(--unv-section-y);
+}
+
+.unv-nucleos :is(.natep-layout, .naia-layout, .nap-layout, .npc-layout, .cep-layout, .ceua-layout, .nuc-layout, .nex-layout, .da-layout, .imp-layout, .neep-layout, .inova-layout) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--unv-space-10);
+}
+
+.unv-nucleos :is(.natep-content, .naia-content, .nap-content, .npc-content, .cep-content, .ceua-content, .nuc-content, .nex-content, .da-content, .imp-content, .neep-content, .inova-content) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--unv-section-y);
+  min-width: 0;
+}
+
+.unv-nucleos :is(.natep-section, .naia-section, .nap-section, .npc-section, .cep-section, .ceua-section, .nuc-section, .nex-section, .da-section, .imp-section, .neep-section, .inova-section) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--unv-space-5);
+  min-width: 0;
+  scroll-margin-top: var(--unv-anchor-offset);
+}
+
+.unv-nucleos :is(.natep-heading, .naia-heading, .nap-heading, .npc-heading, .cep-heading, .ceua-heading, .nuc-heading, .nex-heading, .da-heading, .imp-heading, .neep-heading, .inova-heading) {
+  font-size: var(--unv-text-2xl);
+  font-weight: var(--unv-weight-bold);
+  line-height: 1.2;
+}
+
+.unv-nucleos :is(.natep-subheading, .naia-subheading, .nap-subheading, .npc-subheading, .cep-subheading, .ceua-subheading, .nuc-subheading, .nex-subheading, .da-subheading, .imp-subheading, .neep-subheading, .inova-subheading) {
+  font-size: var(--unv-text-xl);
+  font-weight: var(--unv-weight-bold);
+  line-height: 1.3;
+  scroll-margin-top: var(--unv-anchor-offset);
+}
+
+.unv-nucleos :is(.natep-text, .naia-text, .nap-text, .npc-text, .cep-text, .ceua-text, .nuc-text, .nex-text, .da-text, .imp-text, .neep-text, .inova-text) {
+  max-width: 72ch;
+  font-size: var(--unv-text-md);
+  line-height: var(--unv-leading-body);
+}
+
+.unv-nucleos :is(.natep-toc, .naia-toc, .nap-toc, .npc-toc, .cep-toc, .ceua-toc, .nuc-toc, .nex-toc, .da-toc, .imp-toc, .neep-toc, .inova-toc) {
+  display: none;
+}
+
+.unv-nucleos :is(.natep-toc, .naia-toc, .nap-toc, .npc-toc, .cep-toc, .ceua-toc, .nuc-toc, .nex-toc, .da-toc, .imp-toc, .neep-toc, .inova-toc) nav {
+  display: grid;
+  gap: 0.125rem;
+}
+
+.unv-nucleos :is(.natep-toc-mobile, .naia-toc-mobile, .nap-toc-mobile, .npc-toc-mobile, .cep-toc-mobile, .ceua-toc-mobile, .nuc-toc-mobile, .nex-toc-mobile, .da-toc-mobile, .imp-toc-mobile, .neep-toc-mobile, .inova-toc-mobile) {
+  border: 1px solid var(--unv-border);
+  border-radius: var(--unv-radius-md);
+  background: var(--unv-surface-alt);
+}
+
+.unv-nucleos :is(.natep-toc-mobile, .naia-toc-mobile, .nap-toc-mobile, .npc-toc-mobile, .cep-toc-mobile, .ceua-toc-mobile, .nuc-toc-mobile, .nex-toc-mobile, .da-toc-mobile, .imp-toc-mobile, .neep-toc-mobile, .inova-toc-mobile) + :is(.natep-layout, .naia-layout, .nap-layout, .npc-layout, .cep-layout, .ceua-layout, .nuc-layout, .nex-layout, .da-layout, .imp-layout, .neep-layout, .inova-layout) {
+  margin-top: var(--unv-space-8);
+}
+
+.unv-nucleos :is(.natep-toc-mobile__summary, .naia-toc-mobile__summary, .nap-toc-mobile__summary, .npc-toc-mobile__summary, .cep-toc-mobile__summary, .ceua-toc-mobile__summary, .nuc-toc-mobile__summary, .nex-toc-mobile__summary, .da-toc-mobile__summary, .imp-toc-mobile__summary, .neep-toc-mobile__summary, .inova-toc-mobile__summary) {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--unv-space-3) var(--unv-space-4);
+  border-radius: inherit;
+  color: var(--unv-ink-strong);
+  font-size: var(--unv-text-sm);
+  font-weight: var(--unv-weight-bold);
+  cursor: pointer;
+}
+
+.unv-nucleos :is(.natep-toc-mobile__summary, .naia-toc-mobile__summary, .nap-toc-mobile__summary, .npc-toc-mobile__summary, .cep-toc-mobile__summary, .ceua-toc-mobile__summary, .nuc-toc-mobile__summary, .nex-toc-mobile__summary, .da-toc-mobile__summary, .imp-toc-mobile__summary, .neep-toc-mobile__summary, .inova-toc-mobile__summary):focus-visible {
+  outline: none;
+  box-shadow: var(--unv-focus-ring);
+}
+
+
+.unv-nucleos :is(
+    .natep-toc-mobile__summary,
+    .naia-toc-mobile__summary,
+    .nap-toc-mobile__summary,
+    .npc-toc-mobile__summary,
+    .cep-toc-mobile__summary,
+    .ceua-toc-mobile__summary,
+    .nuc-toc-mobile__summary,
+    .nex-toc-mobile__summary,
+    .da-toc-mobile__summary,
+    .imp-toc-mobile__summary,
+    .neep-toc-mobile__summary
+  ),
+  .unv-nucleos :is(
+    .natep-toc-mobile__summary,
+    .naia-toc-mobile__summary,
+    .nap-toc-mobile__summary,
+    .npc-toc-mobile__summary,
+    .cep-toc-mobile__summary,
+    .ceua-toc-mobile__summary,
+    .nuc-toc-mobile__summary,
+    .nex-toc-mobile__summary,
+    .da-toc-mobile__summary,
+    .imp-toc-mobile__summary,
+    .neep-toc-mobile__summary
+  ):first-of-type {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--unv-space-3) var(--unv-space-4);
+  border-radius: inherit;
+  color: var(--unv-ink-strong);
+  font-size: var(--unv-text-sm);
+  font-weight: var(--unv-weight-bold);
+  font-family: var(--unv-font-body);
+  cursor: pointer;
+  list-style: none;
+}
+
+.unv-nucleos details[open] > :is(
+    .natep-toc-mobile__summary,
+    .naia-toc-mobile__summary,
+    .nap-toc-mobile__summary,
+    .npc-toc-mobile__summary,
+    .cep-toc-mobile__summary,
+    .ceua-toc-mobile__summary,
+    .nuc-toc-mobile__summary,
+    .nex-toc-mobile__summary,
+    .da-toc-mobile__summary,
+    .imp-toc-mobile__summary,
+    .neep-toc-mobile__summary
+  ):first-of-type {
+  list-style-type: none;
+}
+
+.unv-nucleos :is(.natep-toc-mobile__nav, .naia-toc-mobile__nav, .nap-toc-mobile__nav, .npc-toc-mobile__nav, .cep-toc-mobile__nav, .ceua-toc-mobile__nav, .nuc-toc-mobile__nav, .nex-toc-mobile__nav, .da-toc-mobile__nav, .imp-toc-mobile__nav, .neep-toc-mobile__nav, .inova-toc-mobile__nav) {
+  display: grid;
+  gap: 0.125rem;
+  padding: 0 var(--unv-space-2) var(--unv-space-3);
+}
+
+.unv-nucleos :is(.natep-toc__card, .naia-toc__card, .nap-toc__card, .npc-toc__card, .cep-toc__card, .ceua-toc__card, .nuc-toc__card, .nex-toc__card, .da-toc__card, .imp-toc__card, .neep-toc__card, .inova-toc__card) {
+  padding: var(--unv-space-5);
+  border: 1px solid var(--unv-border);
+  border-radius: var(--unv-radius-lg);
+  background: var(--unv-surface);
+  box-shadow: var(--unv-shadow-sm);
+}
+
+.unv-nucleos :is(.natep-toc__header, .naia-toc__header, .nap-toc__header, .npc-toc__header, .cep-toc__header, .ceua-toc__header, .nuc-toc__header, .nex-toc__header, .da-toc__header, .imp-toc__header, .neep-toc__header, .inova-toc__header) {
+  display: flex;
+  align-items: center;
+  gap: var(--unv-space-2);
+  margin-bottom: var(--unv-space-3);
+  padding-bottom: var(--unv-space-3);
+  border-bottom: 1px solid var(--unv-border);
+}
+
+.unv-nucleos :is(.natep-toc__icon, .naia-toc__icon, .nap-toc__icon, .npc-toc__icon, .cep-toc__icon, .ceua-toc__icon, .nuc-toc__icon, .nex-toc__icon, .da-toc__icon, .imp-toc__icon, .neep-toc__icon, .inova-toc__icon) {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+  color: var(--unv-primary);
+}
+
+.unv-nucleos :is(.natep-toc__title, .naia-toc__title, .nap-toc__title, .npc-toc__title, .cep-toc__title, .ceua-toc__title, .nuc-toc__title, .nex-toc__title, .da-toc__title, .imp-toc__title, .neep-toc__title, .inova-toc__title) {
+  margin: 0;
+  color: var(--unv-subtle);
+  font-size: var(--unv-text-xs);
+  font-weight: var(--unv-weight-bold);
+  letter-spacing: var(--unv-tracking-wide);
+  text-transform: uppercase;
+}
+
+.unv-nucleos :is(.natep-toc__footer, .naia-toc__footer, .nap-toc__footer, .npc-toc__footer, .cep-toc__footer, .ceua-toc__footer, .nuc-toc__footer, .nex-toc__footer, .da-toc__footer, .imp-toc__footer, .neep-toc__footer, .inova-toc__footer) {
+  margin-top: var(--unv-space-5);
+  padding: var(--unv-space-3) var(--unv-space-4);
+  border-radius: var(--unv-radius-md);
+  background: var(--unv-surface-alt);
+  color: var(--unv-muted);
+  font-size: var(--unv-text-xs);
+  line-height: 1.5;
+}
+
+.unv-nucleos :is(.natep-toc__footer-title, .naia-toc__footer-title, .nap-toc__footer-title, .npc-toc__footer-title, .cep-toc__footer-title, .ceua-toc__footer-title, .nuc-toc__footer-title, .nex-toc__footer-title, .da-toc__footer-title, .imp-toc__footer-title, .neep-toc__footer-title, .inova-toc__footer-title) {
+  color: var(--unv-ink-strong);
+  font-weight: var(--unv-weight-bold);
+}
+
+.unv-nucleos :is(.natep-toc__footer-text, .naia-toc__footer-text, .nap-toc__footer-text, .npc-toc__footer-text, .cep-toc__footer-text, .ceua-toc__footer-text, .nuc-toc__footer-text, .nex-toc__footer-text, .da-toc__footer-text, .imp-toc__footer-text, .neep-toc__footer-text, .inova-toc__footer-text) {
+  margin-top: var(--unv-space-1);
+  overflow-wrap: anywhere;
+}
+
+.unv-nucleos :is(.natep-toc__footer-text, .naia-toc__footer-text, .nap-toc__footer-text, .npc-toc__footer-text, .cep-toc__footer-text, .ceua-toc__footer-text, .nuc-toc__footer-text, .nex-toc__footer-text, .da-toc__footer-text, .imp-toc__footer-text, .neep-toc__footer-text, .inova-toc__footer-text) a {
+  font-weight: var(--unv-weight-medium);
+}
+
+.unv-nucleos :is(.natep-share-bar, .naia-share-bar, .nap-share-bar, .npc-share-bar, .cep-share-bar, .ceua-share-bar, .nuc-share-bar, .nex-share-bar, .da-share-bar, .imp-share-bar, .neep-share-bar, .inova-share-bar) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--unv-space-4);
+  padding: var(--unv-space-4) var(--unv-space-5);
+  border: 1px solid var(--unv-border);
+  border-radius: var(--unv-radius-md);
+  background: var(--unv-surface-alt);
+}
+
+.unv-nucleos :is(.natep-share-bar__title, .naia-share-bar__title, .nap-share-bar__title, .npc-share-bar__title, .cep-share-bar__title, .ceua-share-bar__title, .nuc-share-bar__title, .nex-share-bar__title, .da-share-bar__title, .imp-share-bar__title, .neep-share-bar__title, .inova-share-bar__title) {
+  color: var(--unv-ink);
+  font-size: var(--unv-text-sm);
+  font-weight: var(--unv-weight-bold);
+}
+
+.unv-nucleos :is(.natep-share-bar__actions, .naia-share-bar__actions, .nap-share-bar__actions, .npc-share-bar__actions, .cep-share-bar__actions, .ceua-share-bar__actions, .nuc-share-bar__actions, .nex-share-bar__actions, .da-share-bar__actions, .imp-share-bar__actions, .neep-share-bar__actions, .inova-share-bar__actions) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--unv-space-2);
+}
+
+.unv-nucleos :is(.natep-share__btn, .naia-share__btn, .nap-share__btn, .npc-share__btn, .cep-share__btn, .ceua-share__btn, .nuc-share__btn, .nex-share__btn, .da-share__btn, .imp-share__btn, .neep-share__btn, .inova-share__btn) {
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: var(--unv-space-2);
+  padding: 0;
+  border: 1px solid var(--unv-border);
+  border-radius: var(--unv-radius-full);
+  background: var(--unv-surface);
+  color: var(--unv-ink);
+  box-shadow: var(--unv-shadow-sm);
+  font: inherit;
+  font-size: var(--unv-text-xs);
+  font-weight: var(--unv-weight-bold);
+  cursor: pointer;
+  transition:
+    background-color var(--unv-duration-fast) ease,
+    border-color var(--unv-duration-fast) ease,
+    color var(--unv-duration-fast) ease;
+}
+
+.unv-nucleos :is(.natep-share__btn, .naia-share__btn, .nap-share__btn, .npc-share__btn, .cep-share__btn, .ceua-share__btn, .nuc-share__btn, .nex-share__btn, .da-share__btn, .imp-share__btn, .neep-share__btn, .inova-share__btn) svg {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+}
+
+.unv-nucleos :is(.natep-share__btn--label, .naia-share__btn--label, .nap-share__btn--label, .npc-share__btn--label, .cep-share__btn--label, .ceua-share__btn--label, .nuc-share__btn--label, .nex-share__btn--label, .da-share__btn--label, .imp-share__btn--label, .neep-share__btn--label, .inova-share__btn--label) {
+  width: auto;
+  padding-inline: var(--unv-space-4);
+}
+
+.unv-nucleos :is(.natep-share__btn, .naia-share__btn, .nap-share__btn, .npc-share__btn, .cep-share__btn, .ceua-share__btn, .nuc-share__btn, .nex-share__btn, .da-share__btn, .imp-share__btn, .neep-share__btn, .inova-share__btn):hover {
+  border-color: var(--unv-primary);
+  background: var(--unv-green-50);
+  color: var(--unv-green-800);
+}
+
+.unv-nucleos :is(.natep-share__btn, .naia-share__btn, .nap-share__btn, .npc-share__btn, .cep-share__btn, .ceua-share__btn, .nuc-share__btn, .nex-share__btn, .da-share__btn, .imp-share__btn, .neep-share__btn, .inova-share__btn):focus-visible {
+  outline: none;
+  box-shadow: var(--unv-focus-ring);
+}
+
+.unv-nucleos :is(.natep-toast, .naia-toast, .nap-toast, .npc-toast, .cep-toast, .ceua-toast, .nuc-toast, .nex-toast, .da-toast, .imp-toast, .neep-toast, .inova-toast) {
+  position: fixed;
+  right: var(--unv-space-5);
+  bottom: var(--unv-space-5);
+  z-index: var(--unv-z-toast);
+  max-width: min(22rem, calc(100vw - 2.5rem));
+  padding: var(--unv-space-3) var(--unv-space-4);
+  border-radius: var(--unv-radius-md);
+  background: var(--unv-ink-strong);
+  color: var(--unv-on-inverse);
+  font-size: var(--unv-text-sm);
+  font-weight: var(--unv-weight-medium);
+  box-shadow: var(--unv-shadow-md);
+}
+
+.unv-nucleos :is(.natep-toc-link, .naia-toc-link, .nap-toc-link, .npc-toc-link, .cep-toc-link, .ceua-toc-link, .nuc-toc-link, .nex-toc-link, .da-toc-link, .imp-toc-link, .neep-toc-link, .inova-toc-link) {
+  display: block;
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-radius: var(--unv-radius-sm);
+  color: var(--unv-muted);
+  font-size: var(--unv-text-sm);
+  font-weight: var(--unv-weight-medium);
+  line-height: var(--unv-leading-toc);
+  text-decoration: none;
+  transition:
+    background-color var(--unv-duration-fast) ease,
+    color var(--unv-duration-fast) ease;
+}
+
+.unv-nucleos :is(.natep-toc-link, .naia-toc-link, .nap-toc-link, .npc-toc-link, .cep-toc-link, .ceua-toc-link, .nuc-toc-link, .nex-toc-link, .da-toc-link, .imp-toc-link, .neep-toc-link, .inova-toc-link):hover {
+  background: var(--unv-surface-alt);
+  color: var(--unv-green-800);
+}
+
+.unv-nucleos :is(.natep-toc-link, .naia-toc-link, .nap-toc-link, .npc-toc-link, .cep-toc-link, .ceua-toc-link, .nuc-toc-link, .nex-toc-link, .da-toc-link, .imp-toc-link, .neep-toc-link, .inova-toc-link):focus-visible {
+  outline: none;
+  box-shadow: var(--unv-focus-ring);
+}
+
+.unv-nucleos :is(.natep-toc-link, .naia-toc-link, .nap-toc-link, .npc-toc-link, .cep-toc-link, .ceua-toc-link, .nuc-toc-link, .nex-toc-link, .da-toc-link, .imp-toc-link, .neep-toc-link, .inova-toc-link).is-active,
+.unv-nucleos :is(.natep-toc-link, .naia-toc-link, .nap-toc-link, .npc-toc-link, .cep-toc-link, .ceua-toc-link, .nuc-toc-link, .nex-toc-link, .da-toc-link, .imp-toc-link, .neep-toc-link, .inova-toc-link)[aria-current="location"] {
+  background: var(--unv-green-50);
+  color: var(--unv-green-800);
+  font-weight: var(--unv-weight-bold);
+}
+
+.unv-nucleos :is(.natep-toc-link--sub, .naia-toc-link--sub, .nap-toc-link--sub, .npc-toc-link--sub, .cep-toc-link--sub, .ceua-toc-link--sub, .nuc-toc-link--sub, .nex-toc-link--sub, .da-toc-link--sub, .imp-toc-link--sub, .neep-toc-link--sub, .inova-toc-link--sub) {
+  padding-left: 1.45rem;
+  font-size: 0.825rem;
+}
+
+.unv-nucleos :is(.natep-timeline, .naia-timeline, .nap-timeline, .npc-timeline, .cep-timeline, .ceua-timeline, .nuc-timeline, .nex-timeline, .da-timeline, .imp-timeline, .neep-timeline, .inova-timeline) {
+  position: relative;
+  display: grid;
+  gap: var(--unv-space-6);
+  margin: 0;
+  padding-left: 1.85rem;
+  list-style: none;
+}
+
+.unv-nucleos :is(.natep-timeline, .naia-timeline, .nap-timeline, .npc-timeline, .cep-timeline, .ceua-timeline, .nuc-timeline, .nex-timeline, .da-timeline, .imp-timeline, .neep-timeline, .inova-timeline)::before {
+  content: "";
+  position: absolute;
+  top: 0.65rem;
+  bottom: 0.65rem;
+  left: 0.375rem;
+  width: 2px;
+  background: linear-gradient(180deg, var(--unv-primary) 0%, var(--unv-green-200) 100%);
+}
+
+.unv-nucleos :is(.natep-timeline__item, .naia-timeline__item, .nap-timeline__item, .npc-timeline__item, .cep-timeline__item, .ceua-timeline__item, .nuc-timeline__item, .nex-timeline__item, .da-timeline__item, .imp-timeline__item, .neep-timeline__item, .inova-timeline__item) {
+  position: relative;
+}
+
+.unv-nucleos :is(.natep-timeline__item, .naia-timeline__item, .nap-timeline__item, .npc-timeline__item, .cep-timeline__item, .ceua-timeline__item, .nuc-timeline__item, .nex-timeline__item, .da-timeline__item, .imp-timeline__item, .neep-timeline__item, .inova-timeline__item)::before {
+  content: "";
+  position: absolute;
+  top: 0.45rem;
+  left: -1.85rem;
+  width: 0.8125rem;
+  height: 0.8125rem;
+  border: 3px solid var(--unv-green-50);
+  border-radius: 50%;
+  background: var(--unv-green-600);
+  box-shadow: 0 0 0 1px rgba(11, 122, 54, 0.25);
+}
+
+.unv-nucleos :is(.natep-timeline__title, .naia-timeline__title, .nap-timeline__title, .npc-timeline__title, .cep-timeline__title, .ceua-timeline__title, .nuc-timeline__title, .nex-timeline__title, .da-timeline__title, .imp-timeline__title, .neep-timeline__title, .inova-timeline__title) {
+  margin-bottom: var(--unv-space-1);
+  font-size: var(--unv-text-lg);
+  font-weight: var(--unv-weight-bold);
+  line-height: var(--unv-leading-snug);
+}
+
+.unv-nucleos :is(.natep-timeline__text, .naia-timeline__text, .nap-timeline__text, .npc-timeline__text, .cep-timeline__text, .ceua-timeline__text, .nuc-timeline__text, .nex-timeline__text, .da-timeline__text, .imp-timeline__text, .neep-timeline__text, .inova-timeline__text) {
+  max-width: 72ch;
+  color: var(--unv-muted);
+  font-family: var(--unv-font-body);
+  font-size: var(--unv-text-md);
+  line-height: var(--unv-leading-body);
+}
+
+.unv-nucleos :is(.natep-icon-grid, .naia-icon-grid, .nap-icon-grid, .npc-icon-grid, .cep-icon-grid, .ceua-icon-grid, .nuc-icon-grid, .nex-icon-grid, .da-icon-grid, .imp-icon-grid, .neep-icon-grid, .inova-icon-grid) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--unv-space-4);
+}
+
+.unv-nucleos :is(.natep-icon-card, .naia-icon-card, .nap-icon-card, .npc-icon-card, .cep-icon-card, .ceua-icon-card, .nuc-icon-card, .nex-icon-card, .da-icon-card, .imp-icon-card, .neep-icon-card, .inova-icon-card) {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: var(--unv-space-3);
+  padding: var(--unv-space-5);
+  border: 1px solid var(--unv-border);
+  border-radius: var(--unv-radius-md);
+  background: var(--unv-surface-muted);
+}
+
+.unv-nucleos :is(.natep-icon-card__icon, .naia-icon-card__icon, .nap-icon-card__icon, .npc-icon-card__icon, .cep-icon-card__icon, .ceua-icon-card__icon, .nuc-icon-card__icon, .nex-icon-card__icon, .da-icon-card__icon, .imp-icon-card__icon, .neep-icon-card__icon, .inova-icon-card__icon) {
+  display: inline-flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--unv-radius-sm);
+  background: var(--unv-green-50);
+  color: var(--unv-primary);
+  font-size: 1.125rem;
+}
+
+.unv-nucleos :is(.natep-icon-card__text, .naia-icon-card__text, .nap-icon-card__text, .npc-icon-card__text, .cep-icon-card__text, .ceua-icon-card__text, .nuc-icon-card__text, .nex-icon-card__text, .da-icon-card__text, .imp-icon-card__text, .neep-icon-card__text, .inova-icon-card__text) {
+  min-width: 0;
+  margin: 0;
+  padding-top: calc((2.5rem - 1.6em) / 2);
+  color: var(--unv-ink);
+  font-size: 0.96rem;
+  font-weight: var(--unv-weight-medium);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.unv-nucleos :is(.natep-accordion, .naia-accordion, .nap-accordion, .npc-accordion, .cep-accordion, .ceua-accordion, .nuc-accordion, .nex-accordion, .da-accordion, .imp-accordion, .neep-accordion, .inova-accordion) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--unv-space-3);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.unv-nucleos :is(.natep-accordion-item, .naia-accordion-item, .nap-accordion-item, .npc-accordion-item, .cep-accordion-item, .ceua-accordion-item, .nuc-accordion-item, .nex-accordion-item, .da-accordion-item, .imp-accordion-item, .neep-accordion-item, .inova-accordion-item) {
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid var(--unv-border);
+  border-radius: var(--unv-radius-lg);
+  background: var(--unv-surface);
+  box-shadow: var(--unv-shadow-sm);
+}
+
+.unv-nucleos :is(.natep-accordion-heading, .naia-accordion-heading, .nap-accordion-heading, .npc-accordion-heading, .cep-accordion-heading, .ceua-accordion-heading, .nuc-accordion-heading, .nex-accordion-heading, .da-accordion-heading, .imp-accordion-heading, .neep-accordion-heading, .inova-accordion-heading) {
+  margin: 0;
+  min-width: 0;
+}
+
+.unv-nucleos :is(.natep-accordion-trigger, .naia-accordion-trigger, .nap-accordion-trigger, .npc-accordion-trigger, .cep-accordion-trigger, .ceua-accordion-trigger, .nuc-accordion-trigger, .nex-accordion-trigger, .da-accordion-trigger, .imp-accordion-trigger, .neep-accordion-trigger, .inova-accordion-trigger) {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 3.5rem;
+  align-items: center;
+  gap: var(--unv-space-3);
+  padding: var(--unv-space-4) var(--unv-space-5);
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: var(--unv-ink-strong);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  box-shadow: none;
+  text-decoration: none;
+}
+
+.unv-nucleos :is(.natep-accordion-trigger, .naia-accordion-trigger, .nap-accordion-trigger, .npc-accordion-trigger, .cep-accordion-trigger, .ceua-accordion-trigger, .nuc-accordion-trigger, .nex-accordion-trigger, .da-accordion-trigger, .imp-accordion-trigger, .neep-accordion-trigger, .inova-accordion-trigger):hover {
+  background: var(--unv-surface-alt);
+}
+
+.unv-nucleos :is(.natep-accordion-trigger, .naia-accordion-trigger, .nap-accordion-trigger, .npc-accordion-trigger, .cep-accordion-trigger, .ceua-accordion-trigger, .nuc-accordion-trigger, .nex-accordion-trigger, .da-accordion-trigger, .imp-accordion-trigger, .neep-accordion-trigger, .inova-accordion-trigger):focus-visible {
+  outline: none;
+  box-shadow: inset var(--unv-focus-ring);
+}
+
+.unv-nucleos :is(.natep-accordion-title, .naia-accordion-title, .nap-accordion-title, .npc-accordion-title, .cep-accordion-title, .ceua-accordion-title, .nuc-accordion-title, .nex-accordion-title, .da-accordion-title, .imp-accordion-title, .neep-accordion-title, .inova-accordion-title) {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--unv-text-base);
+  font-weight: var(--unv-weight-bold);
+  line-height: var(--unv-leading-snug);
+  overflow-wrap: anywhere;
+}
+
+.unv-nucleos :is(.natep-accordion-dot, .naia-accordion-dot, .nap-accordion-dot, .npc-accordion-dot, .cep-accordion-dot, .ceua-accordion-dot, .nuc-accordion-dot, .nex-accordion-dot, .da-accordion-dot, .imp-accordion-dot, .neep-accordion-dot, .inova-accordion-dot) {
+  width: 0.75rem;
+  height: 0.75rem;
+  flex: none;
+  border-radius: 50%;
+  background: var(--unv-subtle);
+  transition:
+    background-color var(--unv-duration-fast) ease,
+    box-shadow var(--unv-duration-fast) ease;
+}
+
+.unv-nucleos :is(.natep-accordion-item, .naia-accordion-item, .nap-accordion-item, .npc-accordion-item, .cep-accordion-item, .ceua-accordion-item, .nuc-accordion-item, .nex-accordion-item, .da-accordion-item, .imp-accordion-item, .neep-accordion-item, .inova-accordion-item)[data-open="true"] :is(.natep-accordion-dot, .naia-accordion-dot, .nap-accordion-dot, .npc-accordion-dot, .cep-accordion-dot, .ceua-accordion-dot, .nuc-accordion-dot, .nex-accordion-dot, .da-accordion-dot, .imp-accordion-dot, .neep-accordion-dot, .inova-accordion-dot) {
+  background: var(--unv-green-600);
+  box-shadow: 0 0 0 4px var(--unv-green-50);
+}
+
+.unv-nucleos :is(.natep-accordion-icon, .naia-accordion-icon, .nap-accordion-icon, .npc-accordion-icon, .cep-accordion-icon, .ceua-accordion-icon, .nuc-accordion-icon, .nex-accordion-icon, .da-accordion-icon, .imp-accordion-icon, .neep-accordion-icon, .inova-accordion-icon) {
+  position: relative;
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+  color: var(--unv-primary);
+}
+
+.unv-nucleos :is(.natep-accordion-icon, .naia-accordion-icon, .nap-accordion-icon, .npc-accordion-icon, .cep-accordion-icon, .ceua-accordion-icon, .nuc-accordion-icon, .nex-accordion-icon, .da-accordion-icon, .imp-accordion-icon, .neep-accordion-icon, .inova-accordion-icon)::before,
+.unv-nucleos :is(.natep-accordion-icon, .naia-accordion-icon, .nap-accordion-icon, .npc-accordion-icon, .cep-accordion-icon, .ceua-accordion-icon, .nuc-accordion-icon, .nex-accordion-icon, .da-accordion-icon, .imp-accordion-icon, .neep-accordion-icon, .inova-accordion-icon)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: currentColor;
+  transform: translateY(-50%);
+  transition: transform var(--unv-duration-fast) var(--unv-ease-out);
+}
+
+.unv-nucleos :is(.natep-accordion-icon, .naia-accordion-icon, .nap-accordion-icon, .npc-accordion-icon, .cep-accordion-icon, .ceua-accordion-icon, .nuc-accordion-icon, .nex-accordion-icon, .da-accordion-icon, .imp-accordion-icon, .neep-accordion-icon, .inova-accordion-icon)::after {
+  transform: translateY(-50%) rotate(90deg);
+}
+
+.unv-nucleos :is(.natep-accordion-item, .naia-accordion-item, .nap-accordion-item, .npc-accordion-item, .cep-accordion-item, .ceua-accordion-item, .nuc-accordion-item, .nex-accordion-item, .da-accordion-item, .imp-accordion-item, .neep-accordion-item, .inova-accordion-item)[data-open="true"] :is(.natep-accordion-icon, .naia-accordion-icon, .nap-accordion-icon, .npc-accordion-icon, .cep-accordion-icon, .ceua-accordion-icon, .nuc-accordion-icon, .nex-accordion-icon, .da-accordion-icon, .imp-accordion-icon, .neep-accordion-icon, .inova-accordion-icon)::after {
+  transform: translateY(-50%) rotate(0deg);
+}
+
+.unv-nucleos :is(.natep-accordion-panel, .naia-accordion-panel, .nap-accordion-panel, .npc-accordion-panel, .cep-accordion-panel, .ceua-accordion-panel, .nuc-accordion-panel, .nex-accordion-panel, .da-accordion-panel, .imp-accordion-panel, .neep-accordion-panel, .inova-accordion-panel) {
+  display: grid;
+  grid-template-rows: 1fr;
+  min-width: 0;
+}
+
+.js .unv-nucleos :is(.natep-accordion-panel, .naia-accordion-panel, .nap-accordion-panel, .npc-accordion-panel, .cep-accordion-panel, .ceua-accordion-panel, .nuc-accordion-panel, .nex-accordion-panel, .da-accordion-panel, .imp-accordion-panel, .neep-accordion-panel, .inova-accordion-panel) {
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--unv-duration-base) var(--unv-ease-out);
+}
+
+.js .unv-nucleos :is(.natep-accordion-item, .naia-accordion-item, .nap-accordion-item, .npc-accordion-item, .cep-accordion-item, .ceua-accordion-item, .nuc-accordion-item, .nex-accordion-item, .da-accordion-item, .imp-accordion-item, .neep-accordion-item, .inova-accordion-item)[data-open="true"] :is(.natep-accordion-panel, .naia-accordion-panel, .nap-accordion-panel, .npc-accordion-panel, .cep-accordion-panel, .ceua-accordion-panel, .nuc-accordion-panel, .nex-accordion-panel, .da-accordion-panel, .imp-accordion-panel, .neep-accordion-panel, .inova-accordion-panel) {
+  grid-template-rows: 1fr;
+}
+
+.unv-nucleos :is(.natep-accordion-inner, .naia-accordion-inner, .nap-accordion-inner, .npc-accordion-inner, .cep-accordion-inner, .ceua-accordion-inner, .nuc-accordion-inner, .nex-accordion-inner, .da-accordion-inner, .imp-accordion-inner, .neep-accordion-inner, .inova-accordion-inner) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--unv-space-3);
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.unv-nucleos :is(.natep-accordion-panel, .naia-accordion-panel, .nap-accordion-panel, .npc-accordion-panel, .cep-accordion-panel, .ceua-accordion-panel, .nuc-accordion-panel, .nex-accordion-panel, .da-accordion-panel, .imp-accordion-panel, .neep-accordion-panel, .inova-accordion-panel) > :is(.natep-accordion-inner, .naia-accordion-inner, .nap-accordion-inner, .npc-accordion-inner, .cep-accordion-inner, .ceua-accordion-inner, .nuc-accordion-inner, .nex-accordion-inner, .da-accordion-inner, .imp-accordion-inner, .neep-accordion-inner, .inova-accordion-inner) {
+  padding: 0 var(--unv-space-5) var(--unv-space-5);
+}
+
+.js .unv-nucleos :is(.natep-accordion-item, .naia-accordion-item, .nap-accordion-item, .npc-accordion-item, .cep-accordion-item, .ceua-accordion-item, .nuc-accordion-item, .nex-accordion-item, .da-accordion-item, .imp-accordion-item, .neep-accordion-item, .inova-accordion-item)[data-open="false"] :is(.natep-accordion-inner, .naia-accordion-inner, .nap-accordion-inner, .npc-accordion-inner, .cep-accordion-inner, .ceua-accordion-inner, .nuc-accordion-inner, .nex-accordion-inner, .da-accordion-inner, .imp-accordion-inner, .neep-accordion-inner, .inova-accordion-inner) {
+  padding-bottom: 0;
+}
+
+.unv-nucleos :is(.natep-accordion-inner, .naia-accordion-inner, .nap-accordion-inner, .npc-accordion-inner, .cep-accordion-inner, .ceua-accordion-inner, .nuc-accordion-inner, .nex-accordion-inner, .da-accordion-inner, .imp-accordion-inner, .neep-accordion-inner, .inova-accordion-inner) > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.unv-nucleos :is(.natep-callout, .naia-callout, .nap-callout, .npc-callout, .cep-callout, .ceua-callout, .nuc-callout, .nex-callout, .da-callout, .imp-callout, .neep-callout, .inova-callout) {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--unv-space-3);
+  padding: var(--unv-space-4);
+  border: 1px solid var(--unv-info-border);
+  border-radius: var(--unv-radius-md);
+  background: var(--unv-info-bg);
+  color: var(--unv-info-text);
+}
+
+.unv-nucleos :is(.natep-callout--danger, .naia-callout--danger, .nap-callout--danger, .npc-callout--danger, .cep-callout--danger, .ceua-callout--danger, .nuc-callout--danger, .nex-callout--danger, .da-callout--danger, .imp-callout--danger, .neep-callout--danger, .inova-callout--danger) {
+  border-color: var(--unv-danger-border);
+  background: var(--unv-danger-bg);
+  color: var(--unv-danger-text);
+}
+
+.unv-nucleos :is(.natep-callout--warning, .naia-callout--warning, .nap-callout--warning, .npc-callout--warning, .cep-callout--warning, .ceua-callout--warning, .nuc-callout--warning, .nex-callout--warning, .da-callout--warning, .imp-callout--warning, .neep-callout--warning, .inova-callout--warning) {
+  border-color: var(--unv-warning-border);
+  background: var(--unv-warning-bg);
+  color: var(--unv-warning-text);
+}
+
+.unv-nucleos :is(.natep-callout--success, .naia-callout--success, .nap-callout--success, .npc-callout--success, .cep-callout--success, .ceua-callout--success, .nuc-callout--success, .nex-callout--success, .da-callout--success, .imp-callout--success, .neep-callout--success, .inova-callout--success) {
+  border-color: var(--unv-success-border);
+  background: var(--unv-success-bg);
+  color: var(--unv-success-text);
+}
+
+
+.unv-nucleos :is(.natep-callout--merit, .naia-callout--merit, .nap-callout--merit, .npc-callout--merit, .cep-callout--merit, .ceua-callout--merit, .nuc-callout--merit, .nex-callout--merit, .da-callout--merit, .imp-callout--merit, .neep-callout--merit, .inova-callout--merit) {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-color: rgba(252, 211, 77, 0.8);
+  border-radius: 1rem;
+  background: linear-gradient(to bottom right, #ffffff, rgba(254, 249, 231, 0.6));
+  color: #495057;
+}
+
+.unv-nucleos :is(.natep-callout--merit, .naia-callout--merit, .nap-callout--merit, .npc-callout--merit, .cep-callout--merit, .ceua-callout--merit, .nuc-callout--merit, .nex-callout--merit, .da-callout--merit, .imp-callout--merit, .neep-callout--merit, .inova-callout--merit) :is(.natep-callout__icon, .naia-callout__icon, .nap-callout__icon, .npc-callout__icon, .cep-callout__icon, .ceua-callout__icon, .nuc-callout__icon, .nex-callout__icon, .da-callout__icon, .imp-callout__icon, .neep-callout__icon, .inova-callout__icon) {
+  display: inline-flex;
+  width: 3rem;
+  height: 3rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 0.75rem;
+  background: #004d25;
+  color: #f2c230;
+  font-size: 1.25rem;
+}
+
+.unv-nucleos :is(.natep-callout--merit, .naia-callout--merit, .nap-callout--merit, .npc-callout--merit, .cep-callout--merit, .ceua-callout--merit, .nuc-callout--merit, .nex-callout--merit, .da-callout--merit, .imp-callout--merit, .neep-callout--merit, .inova-callout--merit) :is(.natep-callout__text, .naia-callout__text, .nap-callout__text, .npc-callout__text, .cep-callout__text, .ceua-callout__text, .nuc-callout__text, .nex-callout__text, .da-callout__text, .imp-callout__text, .neep-callout__text, .inova-callout__text) {
+  flex: 1 1 12rem;
+  color: #495057;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.unv-nucleos :is(.natep-callout--merit, .naia-callout--merit, .nap-callout--merit, .npc-callout--merit, .cep-callout--merit, .ceua-callout--merit, .nuc-callout--merit, .nex-callout--merit, .da-callout--merit, .imp-callout--merit, .neep-callout--merit, .inova-callout--merit) :is(.natep-callout__text, .naia-callout__text, .nap-callout__text, .npc-callout__text, .cep-callout__text, .ceua-callout__text, .nuc-callout__text, .nex-callout__text, .da-callout__text, .imp-callout__text, .neep-callout__text, .inova-callout__text) strong {
+  color: #004d25;
+  font-family: var(--unv-font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.unv-nucleos :is(.natep-callout__tag, .naia-callout__tag, .nap-callout__tag, .npc-callout__tag, .cep-callout__tag, .ceua-callout__tag, .nuc-callout__tag, .nex-callout__tag, .da-callout__tag, .imp-callout__tag, .neep-callout__tag, .inova-callout__tag) {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid rgba(252, 211, 77, 0.9);
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #212529;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1rem;
+}
+
+.unv-nucleos :is(.natep-callout__tag, .naia-callout__tag, .nap-callout__tag, .npc-callout__tag, .cep-callout__tag, .ceua-callout__tag, .nuc-callout__tag, .nex-callout__tag, .da-callout__tag, .imp-callout__tag, .neep-callout__tag, .inova-callout__tag) .fi {
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.unv-nucleos :is(.natep-callout__icon, .naia-callout__icon, .nap-callout__icon, .npc-callout__icon, .cep-callout__icon, .ceua-callout__icon, .nuc-callout__icon, .nex-callout__icon, .da-callout__icon, .imp-callout__icon, .neep-callout__icon, .inova-callout__icon) {
+  flex: none;
+  padding-top: 0.1rem;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.unv-nucleos :is(.natep-callout__text, .naia-callout__text, .nap-callout__text, .npc-callout__text, .cep-callout__text, .ceua-callout__text, .nuc-callout__text, .nex-callout__text, .da-callout__text, .imp-callout__text, .neep-callout__text, .inova-callout__text) {
+  min-width: 0;
+  margin: 0;
+  font-size: var(--unv-text-sm);
+  font-weight: var(--unv-weight-medium);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.unv-nucleos :is(.natep-callout__text, .naia-callout__text, .nap-callout__text, .npc-callout__text, .cep-callout__text, .ceua-callout__text, .nuc-callout__text, .nex-callout__text, .da-callout__text, .imp-callout__text, .neep-callout__text, .inova-callout__text) a {
+  color: inherit;
+  font-weight: var(--unv-weight-bold);
+}
+
+.unv-nucleos :is(.natep-table-wrap, .naia-table-wrap, .nap-table-wrap, .npc-table-wrap, .cep-table-wrap, .ceua-table-wrap, .nuc-table-wrap, .nex-table-wrap, .da-table-wrap, .imp-table-wrap, .neep-table-wrap, .inova-table-wrap) {
+  position: relative;
+  overflow-x: auto;
+  border: 1px solid var(--unv-border);
+  border-radius: var(--unv-radius-lg);
+  background: var(--unv-surface);
+  box-shadow: var(--unv-shadow-sm);
+}
+
+.unv-nucleos :is(.natep-table-wrap, .naia-table-wrap, .nap-table-wrap, .npc-table-wrap, .cep-table-wrap, .ceua-table-wrap, .nuc-table-wrap, .nex-table-wrap, .da-table-wrap, .imp-table-wrap, .neep-table-wrap, .inova-table-wrap):focus-visible {
+  outline: none;
+  box-shadow: var(--unv-focus-ring);
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) {
+  width: 100%;
+  min-width: 40rem;
+  border-collapse: collapse;
+  font-size: var(--unv-text-sm);
+}
+
+.unv-nucleos :is(.natep-table--compact, .naia-table--compact, .nap-table--compact, .npc-table--compact, .cep-table--compact, .ceua-table--compact, .nuc-table--compact, .nex-table--compact, .da-table--compact, .imp-table--compact, .neep-table--compact, .inova-table--compact) {
+  min-width: 26rem;
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) th,
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) td {
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid var(--unv-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) thead th {
+  background: var(--unv-surface-alt);
+  color: var(--unv-muted);
+  font-size: var(--unv-text-xs);
+  font-weight: var(--unv-weight-bold);
+  letter-spacing: var(--unv-tracking-wide);
+  text-transform: uppercase;
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) tbody th {
+  color: var(--unv-ink-strong);
+  font-weight: var(--unv-weight-medium);
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) td {
+  color: var(--unv-muted);
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) a {
+  color: var(--unv-primary);
+  font-weight: var(--unv-weight-medium);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) a:hover {
+  color: var(--unv-green-800);
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) tbody tr:last-child th,
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (min-width: 640px) {
+  .unv-nucleos :is(.natep-icon-grid, .naia-icon-grid, .nap-icon-grid, .npc-icon-grid, .cep-icon-grid, .ceua-icon-grid, .nuc-icon-grid, .nex-icon-grid, .da-icon-grid, .imp-icon-grid, .neep-icon-grid, .inova-icon-grid) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .unv-nucleos :is(.natep-layout, .naia-layout, .nap-layout, .npc-layout, .cep-layout, .ceua-layout, .nuc-layout, .nex-layout, .da-layout, .imp-layout, .neep-layout, .inova-layout) {
+    grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+    align-items: start;
+    gap: var(--unv-space-12);
+  }
+
+  .unv-nucleos :is(.natep-toc, .naia-toc, .nap-toc, .npc-toc, .cep-toc, .ceua-toc, .nuc-toc, .nex-toc, .da-toc, .imp-toc, .neep-toc, .inova-toc) {
+    display: block;
+    position: sticky;
+    top: calc(var(--unv-admin-bar) + var(--unv-space-4));
+    z-index: var(--unv-z-toc);
+    max-height: calc(100vh - var(--unv-admin-bar) - var(--unv-space-8));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .unv-nucleos :is(.natep-toc-mobile, .naia-toc-mobile, .nap-toc-mobile, .npc-toc-mobile, .cep-toc-mobile, .ceua-toc-mobile, .nuc-toc-mobile, .nex-toc-mobile, .da-toc-mobile, .imp-toc-mobile, .neep-toc-mobile, .inova-toc-mobile) {
+    display: none;
+  }
+
+  .unv-nucleos :is(.natep-toc-mobile, .naia-toc-mobile, .nap-toc-mobile, .npc-toc-mobile, .cep-toc-mobile, .ceua-toc-mobile, .nuc-toc-mobile, .nex-toc-mobile, .da-toc-mobile, .imp-toc-mobile, .neep-toc-mobile, .inova-toc-mobile) + :is(.natep-layout, .naia-layout, .nap-layout, .npc-layout, .cep-layout, .ceua-layout, .nuc-layout, .nex-layout, .da-layout, .imp-layout, .neep-layout, .inova-layout) {
+    margin-top: 0;
+  }
+
+  .unv-nucleos :is(.natep-icon-grid--3, .naia-icon-grid--3, .nap-icon-grid--3, .npc-icon-grid--3, .cep-icon-grid--3, .ceua-icon-grid--3, .nuc-icon-grid--3, .nex-icon-grid--3, .da-icon-grid--3, .imp-icon-grid--3, .neep-icon-grid--3, .inova-icon-grid--3) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.unv-nucleos :is(.natep-layout--full, .naia-layout--full, .nap-layout--full, .npc-layout--full, .cep-layout--full, .ceua-layout--full, .nuc-layout--full, .nex-layout--full, .da-layout--full, .imp-layout--full, .neep-layout--full, .inova-layout--full) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub) :is(.natep-hero__inner, .naia-hero__inner, .nap-hero__inner, .npc-hero__inner, .cep-hero__inner, .ceua-hero__inner, .nuc-hero__inner, .nex-hero__inner, .da-hero__inner, .imp-hero__inner, .neep-hero__inner, .inova-hero__inner) {
+  z-index: 3;
+  gap: var(--unv-space-4);
+  padding-block: clamp(2.25rem, 6vw, 5.75rem) clamp(2.5rem, 5.5vw, 5rem);
+}
+
+.unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub) :is(.natep-hero__title, .naia-hero__title, .nap-hero__title, .npc-hero__title, .cep-hero__title, .ceua-hero__title, .nuc-hero__title, .nex-hero__title, .da-hero__title, .imp-hero__title, .neep-hero__title, .inova-hero__title) {
+  max-width: 14ch;
+  font-size: clamp(2.75rem, 1.4rem + 3.6vw, 4.65rem);
+  line-height: 1.04;
+}
+
+.unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub) :is(.natep-hero__lead, .naia-hero__lead, .nap-hero__lead, .npc-hero__lead, .cep-hero__lead, .ceua-hero__lead, .nuc-hero__lead, .nex-hero__lead, .da-hero__lead, .imp-hero__lead, .neep-hero__lead, .inova-hero__lead) {
+  max-width: 44ch;
+  margin-top: 0.25rem;
+  font-size: clamp(1.05rem, 0.98rem + 0.28vw, 1.2rem);
+  line-height: 1.4;
+}
+
+.unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub) :is(.natep-breadcrumb__item, .naia-breadcrumb__item, .nap-breadcrumb__item, .npc-breadcrumb__item, .cep-breadcrumb__item, .ceua-breadcrumb__item, .nuc-breadcrumb__item, .nex-breadcrumb__item, .da-breadcrumb__item, .imp-breadcrumb__item, .neep-breadcrumb__item, .inova-breadcrumb__item):last-child::after {
+  content: none;
+}
+
+@media (min-width: 1024px) {
+  
+  .unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub) {
+    background-image: linear-gradient(
+      180deg,
+      #0a7201 0%,
+      #0c7e01 14%,
+      #0a7e01 40%,
+      #0a7301 55%,
+      #096801 70%,
+      #085f01 84%,
+      #085b01 100%
+    );
+    background-size: 100% 100%;
+  }
+
+  .unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub)::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+    height: 100%;
+    aspect-ratio: 1420 / 344;
+    background: url("../img/hero-nucleos-lamina-desktop.png") right center / 100% 100% no-repeat;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000000 16%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000000 16%);
+    pointer-events: none;
+  }
+}
+
+@media (max-width: 1023px) {
+  .unv-nucleos :is(.natep-hero, .naia-hero, .nap-hero, .npc-hero, .cep-hero, .ceua-hero, .nuc-hero, .nex-hero, .da-hero, .imp-hero, .neep-hero, .inova-hero) {
+    background-color: #066700;
+    background-image: none;
+  }
+
+  
+  .unv-nucleos :is(.natep-hero, .naia-hero, .nap-hero, .npc-hero, .cep-hero, .ceua-hero, .nuc-hero, .nex-hero, .da-hero, .imp-hero, .neep-hero, .inova-hero)::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+    height: 100%;
+    aspect-ratio: 446 / 344;
+    background: url("../img/hero-nucleos-lamina-tablet.png") right center / 100% 100% no-repeat;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000000 26%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000000 26%);
+    pointer-events: none;
+  }
+
+  .unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub) :is(.natep-hero__lead, .naia-hero__lead, .nap-hero__lead, .npc-hero__lead, .cep-hero__lead, .ceua-hero__lead, .nuc-hero__lead, .nex-hero__lead, .da-hero__lead, .imp-hero__lead, .neep-hero__lead, .inova-hero__lead) {
+    max-width: 38ch;
+  }
+}
+
+@media (max-width: 900px) {
+  .unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub) :is(.natep-hero__lead, .naia-hero__lead, .nap-hero__lead, .npc-hero__lead, .cep-hero__lead, .ceua-hero__lead, .nuc-hero__lead, .nex-hero__lead, .da-hero__lead, .imp-hero__lead, .neep-hero__lead, .inova-hero__lead) {
+    max-width: 34ch;
+  }
+}
+
+
+.unv-nucleos :is(.natep-hero__models, .naia-hero__models, .nap-hero__models, .npc-hero__models, .cep-hero__models, .ceua-hero__models, .nuc-hero__models, .nex-hero__models, .da-hero__models, .imp-hero__models, .neep-hero__models, .inova-hero__models) {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  height: 100%;
+  aspect-ratio: 446 / 344;
+  pointer-events: none;
+}
+
+.unv-nucleos :is(.natep-hero__model, .naia-hero__model, .nap-hero__model, .npc-hero__model, .cep-hero__model, .ceua-hero__model, .nuc-hero__model, .nex-hero__model, .da-hero__model, .imp-hero__model, .neep-hero__model, .inova-hero__model) {
+  position: absolute;
+  bottom: 0;
+  left: 76%;
+  background: no-repeat center bottom / contain;
+  opacity: 0;
+  transform: translateX(-50%);
+  animation: unv-hero-model 12s ease-in-out infinite;
+}
+
+.unv-nucleos :is(.natep-hero__model--homem, .naia-hero__model--homem, .nap-hero__model--homem, .npc-hero__model--homem, .cep-hero__model--homem, .ceua-hero__model--homem, .nuc-hero__model--homem, .nex-hero__model--homem, .da-hero__model--homem, .imp-hero__model--homem, .neep-hero__model--homem, .inova-hero__model--homem) {
+  width: 62%;
+  height: 94%;
+  background-image: url("../img/hero-nucleos-modelo-homem.webp");
+}
+
+.unv-nucleos :is(.natep-hero__model--mulher, .naia-hero__model--mulher, .nap-hero__model--mulher, .npc-hero__model--mulher, .cep-hero__model--mulher, .ceua-hero__model--mulher, .nuc-hero__model--mulher, .nex-hero__model--mulher, .da-hero__model--mulher, .imp-hero__model--mulher, .neep-hero__model--mulher, .inova-hero__model--mulher) {
+  width: 56%;
+  height: 86%;
+  background-image: url("../img/hero-nucleos-modelo-mulher.webp");
+  animation-delay: -6s;
+}
+
+@keyframes unv-hero-model {
+  0%,
+  4% {
+    opacity: 0;
+  }
+  12%,
+  46% {
+    opacity: 1;
+  }
+  54%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .unv-nucleos :is(.natep-hero__models, .naia-hero__models, .nap-hero__models, .npc-hero__models, .cep-hero__models, .ceua-hero__models, .nuc-hero__models, .nex-hero__models, .da-hero__models, .imp-hero__models, .neep-hero__models, .inova-hero__models) {
+    aspect-ratio: 1420 / 344;
+  }
+
+  .unv-nucleos :is(.natep-hero__model, .naia-hero__model, .nap-hero__model, .npc-hero__model, .cep-hero__model, .ceua-hero__model, .nuc-hero__model, .nex-hero__model, .da-hero__model, .imp-hero__model, .neep-hero__model, .inova-hero__model) {
+    left: 80%;
+  }
+
+  .unv-nucleos :is(.natep-hero__model--homem, .naia-hero__model--homem, .nap-hero__model--homem, .npc-hero__model--homem, .cep-hero__model--homem, .ceua-hero__model--homem, .nuc-hero__model--homem, .nex-hero__model--homem, .da-hero__model--homem, .imp-hero__model--homem, .neep-hero__model--homem, .inova-hero__model--homem) {
+    width: 20%;
+  }
+
+  .unv-nucleos :is(.natep-hero__model--mulher, .naia-hero__model--mulher, .nap-hero__model--mulher, .npc-hero__model--mulher, .cep-hero__model--mulher, .ceua-hero__model--mulher, .nuc-hero__model--mulher, .nex-hero__model--mulher, .da-hero__model--mulher, .imp-hero__model--mulher, .neep-hero__model--mulher, .inova-hero__model--mulher) {
+    width: 18%;
+  }
+}
+
+@media (max-width: 767px) {
+  .unv-nucleos :is(.natep-hero__models, .naia-hero__models, .nap-hero__models, .npc-hero__models, .cep-hero__models, .ceua-hero__models, .nuc-hero__models, .nex-hero__models, .da-hero__models, .imp-hero__models, .neep-hero__models, .inova-hero__models) {
+    aspect-ratio: 393 / 272;
+  }
+
+  .unv-nucleos :is(.natep-hero__model, .naia-hero__model, .nap-hero__model, .npc-hero__model, .cep-hero__model, .ceua-hero__model, .nuc-hero__model, .nex-hero__model, .da-hero__model, .imp-hero__model, .neep-hero__model, .inova-hero__model) {
+    left: 72%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .unv-nucleos :is(.natep-hero__model, .naia-hero__model, .nap-hero__model, .npc-hero__model, .cep-hero__model, .ceua-hero__model, .nuc-hero__model, .nex-hero__model, .da-hero__model, .imp-hero__model, .neep-hero__model, .inova-hero__model) {
+    animation: none;
+  }
+
+  .unv-nucleos :is(.natep-hero__model--mulher, .naia-hero__model--mulher, .nap-hero__model--mulher, .npc-hero__model--mulher, .cep-hero__model--mulher, .ceua-hero__model--mulher, .nuc-hero__model--mulher, .nex-hero__model--mulher, .da-hero__model--mulher, .imp-hero__model--mulher, .neep-hero__model--mulher, .inova-hero__model--mulher) {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 767px) {
+  .unv-nucleos :is(.natep-hero, .naia-hero, .nap-hero, .npc-hero, .cep-hero, .ceua-hero, .nuc-hero, .nex-hero, .da-hero, .imp-hero, .neep-hero, .inova-hero) {
+    background-color: #076200;
+  }
+
+  .unv-nucleos :is(.natep-hero, .naia-hero, .nap-hero, .npc-hero, .cep-hero, .ceua-hero, .nuc-hero, .nex-hero, .da-hero, .imp-hero, .neep-hero, .inova-hero)::before {
+    aspect-ratio: 393 / 272;
+    background-image: url("../img/hero-nucleos-lamina-mobile.png");
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000000 24%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000000 24%);
+  }
+
+  
+  .unv-nucleos :is(.natep-hero, .naia-hero, .nap-hero, .npc-hero, .cep-hero, .ceua-hero, .nuc-hero, .nex-hero, .da-hero, .imp-hero, .neep-hero, .inova-hero)::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+      90deg,
+      rgba(6, 90, 0, 0.55) 0%,
+      rgba(6, 90, 0, 0.45) 40%,
+      rgba(6, 90, 0, 0.3) 70%,
+      rgba(6, 90, 0, 0.1) 90%,
+      rgba(6, 90, 0, 0) 100%
+    );
+    pointer-events: none;
+  }
+
+  .unv-nucleos :is(.natep-hero__inner, .naia-hero__inner, .nap-hero__inner, .npc-hero__inner, .cep-hero__inner, .ceua-hero__inner, .nuc-hero__inner, .nex-hero__inner, .da-hero__inner, .imp-hero__inner, .neep-hero__inner, .inova-hero__inner) {
+    z-index: 2;
+  }
+
+  .unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub) :is(.natep-hero__inner, .naia-hero__inner, .nap-hero__inner, .npc-hero__inner, .cep-hero__inner, .ceua-hero__inner, .nuc-hero__inner, .nex-hero__inner, .da-hero__inner, .imp-hero__inner, .neep-hero__inner, .inova-hero__inner) {
+    gap: var(--unv-space-3);
+    padding-block: 2.25rem;
+  }
+
+  .unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub) :is(.natep-hero__title, .naia-hero__title, .nap-hero__title, .npc-hero__title, .cep-hero__title, .ceua-hero__title, .nuc-hero__title, .nex-hero__title, .da-hero__title, .imp-hero__title, .neep-hero__title, .inova-hero__title) {
+    font-size: clamp(2.5rem, 11vw, 3.25rem);
+  }
+
+  .unv-nucleos :is(.natep-hero--hub, .naia-hero--hub, .nap-hero--hub, .npc-hero--hub, .cep-hero--hub, .ceua-hero--hub, .nuc-hero--hub, .nex-hero--hub, .da-hero--hub, .imp-hero--hub, .neep-hero--hub, .inova-hero--hub) :is(.natep-hero__lead, .naia-hero__lead, .nap-hero__lead, .npc-hero__lead, .cep-hero__lead, .ceua-hero__lead, .nuc-hero__lead, .nex-hero__lead, .da-hero__lead, .imp-hero__lead, .neep-hero__lead, .inova-hero__lead) {
+    max-width: 34ch;
+    font-size: var(--unv-text-base);
+  }
+}
+
+@keyframes unv-hero-float {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-0.75rem, -0.5rem, 0);
+  }
+}
+
+.unv-nucleos :is(.natep-hub-grid, .naia-hub-grid, .nap-hub-grid, .npc-hub-grid, .cep-hub-grid, .ceua-hub-grid, .nuc-hub-grid, .nex-hub-grid, .da-hub-grid, .imp-hub-grid, .neep-hub-grid, .inova-hub-grid) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--unv-space-5);
+}
+
+.unv-nucleos :is(.natep-hub-item, .naia-hub-item, .nap-hub-item, .npc-hub-item, .cep-hub-item, .ceua-hub-item, .nuc-hub-item, .nex-hub-item, .da-hub-item, .imp-hub-item, .neep-hub-item, .inova-hub-item) {
+  display: flex;
+  min-width: 0;
+}
+
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card) {
+  position: relative;
+  flex: 1;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  column-gap: var(--unv-space-4);
+  row-gap: var(--unv-space-1);
+  min-width: 0;
+  padding: var(--unv-space-5);
+  overflow: hidden;
+  border: 1px solid var(--unv-border);
+  border-radius: var(--unv-radius-xl);
+  background: var(--unv-surface);
+  box-shadow: var(--unv-shadow-sm);
+  transition: transform var(--unv-duration-base) var(--unv-ease-out);
+}
+
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card)::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(90deg, var(--unv-primary) 0%, var(--unv-green-500) 100%);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--unv-duration-base) var(--unv-ease-out);
+}
+
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  box-shadow: var(--unv-shadow-md);
+  opacity: 0;
+  transition: opacity var(--unv-duration-base) var(--unv-ease-out);
+}
+
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):hover,
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):focus-within {
+  transform: translate3d(0, -4px, 0);
+}
+
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):hover::before,
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):focus-within::before {
+  transform: scaleX(1);
+}
+
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):hover::after,
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):focus-within::after {
+  opacity: 1;
+}
+
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):focus-within {
+  border-color: var(--unv-primary);
+}
+
+.unv-nucleos :is(.natep-hub-card__icon, .naia-hub-card__icon, .nap-hub-card__icon, .npc-hub-card__icon, .cep-hub-card__icon, .ceua-hub-card__icon, .nuc-hub-card__icon, .nex-hub-card__icon, .da-hub-card__icon, .imp-hub-card__icon, .neep-hub-card__icon, .inova-hub-card__icon) {
+  display: inline-flex;
+  width: 3.5rem;
+  height: 3.5rem;
+  align-items: center;
+  justify-content: center;
+  grid-row: 1 / span 3;
+  border-radius: var(--unv-radius-lg);
+  background: linear-gradient(135deg, var(--unv-green-800) 0%, var(--unv-primary) 100%);
+  color: var(--unv-on-inverse);
+  font-size: 1.5rem;
+  transition: transform var(--unv-duration-base) var(--unv-ease-out);
+}
+
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):hover :is(.natep-hub-card__icon, .naia-hub-card__icon, .nap-hub-card__icon, .npc-hub-card__icon, .cep-hub-card__icon, .ceua-hub-card__icon, .nuc-hub-card__icon, .nex-hub-card__icon, .da-hub-card__icon, .imp-hub-card__icon, .neep-hub-card__icon, .inova-hub-card__icon),
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):focus-within :is(.natep-hub-card__icon, .naia-hub-card__icon, .nap-hub-card__icon, .npc-hub-card__icon, .cep-hub-card__icon, .ceua-hub-card__icon, .nuc-hub-card__icon, .nex-hub-card__icon, .da-hub-card__icon, .imp-hub-card__icon, .neep-hub-card__icon, .inova-hub-card__icon) {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.unv-nucleos :is(.natep-hub-card__sigla, .naia-hub-card__sigla, .nap-hub-card__sigla, .npc-hub-card__sigla, .cep-hub-card__sigla, .ceua-hub-card__sigla, .nuc-hub-card__sigla, .nex-hub-card__sigla, .da-hub-card__sigla, .imp-hub-card__sigla, .neep-hub-card__sigla, .inova-hub-card__sigla) {
+  font-size: var(--unv-text-3xl);
+  font-weight: var(--unv-weight-black);
+  line-height: 1;
+}
+
+.unv-nucleos :is(.natep-hub-card__link, .naia-hub-card__link, .nap-hub-card__link, .npc-hub-card__link, .cep-hub-card__link, .ceua-hub-card__link, .nuc-hub-card__link, .nex-hub-card__link, .da-hub-card__link, .imp-hub-card__link, .neep-hub-card__link, .inova-hub-card__link) {
+  color: var(--unv-ink-strong);
+  text-decoration: none;
+}
+
+.unv-nucleos :is(.natep-hub-card__link, .naia-hub-card__link, .nap-hub-card__link, .npc-hub-card__link, .cep-hub-card__link, .ceua-hub-card__link, .nuc-hub-card__link, .nex-hub-card__link, .da-hub-card__link, .imp-hub-card__link, .neep-hub-card__link, .inova-hub-card__link)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.unv-nucleos :is(.natep-hub-card__link, .naia-hub-card__link, .nap-hub-card__link, .npc-hub-card__link, .cep-hub-card__link, .ceua-hub-card__link, .nuc-hub-card__link, .nex-hub-card__link, .da-hub-card__link, .imp-hub-card__link, .neep-hub-card__link, .inova-hub-card__link):focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.unv-nucleos :is(.natep-hub-card__link, .naia-hub-card__link, .nap-hub-card__link, .npc-hub-card__link, .cep-hub-card__link, .ceua-hub-card__link, .nuc-hub-card__link, .nex-hub-card__link, .da-hub-card__link, .imp-hub-card__link, .neep-hub-card__link, .inova-hub-card__link):focus-visible::after {
+  box-shadow: inset var(--unv-focus-ring);
+}
+
+.unv-nucleos :is(.natep-hub-card__name, .naia-hub-card__name, .nap-hub-card__name, .npc-hub-card__name, .cep-hub-card__name, .ceua-hub-card__name, .nuc-hub-card__name, .nex-hub-card__name, .da-hub-card__name, .imp-hub-card__name, .neep-hub-card__name, .inova-hub-card__name) {
+  max-width: 28ch;
+  color: var(--unv-muted);
+  font-size: var(--unv-text-base);
+  line-height: var(--unv-leading-snug);
+}
+
+.unv-nucleos :is(.natep-hub-card__cta, .naia-hub-card__cta, .nap-hub-card__cta, .npc-hub-card__cta, .cep-hub-card__cta, .ceua-hub-card__cta, .nuc-hub-card__cta, .nex-hub-card__cta, .da-hub-card__cta, .imp-hub-card__cta, .neep-hub-card__cta, .inova-hub-card__cta) {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--unv-space-2);
+  margin-top: var(--unv-space-2);
+  color: var(--unv-primary);
+  font-size: var(--unv-text-sm);
+  font-weight: var(--unv-weight-bold);
+}
+
+.unv-nucleos :is(.natep-hub-card__cta, .naia-hub-card__cta, .nap-hub-card__cta, .npc-hub-card__cta, .cep-hub-card__cta, .ceua-hub-card__cta, .nuc-hub-card__cta, .nex-hub-card__cta, .da-hub-card__cta, .imp-hub-card__cta, .neep-hub-card__cta, .inova-hub-card__cta) .fi {
+  transition: transform var(--unv-duration-base) var(--unv-ease-out);
+}
+
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):hover :is(.natep-hub-card__cta, .naia-hub-card__cta, .nap-hub-card__cta, .npc-hub-card__cta, .cep-hub-card__cta, .ceua-hub-card__cta, .nuc-hub-card__cta, .nex-hub-card__cta, .da-hub-card__cta, .imp-hub-card__cta, .neep-hub-card__cta, .inova-hub-card__cta) .fi,
+.unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card):focus-within :is(.natep-hub-card__cta, .naia-hub-card__cta, .nap-hub-card__cta, .npc-hub-card__cta, .cep-hub-card__cta, .ceua-hub-card__cta, .nuc-hub-card__cta, .nex-hub-card__cta, .da-hub-card__cta, .imp-hub-card__cta, .neep-hub-card__cta, .inova-hub-card__cta) .fi {
+  transform: translate3d(4px, 0, 0);
+}
+
+@media (min-width: 640px) {
+  .unv-nucleos :is(.natep-hub-grid, .naia-hub-grid, .nap-hub-grid, .npc-hub-grid, .cep-hub-grid, .ceua-hub-grid, .nuc-hub-grid, .nex-hub-grid, .da-hub-grid, .imp-hub-grid, .neep-hub-grid, .inova-hub-grid) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr auto;
+    row-gap: var(--unv-space-2);
+    padding: var(--unv-space-6);
+  }
+
+  .unv-nucleos :is(.natep-hub-card__icon, .naia-hub-card__icon, .nap-hub-card__icon, .npc-hub-card__icon, .cep-hub-card__icon, .ceua-hub-card__icon, .nuc-hub-card__icon, .nex-hub-card__icon, .da-hub-card__icon, .imp-hub-card__icon, .neep-hub-card__icon, .inova-hub-card__icon) {
+    grid-row: auto;
+    margin-bottom: var(--unv-space-2);
+  }
+
+  .unv-nucleos :is(.natep-hub-card__cta, .naia-hub-card__cta, .nap-hub-card__cta, .npc-hub-card__cta, .cep-hub-card__cta, .ceua-hub-card__cta, .nuc-hub-card__cta, .nex-hub-card__cta, .da-hub-card__cta, .imp-hub-card__cta, .neep-hub-card__cta, .inova-hub-card__cta) {
+    margin-top: var(--unv-space-3);
+  }
+}
+
+@media (min-width: 1024px) {
+  .unv-nucleos :is(.natep-hub-grid, .naia-hub-grid, .nap-hub-grid, .npc-hub-grid, .cep-hub-grid, .ceua-hub-grid, .nuc-hub-grid, .nex-hub-grid, .da-hub-grid, .imp-hub-grid, .neep-hub-grid, .inova-hub-grid) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .unv-nucleos :is(.natep-hub-grid, .naia-hub-grid, .nap-hub-grid, .npc-hub-grid, .cep-hub-grid, .ceua-hub-grid, .nuc-hub-grid, .nex-hub-grid, .da-hub-grid, .imp-hub-grid, .neep-hub-grid, .inova-hub-grid) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.js .unv-nucleos [data-reveal],
+.js .unv-nucleos .unv-reveal {
+  opacity: 0;
+  transform: translate3d(0, var(--reveal-y, 14px), 0);
+  transition:
+    opacity var(--reveal-duration, var(--unv-duration-reveal)) var(--unv-ease-out) var(--reveal-delay, 0ms),
+    transform var(--reveal-duration, var(--unv-duration-reveal)) var(--unv-ease-out) var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.js .unv-nucleos [data-reveal].is-visible,
+.js .unv-nucleos .unv-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .unv-nucleos [data-reveal],
+  .js .unv-nucleos .unv-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .unv-nucleos :is(.natep-progress-bar, .naia-progress-bar, .nap-progress-bar, .npc-progress-bar, .cep-progress-bar, .ceua-progress-bar, .nuc-progress-bar, .nex-progress-bar, .da-progress-bar, .imp-progress-bar, .neep-progress-bar, .inova-progress-bar),
+  .unv-nucleos :is(.natep-accordion-panel, .naia-accordion-panel, .nap-accordion-panel, .npc-accordion-panel, .cep-accordion-panel, .ceua-accordion-panel, .nuc-accordion-panel, .nex-accordion-panel, .da-accordion-panel, .imp-accordion-panel, .neep-accordion-panel, .inova-accordion-panel),
+  .unv-nucleos :is(.natep-accordion-icon, .naia-accordion-icon, .nap-accordion-icon, .npc-accordion-icon, .cep-accordion-icon, .ceua-accordion-icon, .nuc-accordion-icon, .nex-accordion-icon, .da-accordion-icon, .imp-accordion-icon, .neep-accordion-icon, .inova-accordion-icon)::before,
+  .unv-nucleos :is(.natep-accordion-icon, .naia-accordion-icon, .nap-accordion-icon, .npc-accordion-icon, .cep-accordion-icon, .ceua-accordion-icon, .nuc-accordion-icon, .nex-accordion-icon, .da-accordion-icon, .imp-accordion-icon, .neep-accordion-icon, .inova-accordion-icon)::after,
+  .unv-nucleos :is(.natep-accordion-dot, .naia-accordion-dot, .nap-accordion-dot, .npc-accordion-dot, .cep-accordion-dot, .ceua-accordion-dot, .nuc-accordion-dot, .nex-accordion-dot, .da-accordion-dot, .imp-accordion-dot, .neep-accordion-dot, .inova-accordion-dot),
+  .unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card),
+  .unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card)::before,
+  .unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card)::after,
+  .unv-nucleos :is(.natep-hub-card__icon, .naia-hub-card__icon, .nap-hub-card__icon, .npc-hub-card__icon, .cep-hub-card__icon, .ceua-hub-card__icon, .nuc-hub-card__icon, .nex-hub-card__icon, .da-hub-card__icon, .imp-hub-card__icon, .neep-hub-card__icon, .inova-hub-card__icon),
+  .unv-nucleos :is(.natep-hub-card__cta, .naia-hub-card__cta, .nap-hub-card__cta, .npc-hub-card__cta, .cep-hub-card__cta, .ceua-hub-card__cta, .nuc-hub-card__cta, .nex-hub-card__cta, .da-hub-card__cta, .imp-hub-card__cta, .neep-hub-card__cta, .inova-hub-card__cta) .fi,
+  .unv-nucleos :is(.natep-toc-link, .naia-toc-link, .nap-toc-link, .npc-toc-link, .cep-toc-link, .ceua-toc-link, .nuc-toc-link, .nex-toc-link, .da-toc-link, .imp-toc-link, .neep-toc-link, .inova-toc-link),
+  .unv-nucleos :is(.natep-share__btn, .naia-share__btn, .nap-share__btn, .npc-share__btn, .cep-share__btn, .ceua-share__btn, .nuc-share__btn, .nex-share__btn, .da-share__btn, .imp-share__btn, .neep-share__btn, .inova-share__btn),
+  .unv-nucleos .unv-btn {
+    transition: none !important;
+  }
+}
+
+
+.unv-nucleos .unv-btn--ghost,
+.unv-nucleos a.unv-btn--ghost,
+.unv-nucleos button.unv-btn--ghost {
+  border-color: var(--unv-border);
+}
+.unv-nucleos .unv-btn--soft,
+.unv-nucleos a.unv-btn--soft,
+.unv-nucleos button.unv-btn--soft {
+  border-color: transparent;
+}
+.unv-nucleos .unv-btn:hover,
+.unv-nucleos .unv-btn:active {
+  box-shadow: none;
+  outline: none;
+  text-decoration: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm;
+  }
+
+  .unv-nucleos .unv-no-print,
+  .unv-nucleos :is(.natep-progress-track, .naia-progress-track, .nap-progress-track, .npc-progress-track, .cep-progress-track, .ceua-progress-track, .nuc-progress-track, .nex-progress-track, .da-progress-track, .imp-progress-track, .neep-progress-track, .inova-progress-track),
+  .unv-nucleos :is(.natep-toc, .naia-toc, .nap-toc, .npc-toc, .cep-toc, .ceua-toc, .nuc-toc, .nex-toc, .da-toc, .imp-toc, .neep-toc, .inova-toc),
+  .unv-nucleos :is(.natep-toc-mobile, .naia-toc-mobile, .nap-toc-mobile, .npc-toc-mobile, .cep-toc-mobile, .ceua-toc-mobile, .nuc-toc-mobile, .nex-toc-mobile, .da-toc-mobile, .imp-toc-mobile, .neep-toc-mobile, .inova-toc-mobile),
+  .unv-nucleos :is(.natep-utility-bar, .naia-utility-bar, .nap-utility-bar, .npc-utility-bar, .cep-utility-bar, .ceua-utility-bar, .nuc-utility-bar, .nex-utility-bar, .da-utility-bar, .imp-utility-bar, .neep-utility-bar, .inova-utility-bar),
+  .unv-nucleos :is(.natep-breadcrumb, .naia-breadcrumb, .nap-breadcrumb, .npc-breadcrumb, .cep-breadcrumb, .ceua-breadcrumb, .nuc-breadcrumb, .nex-breadcrumb, .da-breadcrumb, .imp-breadcrumb, .neep-breadcrumb, .inova-breadcrumb),
+  .unv-nucleos :is(.natep-share-bar, .naia-share-bar, .nap-share-bar, .npc-share-bar, .cep-share-bar, .ceua-share-bar, .nuc-share-bar, .nex-share-bar, .da-share-bar, .imp-share-bar, .neep-share-bar, .inova-share-bar),
+  .unv-nucleos :is(.natep-toast, .naia-toast, .nap-toast, .npc-toast, .cep-toast, .ceua-toast, .nuc-toast, .nex-toast, .da-toast, .imp-toast, .neep-toast, .inova-toast) {
+    display: none !important;
+  }
+
+  .unv-nucleos {
+    color: #000000 !important;
+    background: #ffffff !important;
+  }
+
+  .unv-nucleos :is(.natep-hero, .naia-hero, .nap-hero, .npc-hero, .cep-hero, .ceua-hero, .nuc-hero, .nex-hero, .da-hero, .imp-hero, .neep-hero, .inova-hero) {
+    background: #ffffff !important;
+    color: var(--unv-green-800) !important;
+    border-bottom: 2px solid var(--unv-green-800) !important;
+  }
+
+  .unv-nucleos :is(.natep-hero__inner, .naia-hero__inner, .nap-hero__inner, .npc-hero__inner, .cep-hero__inner, .ceua-hero__inner, .nuc-hero__inner, .nex-hero__inner, .da-hero__inner, .imp-hero__inner, .neep-hero__inner, .inova-hero__inner) {
+    padding-block: 1rem !important;
+  }
+
+  .unv-nucleos :is(.natep-hero__title, .naia-hero__title, .nap-hero__title, .npc-hero__title, .cep-hero__title, .ceua-hero__title, .nuc-hero__title, .nex-hero__title, .da-hero__title, .imp-hero__title, .neep-hero__title, .inova-hero__title),
+  .unv-nucleos :is(.natep-hero__lead, .naia-hero__lead, .nap-hero__lead, .npc-hero__lead, .cep-hero__lead, .ceua-hero__lead, .nuc-hero__lead, .nex-hero__lead, .da-hero__lead, .imp-hero__lead, .neep-hero__lead, .inova-hero__lead),
+  .unv-nucleos :is(.natep-eyebrow, .naia-eyebrow, .nap-eyebrow, .npc-eyebrow, .cep-eyebrow, .ceua-eyebrow, .nuc-eyebrow, .nex-eyebrow, .da-eyebrow, .imp-eyebrow, .neep-eyebrow, .inova-eyebrow) {
+    color: var(--unv-green-800) !important;
+  }
+
+  .unv-nucleos :is(.natep-hero__art, .naia-hero__art, .nap-hero__art, .npc-hero__art, .cep-hero__art, .ceua-hero__art, .nuc-hero__art, .nex-hero__art, .da-hero__art, .imp-hero__art, .neep-hero__art, .inova-hero__art) {
+    display: none !important;
+  }
+
+  .unv-nucleos :is(.natep-hero, .naia-hero, .nap-hero, .npc-hero, .cep-hero, .ceua-hero, .nuc-hero, .nex-hero, .da-hero, .imp-hero, .neep-hero, .inova-hero)::before {
+    display: none !important;
+  }
+
+  .unv-nucleos :is(.natep-hero, .naia-hero, .nap-hero, .npc-hero, .cep-hero, .ceua-hero, .nuc-hero, .nex-hero, .da-hero, .imp-hero, .neep-hero, .inova-hero)::after {
+    display: none !important;
+  }
+
+  .unv-nucleos :is(.natep-shell, .naia-shell, .nap-shell, .npc-shell, .cep-shell, .ceua-shell, .nuc-shell, .nex-shell, .da-shell, .imp-shell, .neep-shell, .inova-shell) {
+    padding-block: 1rem !important;
+  }
+
+  .unv-nucleos :is(.natep-layout, .naia-layout, .nap-layout, .npc-layout, .cep-layout, .ceua-layout, .nuc-layout, .nex-layout, .da-layout, .imp-layout, .neep-layout, .inova-layout),
+  .unv-nucleos :is(.natep-content, .naia-content, .nap-content, .npc-content, .cep-content, .ceua-content, .nuc-content, .nex-content, .da-content, .imp-content, .neep-content, .inova-content),
+  .unv-nucleos :is(.natep-section, .naia-section, .nap-section, .npc-section, .cep-section, .ceua-section, .nuc-section, .nex-section, .da-section, .imp-section, .neep-section, .inova-section),
+  .unv-nucleos :is(.natep-accordion, .naia-accordion, .nap-accordion, .npc-accordion, .cep-accordion, .ceua-accordion, .nuc-accordion, .nex-accordion, .da-accordion, .imp-accordion, .neep-accordion, .inova-accordion),
+  .unv-nucleos :is(.natep-accordion-inner, .naia-accordion-inner, .nap-accordion-inner, .npc-accordion-inner, .cep-accordion-inner, .ceua-accordion-inner, .nuc-accordion-inner, .nex-accordion-inner, .da-accordion-inner, .imp-accordion-inner, .neep-accordion-inner, .inova-accordion-inner) {
+    display: block !important;
+  }
+
+  .unv-nucleos :is(.natep-section, .naia-section, .nap-section, .npc-section, .cep-section, .ceua-section, .nuc-section, .nex-section, .da-section, .imp-section, .neep-section, .inova-section) + :is(.natep-section, .naia-section, .nap-section, .npc-section, .cep-section, .ceua-section, .nuc-section, .nex-section, .da-section, .imp-section, .neep-section, .inova-section) {
+    margin-top: var(--unv-space-8) !important;
+  }
+
+  .unv-nucleos :is(.natep-section, .naia-section, .nap-section, .npc-section, .cep-section, .ceua-section, .nuc-section, .nex-section, .da-section, .imp-section, .neep-section, .inova-section) > * + *,
+  .unv-nucleos :is(.natep-accordion, .naia-accordion, .nap-accordion, .npc-accordion, .cep-accordion, .ceua-accordion, .nuc-accordion, .nex-accordion, .da-accordion, .imp-accordion, .neep-accordion, .inova-accordion) > * + *,
+  .unv-nucleos :is(.natep-accordion-inner, .naia-accordion-inner, .nap-accordion-inner, .npc-accordion-inner, .cep-accordion-inner, .ceua-accordion-inner, .nuc-accordion-inner, .nex-accordion-inner, .da-accordion-inner, .imp-accordion-inner, .neep-accordion-inner, .inova-accordion-inner) > * + * {
+    margin-top: var(--unv-space-3) !important;
+  }
+
+  .unv-nucleos :is(.natep-accordion-item, .naia-accordion-item, .nap-accordion-item, .npc-accordion-item, .cep-accordion-item, .ceua-accordion-item, .nuc-accordion-item, .nex-accordion-item, .da-accordion-item, .imp-accordion-item, .neep-accordion-item, .inova-accordion-item),
+  .unv-nucleos :is(.natep-table-wrap, .naia-table-wrap, .nap-table-wrap, .npc-table-wrap, .cep-table-wrap, .ceua-table-wrap, .nuc-table-wrap, .nex-table-wrap, .da-table-wrap, .imp-table-wrap, .neep-table-wrap, .inova-table-wrap):has(tbody tr:nth-child(-n + 4):last-child) {
+    break-inside: avoid;
+  }
+
+  .unv-nucleos [data-reveal],
+  .unv-nucleos .unv-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .unv-nucleos :is(.natep-accordion-panel, .naia-accordion-panel, .nap-accordion-panel, .npc-accordion-panel, .cep-accordion-panel, .ceua-accordion-panel, .nuc-accordion-panel, .nex-accordion-panel, .da-accordion-panel, .imp-accordion-panel, .neep-accordion-panel, .inova-accordion-panel) {
+    grid-template-rows: 1fr !important;
+  }
+
+  .unv-nucleos :is(.natep-accordion-inner, .naia-accordion-inner, .nap-accordion-inner, .npc-accordion-inner, .cep-accordion-inner, .ceua-accordion-inner, .nuc-accordion-inner, .nex-accordion-inner, .da-accordion-inner, .imp-accordion-inner, .neep-accordion-inner, .inova-accordion-inner) {
+    overflow: visible !important;
+    padding-bottom: var(--unv-space-4) !important;
+  }
+
+  .unv-nucleos :is(.natep-accordion-icon, .naia-accordion-icon, .nap-accordion-icon, .npc-accordion-icon, .cep-accordion-icon, .ceua-accordion-icon, .nuc-accordion-icon, .nex-accordion-icon, .da-accordion-icon, .imp-accordion-icon, .neep-accordion-icon, .inova-accordion-icon),
+  .unv-nucleos :is(.natep-accordion-dot, .naia-accordion-dot, .nap-accordion-dot, .npc-accordion-dot, .cep-accordion-dot, .ceua-accordion-dot, .nuc-accordion-dot, .nex-accordion-dot, .da-accordion-dot, .imp-accordion-dot, .neep-accordion-dot, .inova-accordion-dot) {
+    display: none !important;
+  }
+
+  .unv-nucleos :is(.natep-accordion-item, .naia-accordion-item, .nap-accordion-item, .npc-accordion-item, .cep-accordion-item, .ceua-accordion-item, .nuc-accordion-item, .nex-accordion-item, .da-accordion-item, .imp-accordion-item, .neep-accordion-item, .inova-accordion-item) {
+    border: 1px solid #d1d5db !important;
+    box-shadow: none !important;
+  }
+
+  .unv-nucleos :is(.natep-table-wrap, .naia-table-wrap, .nap-table-wrap, .npc-table-wrap, .cep-table-wrap, .ceua-table-wrap, .nuc-table-wrap, .nex-table-wrap, .da-table-wrap, .imp-table-wrap, .neep-table-wrap, .inova-table-wrap) {
+    position: static !important;
+    overflow: visible !important;
+    border-color: #d1d5db !important;
+  }
+
+  .unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) {
+    min-width: 0 !important;
+    font-size: 10pt;
+  }
+
+  .unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) thead {
+    display: table-header-group;
+  }
+
+  .unv-nucleos :is(.natep-hub-grid, .naia-hub-grid, .nap-hub-grid, .npc-hub-grid, .cep-hub-grid, .ceua-hub-grid, .nuc-hub-grid, .nex-hub-grid, .da-hub-grid, .imp-hub-grid, .neep-hub-grid, .inova-hub-grid) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .unv-nucleos :is(.natep-hub-card__cta, .naia-hub-card__cta, .nap-hub-card__cta, .npc-hub-card__cta, .cep-hub-card__cta, .ceua-hub-card__cta, .nuc-hub-card__cta, .nex-hub-card__cta, .da-hub-card__cta, .imp-hub-card__cta, .neep-hub-card__cta, .inova-hub-card__cta) {
+    display: none !important;
+  }
+
+  .unv-nucleos :is(.natep-hub-card, .naia-hub-card, .nap-hub-card, .npc-hub-card, .cep-hub-card, .ceua-hub-card, .nuc-hub-card, .nex-hub-card, .da-hub-card, .imp-hub-card, .neep-hub-card, .inova-hub-card),
+  .unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) tr,
+  .unv-nucleos :is(.natep-icon-card, .naia-icon-card, .nap-icon-card, .npc-icon-card, .cep-icon-card, .ceua-icon-card, .nuc-icon-card, .nex-icon-card, .da-icon-card, .imp-icon-card, .neep-icon-card, .inova-icon-card),
+  .unv-nucleos :is(.natep-callout, .naia-callout, .nap-callout, .npc-callout, .cep-callout, .ceua-callout, .nuc-callout, .nex-callout, .da-callout, .imp-callout, .neep-callout, .inova-callout),
+  .unv-nucleos :is(.natep-timeline__item, .naia-timeline__item, .nap-timeline__item, .npc-timeline__item, .cep-timeline__item, .ceua-timeline__item, .nuc-timeline__item, .nex-timeline__item, .da-timeline__item, .imp-timeline__item, .neep-timeline__item, .inova-timeline__item) {
+    break-inside: avoid;
+  }
+
+  .unv-nucleos :is(.natep-heading, .naia-heading, .nap-heading, .npc-heading, .cep-heading, .ceua-heading, .nuc-heading, .nex-heading, .da-heading, .imp-heading, .neep-heading, .inova-heading),
+  .unv-nucleos :is(.natep-subheading, .naia-subheading, .nap-subheading, .npc-subheading, .cep-subheading, .ceua-subheading, .nuc-subheading, .nex-subheading, .da-subheading, .imp-subheading, .neep-subheading, .inova-subheading) {
+    break-after: avoid;
+  }
+
+  .unv-nucleos :is(.natep-text, .naia-text, .nap-text, .npc-text, .cep-text, .ceua-text, .nuc-text, .nex-text, .da-text, .imp-text, .neep-text, .inova-text) {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .unv-nucleos a[href] {
+    color: #000000 !important;
+    text-decoration: underline;
+  }
+
+  .unv-nucleos a[href]::after {
+    content: "";
+  }
+}
+
+.unv-nucleos :is(.natep-list, .naia-list, .nap-list, .npc-list, .cep-list, .ceua-list, .nuc-list, .nex-list, .da-list, .imp-list, .neep-list, .inova-list) li + li {
+  margin-top: var(--unv-space-2);
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) th:is(.natep-table__actions, .naia-table__actions, .nap-table__actions, .npc-table__actions, .cep-table__actions, .ceua-table__actions, .nuc-table__actions, .nex-table__actions, .da-table__actions, .imp-table__actions, .neep-table__actions, .inova-table__actions),
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) td:is(.natep-table__actions, .naia-table__actions, .nap-table__actions, .npc-table__actions, .cep-table__actions, .ceua-table__actions, .nuc-table__actions, .nex-table__actions, .da-table__actions, .imp-table__actions, .neep-table__actions, .inova-table__actions) {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) tbody tr:hover {
+  background: rgba(232, 245, 238, 0.4);
+}
+
+.unv-nucleos :is(.natep-table__note, .naia-table__note, .nap-table__note, .npc-table__note, .cep-table__note, .ceua-table__note, .nuc-table__note, .nex-table__note, .da-table__note, .imp-table__note, .neep-table__note, .inova-table__note) {
+  display: block;
+  margin-top: var(--unv-space-1);
+  color: var(--unv-subtle);
+  font-size: var(--unv-text-xs);
+  font-weight: var(--unv-weight-regular);
+}
+
+.unv-nucleos :is(.natep-table__sep, .naia-table__sep, .nap-table__sep, .npc-table__sep, .cep-table__sep, .ceua-table__sep, .nuc-table__sep, .nex-table__sep, .da-table__sep, .imp-table__sep, .neep-table__sep, .inova-table__sep) {
+  margin-inline: var(--unv-space-2);
+  color: var(--unv-border-strong);
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) a:is(.natep-table__link--secondary, .naia-table__link--secondary, .nap-table__link--secondary, .npc-table__link--secondary, .cep-table__link--secondary, .ceua-table__link--secondary, .nuc-table__link--secondary, .nex-table__link--secondary, .da-table__link--secondary, .imp-table__link--secondary, .neep-table__link--secondary, .inova-table__link--secondary) {
+  color: var(--unv-muted);
+}
+
+.unv-nucleos :is(.natep-table, .naia-table, .nap-table, .npc-table, .cep-table, .ceua-table, .nuc-table, .nex-table, .da-table, .imp-table, .neep-table, .inova-table) a:is(.natep-table__link--secondary, .naia-table__link--secondary, .nap-table__link--secondary, .npc-table__link--secondary, .cep-table__link--secondary, .ceua-table__link--secondary, .nuc-table__link--secondary, .nex-table__link--secondary, .da-table__link--secondary, .imp-table__link--secondary, .neep-table__link--secondary, .inova-table__link--secondary):hover {
+  color: var(--unv-primary);
+}
+
+
+.unv-nucleos :is(.natep-edition, .naia-edition, .nap-edition, .npc-edition, .cep-edition, .ceua-edition, .nuc-edition, .nex-edition, .da-edition, .imp-edition, .neep-edition, .inova-edition) {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  padding-left: 2rem;
+  scroll-margin-top: var(--unv-anchor-offset);
+}
+
+
+.unv-nucleos :is(.natep-edition, .naia-edition, .nap-edition, .npc-edition, .cep-edition, .ceua-edition, .nuc-edition, .nex-edition, .da-edition, .imp-edition, .neep-edition, .inova-edition) + :is(.natep-edition, .naia-edition, .nap-edition, .npc-edition, .cep-edition, .ceua-edition, .nuc-edition, .nex-edition, .da-edition, .imp-edition, .neep-edition, .inova-edition) {
+  margin-top: 1.75rem;
+}
+
+
+.unv-nucleos :is(.natep-edition, .naia-edition, .nap-edition, .npc-edition, .cep-edition, .ceua-edition, .nuc-edition, .nex-edition, .da-edition, .imp-edition, .neep-edition, .inova-edition)::before {
+  content: "";
+  position: absolute;
+  top: 14px;
+  bottom: -3rem;
+  left: 11px;
+  width: 2px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #006837 0%, #008744 100%);
+}
+
+.unv-nucleos :is(.natep-edition, .naia-edition, .nap-edition, .npc-edition, .cep-edition, .ceua-edition, .nuc-edition, .nex-edition, .da-edition, .imp-edition, .neep-edition, .inova-edition):last-of-type::before {
+  bottom: 24px;
+  background: linear-gradient(180deg, #008744 0%, var(--unv-gold) 100%);
+}
+
+.unv-nucleos :is(.natep-edition__marker, .naia-edition__marker, .nap-edition__marker, .npc-edition__marker, .cep-edition__marker, .ceua-edition__marker, .nuc-edition__marker, .nex-edition__marker, .da-edition__marker, .imp-edition__marker, .neep-edition__marker, .inova-edition__marker) {
+  position: absolute;
+  top: 0.2rem;
+  left: 0;
+  z-index: 2;
+  display: flex;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #e8f5ee;
+  border-radius: 9999px;
+  background: #006837;
+  box-shadow: 0 0 0 1px rgba(0, 104, 55, 0.25);
+  color: #ffffff;
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.unv-nucleos :is(.natep-edition--gold, .naia-edition--gold, .nap-edition--gold, .npc-edition--gold, .cep-edition--gold, .ceua-edition--gold, .nuc-edition--gold, .nex-edition--gold, .da-edition--gold, .imp-edition--gold, .neep-edition--gold, .inova-edition--gold) :is(.natep-edition__marker, .naia-edition__marker, .nap-edition__marker, .npc-edition__marker, .cep-edition__marker, .ceua-edition__marker, .nuc-edition__marker, .nex-edition__marker, .da-edition__marker, .imp-edition__marker, .neep-edition__marker, .inova-edition__marker) {
+  border-color: var(--unv-gold-soft);
+  background: var(--unv-gold);
+  box-shadow: 0 0 0 1px rgba(184, 134, 11, 0.35);
+}
+
+.unv-nucleos :is(.natep-edition__head, .naia-edition__head, .nap-edition__head, .npc-edition__head, .cep-edition__head, .ceua-edition__head, .nuc-edition__head, .nex-edition__head, .da-edition__head, .imp-edition__head, .neep-edition__head, .inova-edition__head) {
+  display: grid;
+  gap: 0.5rem;
+}
+
+
+.unv-nucleos :is(.natep-edition__badge, .naia-edition__badge, .nap-edition__badge, .npc-edition__badge, .cep-edition__badge, .ceua-edition__badge, .nuc-edition__badge, .nex-edition__badge, .da-edition__badge, .imp-edition__badge, .neep-edition__badge, .inova-edition__badge) {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.375rem;
+  margin: 0;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 9999px;
+  background: #e8f5ee;
+  color: #004d25;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.unv-nucleos :is(.natep-edition__badge, .naia-edition__badge, .nap-edition__badge, .npc-edition__badge, .cep-edition__badge, .ceua-edition__badge, .nuc-edition__badge, .nex-edition__badge, .da-edition__badge, .imp-edition__badge, .neep-edition__badge, .inova-edition__badge) .fi {
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.unv-nucleos :is(.natep-edition--gold, .naia-edition--gold, .nap-edition--gold, .npc-edition--gold, .cep-edition--gold, .ceua-edition--gold, .nuc-edition--gold, .nex-edition--gold, .da-edition--gold, .imp-edition--gold, .neep-edition--gold, .inova-edition--gold) :is(.natep-edition__badge, .naia-edition__badge, .nap-edition__badge, .npc-edition__badge, .cep-edition__badge, .ceua-edition__badge, .nuc-edition__badge, .nex-edition__badge, .da-edition__badge, .imp-edition__badge, .neep-edition__badge, .inova-edition__badge) {
+  border-color: rgba(252, 211, 77, 0.8);
+  background: var(--unv-gold-soft);
+  color: var(--unv-gold-ink);
+}
+
+.unv-nucleos :is(.natep-edition__title, .naia-edition__title, .nap-edition__title, .npc-edition__title, .cep-edition__title, .ceua-edition__title, .nuc-edition__title, .nex-edition__title, .da-edition__title, .imp-edition__title, .neep-edition__title, .inova-edition__title) {
+  margin: 0;
+  color: #111827;
+  font-family: var(--unv-font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.75rem;
+  letter-spacing: -0.015em;
+}
+
+.unv-nucleos :is(.natep-edition__lead, .naia-edition__lead, .nap-edition__lead, .npc-edition__lead, .cep-edition__lead, .ceua-edition__lead, .nuc-edition__lead, .nex-edition__lead, .da-edition__lead, .imp-edition__lead, .neep-edition__lead, .inova-edition__lead) {
+  margin: 0;
+  color: #495057;
+  font-size: 0.875rem;
+  line-height: 1.625;
+}
+
+.unv-nucleos :is(.natep-award-grid, .naia-award-grid, .nap-award-grid, .npc-award-grid, .cep-award-grid, .ceua-award-grid, .nuc-award-grid, .nex-award-grid, .da-award-grid, .imp-award-grid, .neep-award-grid, .inova-award-grid) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.875rem;
+}
+
+.unv-nucleos :is(.natep-award-card, .naia-award-card, .nap-award-card, .npc-award-card, .cep-award-card, .ceua-award-card, .nuc-award-card, .nex-award-card, .da-award-card, .imp-award-card, .neep-award-card, .inova-award-card) {
+  padding: 1rem;
+  border: 1px solid #e9ecef;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.unv-nucleos :is(.natep-award-card, .naia-award-card, .nap-award-card, .npc-award-card, .cep-award-card, .ceua-award-card, .nuc-award-card, .nex-award-card, .da-award-card, .imp-award-card, .neep-award-card, .inova-award-card):hover {
+  border-color: rgba(0, 104, 55, 0.4);
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+.unv-nucleos :is(.natep-award-card--gold, .naia-award-card--gold, .nap-award-card--gold, .npc-award-card--gold, .cep-award-card--gold, .ceua-award-card--gold, .nuc-award-card--gold, .nex-award-card--gold, .da-award-card--gold, .imp-award-card--gold, .neep-award-card--gold, .inova-award-card--gold) {
+  border-color: rgba(253, 230, 138, 0.8);
+  background: linear-gradient(to bottom right, #ffffff, rgba(254, 249, 231, 0.4));
+}
+
+.unv-nucleos :is(.natep-award-card--gold, .naia-award-card--gold, .nap-award-card--gold, .npc-award-card--gold, .cep-award-card--gold, .ceua-award-card--gold, .nuc-award-card--gold, .nex-award-card--gold, .da-award-card--gold, .imp-award-card--gold, .neep-award-card--gold, .inova-award-card--gold):hover {
+  border-color: rgba(184, 134, 11, 0.6);
+}
+
+.unv-nucleos :is(.natep-award-card__main, .naia-award-card__main, .nap-award-card__main, .npc-award-card__main, .cep-award-card__main, .ceua-award-card__main, .nuc-award-card__main, .nex-award-card__main, .da-award-card__main, .imp-award-card__main, .neep-award-card__main, .inova-award-card__main) {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.unv-nucleos :is(.natep-award-card__name, .naia-award-card__name, .nap-award-card__name, .npc-award-card__name, .cep-award-card__name, .ceua-award-card__name, .nuc-award-card__name, .nex-award-card__name, .da-award-card__name, .imp-award-card__name, .neep-award-card__name, .inova-award-card__name) {
+  margin: 0;
+  color: #212529;
+  font-family: var(--unv-font-heading);
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.7;
+  letter-spacing: normal;
+}
+
+.unv-nucleos :is(.natep-award-card__course, .naia-award-card__course, .nap-award-card__course, .npc-award-card__course, .cep-award-card__course, .ceua-award-card__course, .nuc-award-card__course, .nex-award-card__course, .da-award-card__course, .imp-award-card__course, .neep-award-card__course, .inova-award-card__course) {
+  margin: 0.125rem 0 0;
+  color: #495057;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+}
+
+
+.unv-nucleos :is(.natep-award-group, .naia-award-group, .nap-award-group, .npc-award-group, .cep-award-group, .ceua-award-group, .nuc-award-group, .nex-award-group, .da-award-group, .imp-award-group, .neep-award-group, .inova-award-group) {
+  margin: 0;
+  color: #495057;
+  font-family: var(--unv-font-heading);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: -0.015em;
+}
+
+
+.unv-nucleos :is(.natep-award-card__campus, .naia-award-card__campus, .nap-award-card__campus, .npc-award-card__campus, .cep-award-card__campus, .ceua-award-card__campus, .nuc-award-card__campus, .nex-award-card__campus, .da-award-card__campus, .imp-award-card__campus, .neep-award-card__campus, .inova-award-card__campus) {
+  margin: 0.125rem 0 0;
+  color: rgba(73, 80, 87, 0.8);
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.7;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.unv-nucleos :is(.natep-award-card__icon, .naia-award-card__icon, .nap-award-card__icon, .npc-award-card__icon, .cep-award-card__icon, .ceua-award-card__icon, .nuc-award-card__icon, .nex-award-card__icon, .da-award-card__icon, .imp-award-card__icon, .neep-award-card__icon, .inova-award-card__icon) {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  background: #e8f5ee;
+  color: #006837;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.unv-nucleos :is(.natep-award-card--gold, .naia-award-card--gold, .nap-award-card--gold, .npc-award-card--gold, .cep-award-card--gold, .ceua-award-card--gold, .nuc-award-card--gold, .nex-award-card--gold, .da-award-card--gold, .imp-award-card--gold, .neep-award-card--gold, .inova-award-card--gold) :is(.natep-award-card__icon, .naia-award-card__icon, .nap-award-card__icon, .npc-award-card__icon, .cep-award-card__icon, .ceua-award-card__icon, .nuc-award-card__icon, .nex-award-card__icon, .da-award-card__icon, .imp-award-card__icon, .neep-award-card__icon, .inova-award-card__icon) {
+  background: var(--unv-gold-soft);
+  box-shadow: 0 0 0 1px rgba(252, 211, 77, 0.6);
+  color: var(--unv-gold);
+}
+
+
+.unv-nucleos :is(.natep-edition__notice, .naia-edition__notice, .nap-edition__notice, .npc-edition__notice, .cep-edition__notice, .ceua-edition__notice, .nuc-edition__notice, .nex-edition__notice, .da-edition__notice, .imp-edition__notice, .neep-edition__notice, .inova-edition__notice) {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #a7f3d0;
+  border-radius: 0.75rem;
+  background: #e8f5ee;
+  color: #004d25;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+}
+
+.unv-nucleos :is(.natep-edition__notice, .naia-edition__notice, .nap-edition__notice, .npc-edition__notice, .cep-edition__notice, .ceua-edition__notice, .nuc-edition__notice, .nex-edition__notice, .da-edition__notice, .imp-edition__notice, .neep-edition__notice, .inova-edition__notice) .fi {
+  flex: none;
+  color: #006837;
+  font-size: 1rem;
+}
+
+.unv-nucleos :is(.natep-edition__notice, .naia-edition__notice, .nap-edition__notice, .npc-edition__notice, .cep-edition__notice, .ceua-edition__notice, .nuc-edition__notice, .nex-edition__notice, .da-edition__notice, .imp-edition__notice, .neep-edition__notice, .inova-edition__notice) strong {
+  font-weight: 700;
+}
+
+@media (min-width: 640px) {
+  .unv-nucleos :is(.natep-edition__title, .naia-edition__title, .nap-edition__title, .npc-edition__title, .cep-edition__title, .ceua-edition__title, .nuc-edition__title, .nex-edition__title, .da-edition__title, .imp-edition__title, .neep-edition__title, .inova-edition__title) {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .unv-nucleos :is(.natep-edition__lead, .naia-edition__lead, .nap-edition__lead, .npc-edition__lead, .cep-edition__lead, .ceua-edition__lead, .nuc-edition__lead, .nex-edition__lead, .da-edition__lead, .imp-edition__lead, .neep-edition__lead, .inova-edition__lead) {
+    font-size: 0.96rem;
+  }
+
+  .unv-nucleos :is(.natep-edition__notice, .naia-edition__notice, .nap-edition__notice, .npc-edition__notice, .cep-edition__notice, .ceua-edition__notice, .nuc-edition__notice, .nex-edition__notice, .da-edition__notice, .imp-edition__notice, .neep-edition__notice, .inova-edition__notice) {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}
+
+.unv-nucleos :is(.natep-gallery, .naia-gallery, .nap-gallery, .npc-gallery, .cep-gallery, .ceua-gallery, .nuc-gallery, .nex-gallery, .da-gallery, .imp-gallery, .neep-gallery, .inova-gallery) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--unv-space-4);
+}
+
+.unv-nucleos :is(.natep-gallery__item, .naia-gallery__item, .nap-gallery__item, .npc-gallery__item, .cep-gallery__item, .ceua-gallery__item, .nuc-gallery__item, .nex-gallery__item, .da-gallery__item, .imp-gallery__item, .neep-gallery__item, .inova-gallery__item) {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--unv-border);
+  border-radius: var(--unv-radius-md);
+  background: var(--unv-surface);
+  box-shadow: var(--unv-shadow-sm);
+  cursor: zoom-in;
+}
+
+.unv-nucleos :is(.natep-gallery__frame, .naia-gallery__frame, .nap-gallery__frame, .npc-gallery__frame, .cep-gallery__frame, .ceua-gallery__frame, .nuc-gallery__frame, .nex-gallery__frame, .da-gallery__frame, .imp-gallery__frame, .neep-gallery__frame, .inova-gallery__frame) {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--unv-surface-alt);
+}
+
+.unv-nucleos :is(.natep-gallery__frame, .naia-gallery__frame, .nap-gallery__frame, .npc-gallery__frame, .cep-gallery__frame, .ceua-gallery__frame, .nuc-gallery__frame, .nex-gallery__frame, .da-gallery__frame, .imp-gallery__frame, .neep-gallery__frame, .inova-gallery__frame) img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--unv-duration-base) var(--unv-ease-out);
+}
+
+.unv-nucleos :is(.natep-gallery__item, .naia-gallery__item, .nap-gallery__item, .npc-gallery__item, .cep-gallery__item, .ceua-gallery__item, .nuc-gallery__item, .nex-gallery__item, .da-gallery__item, .imp-gallery__item, .neep-gallery__item, .inova-gallery__item):hover :is(.natep-gallery__frame, .naia-gallery__frame, .nap-gallery__frame, .npc-gallery__frame, .cep-gallery__frame, .ceua-gallery__frame, .nuc-gallery__frame, .nex-gallery__frame, .da-gallery__frame, .imp-gallery__frame, .neep-gallery__frame, .inova-gallery__frame) img,
+.unv-nucleos :is(.natep-gallery__item, .naia-gallery__item, .nap-gallery__item, .npc-gallery__item, .cep-gallery__item, .ceua-gallery__item, .nuc-gallery__item, .nex-gallery__item, .da-gallery__item, .imp-gallery__item, .neep-gallery__item, .inova-gallery__item):focus-visible :is(.natep-gallery__frame, .naia-gallery__frame, .nap-gallery__frame, .npc-gallery__frame, .cep-gallery__frame, .ceua-gallery__frame, .nuc-gallery__frame, .nex-gallery__frame, .da-gallery__frame, .imp-gallery__frame, .neep-gallery__frame, .inova-gallery__frame) img {
+  transform: scale(1.05);
+}
+
+.unv-nucleos :is(.natep-gallery__badge, .naia-gallery__badge, .nap-gallery__badge, .npc-gallery__badge, .cep-gallery__badge, .ceua-gallery__badge, .nuc-gallery__badge, .nex-gallery__badge, .da-gallery__badge, .imp-gallery__badge, .neep-gallery__badge, .inova-gallery__badge) {
+  position: absolute;
+  top: var(--unv-space-2);
+  left: var(--unv-space-2);
+  padding: 0.125rem var(--unv-space-2);
+  border-radius: var(--unv-radius-full);
+  background: var(--unv-green-900);
+  color: var(--unv-on-inverse);
+  font-size: 0.6875rem;
+  font-weight: var(--unv-weight-bold);
+}
+
+.unv-nucleos :is(.natep-gallery__caption, .naia-gallery__caption, .nap-gallery__caption, .npc-gallery__caption, .cep-gallery__caption, .ceua-gallery__caption, .nuc-gallery__caption, .nex-gallery__caption, .da-gallery__caption, .imp-gallery__caption, .neep-gallery__caption, .inova-gallery__caption) {
+  display: block;
+  padding: var(--unv-space-3);
+  color: var(--unv-ink);
+  font-size: var(--unv-text-xs);
+  font-weight: var(--unv-weight-bold);
+  line-height: var(--unv-leading-snug);
+  text-align: left;
+}
+
+.unv-nucleos :is(.natep-gallery__zoom, .naia-gallery__zoom, .nap-gallery__zoom, .npc-gallery__zoom, .cep-gallery__zoom, .ceua-gallery__zoom, .nuc-gallery__zoom, .nex-gallery__zoom, .da-gallery__zoom, .imp-gallery__zoom, .neep-gallery__zoom, .inova-gallery__zoom) {
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 4 / 3;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 77, 37, 0.45);
+}
+
+.unv-nucleos :is(.natep-gallery__item, .naia-gallery__item, .nap-gallery__item, .npc-gallery__item, .cep-gallery__item, .ceua-gallery__item, .nuc-gallery__item, .nex-gallery__item, .da-gallery__item, .imp-gallery__item, .neep-gallery__item, .inova-gallery__item):hover :is(.natep-gallery__zoom, .naia-gallery__zoom, .nap-gallery__zoom, .npc-gallery__zoom, .cep-gallery__zoom, .ceua-gallery__zoom, .nuc-gallery__zoom, .nex-gallery__zoom, .da-gallery__zoom, .imp-gallery__zoom, .neep-gallery__zoom, .inova-gallery__zoom),
+.unv-nucleos :is(.natep-gallery__item, .naia-gallery__item, .nap-gallery__item, .npc-gallery__item, .cep-gallery__item, .ceua-gallery__item, .nuc-gallery__item, .nex-gallery__item, .da-gallery__item, .imp-gallery__item, .neep-gallery__item, .inova-gallery__item):focus-visible :is(.natep-gallery__zoom, .naia-gallery__zoom, .nap-gallery__zoom, .npc-gallery__zoom, .cep-gallery__zoom, .ceua-gallery__zoom, .nuc-gallery__zoom, .nex-gallery__zoom, .da-gallery__zoom, .imp-gallery__zoom, .neep-gallery__zoom, .inova-gallery__zoom) {
+  display: flex;
+  color: var(--unv-on-inverse);
+  font-size: 1rem;
+}
+
+@media (min-width: 640px) {
+  .unv-nucleos :is(.natep-award-grid, .naia-award-grid, .nap-award-grid, .npc-award-grid, .cep-award-grid, .ceua-award-grid, .nuc-award-grid, .nex-award-grid, .da-award-grid, .imp-award-grid, .neep-award-grid, .inova-award-grid),
+  .unv-nucleos :is(.natep-gallery, .naia-gallery, .nap-gallery, .npc-gallery, .cep-gallery, .ceua-gallery, .nuc-gallery, .nex-gallery, .da-gallery, .imp-gallery, .neep-gallery, .inova-gallery) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .unv-nucleos :is(.natep-gallery, .naia-gallery, .nap-gallery, .npc-gallery, .cep-gallery, .ceua-gallery, .nuc-gallery, .nex-gallery, .da-gallery, .imp-gallery, .neep-gallery, .inova-gallery) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+
+.unv-nucleos :is(.natep-search-bar, .naia-search-bar, .nap-search-bar, .npc-search-bar, .cep-search-bar, .ceua-search-bar, .nuc-search-bar, .nex-search-bar, .da-search-bar, .imp-search-bar, .neep-search-bar, .inova-search-bar) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.unv-nucleos :is(.natep-search-bar__field, .naia-search-bar__field, .nap-search-bar__field, .npc-search-bar__field, .cep-search-bar__field, .ceua-search-bar__field, .nuc-search-bar__field, .nex-search-bar__field, .da-search-bar__field, .imp-search-bar__field, .neep-search-bar__field, .inova-search-bar__field) {
+  position: relative;
+  flex: 1 1 0%;
+  max-width: 28rem;
+}
+
+.unv-nucleos :is(.natep-search-bar__icon, .naia-search-bar__icon, .nap-search-bar__icon, .npc-search-bar__icon, .cep-search-bar__icon, .ceua-search-bar__icon, .nuc-search-bar__icon, .nex-search-bar__icon, .da-search-bar__icon, .imp-search-bar__icon, .neep-search-bar__icon, .inova-search-bar__icon) {
+  position: absolute;
+  top: 50%;
+  left: 0.875rem;
+  color: #9ca3af;
+  font-size: 0.875rem;
+  line-height: 1;
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.unv-nucleos :is(.natep-search-bar__input, .naia-search-bar__input, .nap-search-bar__input, .npc-search-bar__input, .cep-search-bar__input, .ceua-search-bar__input, .nuc-search-bar__input, .nex-search-bar__input, .da-search-bar__input, .imp-search-bar__input, .neep-search-bar__input, .inova-search-bar__input) {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 0.625rem 1rem 0.625rem 2.5rem;
+  border: 1px solid #e9ecef;
+  border-radius: 0.75rem;
+  background: #f8f9fa;
+  color: #212529;
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.unv-nucleos :is(.natep-search-bar__input, .naia-search-bar__input, .nap-search-bar__input, .npc-search-bar__input, .cep-search-bar__input, .ceua-search-bar__input, .nuc-search-bar__input, .nex-search-bar__input, .da-search-bar__input, .imp-search-bar__input, .neep-search-bar__input, .inova-search-bar__input)::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
+
+.unv-nucleos :is(.natep-search-bar__input, .naia-search-bar__input, .nap-search-bar__input, .npc-search-bar__input, .cep-search-bar__input, .ceua-search-bar__input, .nuc-search-bar__input, .nex-search-bar__input, .da-search-bar__input, .imp-search-bar__input, .neep-search-bar__input, .inova-search-bar__input):focus {
+  outline: none;
+  border-color: #006837;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px rgba(0, 104, 55, 0.2);
+}
+
+.unv-nucleos :is(.natep-search-bar__count, .naia-search-bar__count, .nap-search-bar__count, .npc-search-bar__count, .cep-search-bar__count, .ceua-search-bar__count, .nuc-search-bar__count, .nex-search-bar__count, .da-search-bar__count, .imp-search-bar__count, .neep-search-bar__count, .inova-search-bar__count) {
+  color: #495057;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+}
+
+@media (min-width: 640px) {
+  .unv-nucleos :is(.natep-search-bar, .naia-search-bar, .nap-search-bar, .npc-search-bar, .cep-search-bar, .ceua-search-bar, .nuc-search-bar, .nex-search-bar, .da-search-bar, .imp-search-bar, .neep-search-bar, .inova-search-bar) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.unv-nucleos :is(.natep-edition-search__empty, .naia-edition-search__empty, .nap-edition-search__empty, .npc-edition-search__empty, .cep-edition-search__empty, .ceua-edition-search__empty, .nuc-edition-search__empty, .nex-edition-search__empty, .da-edition-search__empty, .imp-edition-search__empty, .neep-edition-search__empty, .inova-edition-search__empty) {
+  margin: 0;
+  padding: var(--unv-space-6);
+  border: 1px dashed var(--unv-border-strong);
+  border-radius: var(--unv-radius-md);
+  background: var(--unv-surface-alt);
+  color: var(--unv-muted);
+  font-size: var(--unv-text-sm);
+  text-align: center;
+}
+
+.unv-nucleos :is(.natep-edition, .naia-edition, .nap-edition, .npc-edition, .cep-edition, .ceua-edition, .nuc-edition, .nex-edition, .da-edition, .imp-edition, .neep-edition, .inova-edition)[hidden],
+.unv-nucleos :is(.natep-award-card, .naia-award-card, .nap-award-card, .npc-award-card, .cep-award-card, .ceua-award-card, .nuc-award-card, .nex-award-card, .da-award-card, .imp-award-card, .neep-award-card, .inova-award-card)[hidden] {
+  display: none !important;
+}
+
+.unv-nucleos :is(.natep-gallery__item, .naia-gallery__item, .nap-gallery__item, .npc-gallery__item, .cep-gallery__item, .ceua-gallery__item, .nuc-gallery__item, .nex-gallery__item, .da-gallery__item, .imp-gallery__item, .neep-gallery__item, .inova-gallery__item)[hidden] {
+  display: none !important;
+}
+
+.unv-nucleos :is(.natep-gallery-toolbar, .naia-gallery-toolbar, .nap-gallery-toolbar, .npc-gallery-toolbar, .cep-gallery-toolbar, .ceua-gallery-toolbar, .nuc-gallery-toolbar, .nex-gallery-toolbar, .da-gallery-toolbar, .imp-gallery-toolbar, .neep-gallery-toolbar, .inova-gallery-toolbar) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--unv-space-4);
+}
+
+.unv-nucleos :is(.natep-gallery-toolbar__text, .naia-gallery-toolbar__text, .nap-gallery-toolbar__text, .npc-gallery-toolbar__text, .cep-gallery-toolbar__text, .ceua-gallery-toolbar__text, .nuc-gallery-toolbar__text, .nex-gallery-toolbar__text, .da-gallery-toolbar__text, .imp-gallery-toolbar__text, .neep-gallery-toolbar__text, .inova-gallery-toolbar__text) {
+  max-width: 72ch;
+  margin: var(--unv-space-2) 0 0;
+  color: var(--unv-muted);
+  font-size: var(--unv-text-sm);
+}
+
+.unv-nucleos :is(.natep-gallery-filters, .naia-gallery-filters, .nap-gallery-filters, .npc-gallery-filters, .cep-gallery-filters, .ceua-gallery-filters, .nuc-gallery-filters, .nex-gallery-filters, .da-gallery-filters, .imp-gallery-filters, .neep-gallery-filters, .inova-gallery-filters) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--unv-space-2);
+}
+
+.unv-nucleos :is(.natep-gallery-filters__btn, .naia-gallery-filters__btn, .nap-gallery-filters__btn, .npc-gallery-filters__btn, .cep-gallery-filters__btn, .ceua-gallery-filters__btn, .nuc-gallery-filters__btn, .nex-gallery-filters__btn, .da-gallery-filters__btn, .imp-gallery-filters__btn, .neep-gallery-filters__btn, .inova-gallery-filters__btn) {
+  padding: var(--unv-space-2) var(--unv-space-4);
+  border: 1px solid var(--unv-border);
+  border-radius: var(--unv-radius-full);
+  background: var(--unv-surface);
+  color: var(--unv-muted);
+  font: inherit;
+  font-size: var(--unv-text-xs);
+  font-weight: var(--unv-weight-bold);
+  cursor: pointer;
+}
+
+.unv-nucleos :is(.natep-gallery-filters__btn, .naia-gallery-filters__btn, .nap-gallery-filters__btn, .npc-gallery-filters__btn, .cep-gallery-filters__btn, .ceua-gallery-filters__btn, .nuc-gallery-filters__btn, .nex-gallery-filters__btn, .da-gallery-filters__btn, .imp-gallery-filters__btn, .neep-gallery-filters__btn, .inova-gallery-filters__btn):hover {
+  border-color: var(--unv-primary);
+  color: var(--unv-green-800);
+}
+
+.unv-nucleos :is(.natep-gallery-filters__btn, .naia-gallery-filters__btn, .nap-gallery-filters__btn, .npc-gallery-filters__btn, .cep-gallery-filters__btn, .ceua-gallery-filters__btn, .nuc-gallery-filters__btn, .nex-gallery-filters__btn, .da-gallery-filters__btn, .imp-gallery-filters__btn, .neep-gallery-filters__btn, .inova-gallery-filters__btn).is-active {
+  border-color: var(--unv-green-800);
+  background: var(--unv-green-800);
+  color: var(--unv-on-inverse);
+}
+
+@media (min-width: 640px) {
+  .unv-nucleos :is(.natep-gallery-toolbar, .naia-gallery-toolbar, .nap-gallery-toolbar, .npc-gallery-toolbar, .cep-gallery-toolbar, .ceua-gallery-toolbar, .nuc-gallery-toolbar, .nex-gallery-toolbar, .da-gallery-toolbar, .imp-gallery-toolbar, .neep-gallery-toolbar, .inova-gallery-toolbar) {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}
+
+.unv-nucleos :is(.natep-lightbox, .naia-lightbox, .nap-lightbox, .npc-lightbox, .cep-lightbox, .ceua-lightbox, .nuc-lightbox, .nex-lightbox, .da-lightbox, .imp-lightbox, .neep-lightbox, .inova-lightbox) {
+  position: fixed;
+  inset: 0;
+  z-index: var(--unv-z-lightbox, 120);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--unv-space-4);
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(4px);
+}
+
+.unv-nucleos :is(.natep-lightbox__dialog, .naia-lightbox__dialog, .nap-lightbox__dialog, .npc-lightbox__dialog, .cep-lightbox__dialog, .ceua-lightbox__dialog, .nuc-lightbox__dialog, .nex-lightbox__dialog, .da-lightbox__dialog, .imp-lightbox__dialog, .neep-lightbox__dialog, .inova-lightbox__dialog) {
+  display: flex;
+  width: min(56rem, 100%);
+  max-height: 92vh;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--unv-radius-lg);
+  background: #111613;
+  box-shadow: var(--unv-shadow-lg);
+  color: var(--unv-on-inverse);
+}
+
+.unv-nucleos :is(.natep-lightbox, .naia-lightbox, .nap-lightbox, .npc-lightbox, .cep-lightbox, .ceua-lightbox, .nuc-lightbox, .nex-lightbox, .da-lightbox, .imp-lightbox, .neep-lightbox, .inova-lightbox)[hidden] {
+  display: none !important;
+}
+
+.unv-nucleos :is(.natep-lightbox__bar, .naia-lightbox__bar, .nap-lightbox__bar, .npc-lightbox__bar, .cep-lightbox__bar, .ceua-lightbox__bar, .nuc-lightbox__bar, .nex-lightbox__bar, .da-lightbox__bar, .imp-lightbox__bar, .neep-lightbox__bar, .inova-lightbox__bar) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--unv-space-3);
+  padding: var(--unv-space-3) var(--unv-space-4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.unv-nucleos :is(.natep-lightbox__meta, .naia-lightbox__meta, .nap-lightbox__meta, .npc-lightbox__meta, .cep-lightbox__meta, .ceua-lightbox__meta, .nuc-lightbox__meta, .nex-lightbox__meta, .da-lightbox__meta, .imp-lightbox__meta, .neep-lightbox__meta, .inova-lightbox__meta) {
+  display: flex;
+  align-items: center;
+  gap: var(--unv-space-2);
+}
+
+.unv-nucleos :is(.natep-lightbox__badge, .naia-lightbox__badge, .nap-lightbox__badge, .npc-lightbox__badge, .cep-lightbox__badge, .ceua-lightbox__badge, .nuc-lightbox__badge, .nex-lightbox__badge, .da-lightbox__badge, .imp-lightbox__badge, .neep-lightbox__badge, .inova-lightbox__badge) {
+  padding: 0.125rem var(--unv-space-2);
+  border-radius: var(--unv-radius-full);
+  background: var(--unv-primary);
+  color: var(--unv-on-inverse);
+  font-size: var(--unv-text-xs);
+  font-weight: var(--unv-weight-bold);
+}
+
+.unv-nucleos :is(.natep-lightbox__counter, .naia-lightbox__counter, .nap-lightbox__counter, .npc-lightbox__counter, .cep-lightbox__counter, .ceua-lightbox__counter, .nuc-lightbox__counter, .nex-lightbox__counter, .da-lightbox__counter, .imp-lightbox__counter, .neep-lightbox__counter, .inova-lightbox__counter) {
+  color: var(--unv-green-100);
+  font-size: var(--unv-text-xs);
+  font-weight: var(--unv-weight-medium);
+}
+
+.unv-nucleos :is(.natep-lightbox__btn, .naia-lightbox__btn, .nap-lightbox__btn, .npc-lightbox__btn, .cep-lightbox__btn, .ceua-lightbox__btn, .nuc-lightbox__btn, .nex-lightbox__btn, .da-lightbox__btn, .imp-lightbox__btn, .neep-lightbox__btn, .inova-lightbox__btn) {
+  display: inline-flex;
+  width: 2.25rem;
+  height: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--unv-on-inverse);
+  cursor: pointer;
+}
+
+.unv-nucleos :is(.natep-lightbox__btn, .naia-lightbox__btn, .nap-lightbox__btn, .npc-lightbox__btn, .cep-lightbox__btn, .ceua-lightbox__btn, .nuc-lightbox__btn, .nex-lightbox__btn, .da-lightbox__btn, .imp-lightbox__btn, .neep-lightbox__btn, .inova-lightbox__btn):hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.unv-nucleos :is(.natep-lightbox__stage, .naia-lightbox__stage, .nap-lightbox__stage, .npc-lightbox__stage, .cep-lightbox__stage, .ceua-lightbox__stage, .nuc-lightbox__stage, .nex-lightbox__stage, .da-lightbox__stage, .imp-lightbox__stage, .neep-lightbox__stage, .inova-lightbox__stage) {
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.6);
+  padding: var(--unv-space-2);
+}
+
+.unv-nucleos :is(.natep-lightbox__img, .naia-lightbox__img, .nap-lightbox__img, .npc-lightbox__img, .cep-lightbox__img, .ceua-lightbox__img, .nuc-lightbox__img, .nex-lightbox__img, .da-lightbox__img, .imp-lightbox__img, .neep-lightbox__img, .inova-lightbox__img) {
+  width: 100%;
+  height: min(62vh, 34rem);
+  border-radius: var(--unv-radius-sm);
+  object-fit: contain;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.unv-nucleos :is(.natep-lightbox__nav, .naia-lightbox__nav, .nap-lightbox__nav, .npc-lightbox__nav, .cep-lightbox__nav, .ceua-lightbox__nav, .nuc-lightbox__nav, .nex-lightbox__nav, .da-lightbox__nav, .imp-lightbox__nav, .neep-lightbox__nav, .inova-lightbox__nav) {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.6);
+  color: var(--unv-on-inverse);
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.unv-nucleos :is(.natep-lightbox__nav, .naia-lightbox__nav, .nap-lightbox__nav, .npc-lightbox__nav, .cep-lightbox__nav, .ceua-lightbox__nav, .nuc-lightbox__nav, .nex-lightbox__nav, .da-lightbox__nav, .imp-lightbox__nav, .neep-lightbox__nav, .inova-lightbox__nav):hover {
+  background: var(--unv-primary);
+}
+
+.unv-nucleos :is(.natep-lightbox__nav--prev, .naia-lightbox__nav--prev, .nap-lightbox__nav--prev, .npc-lightbox__nav--prev, .cep-lightbox__nav--prev, .ceua-lightbox__nav--prev, .nuc-lightbox__nav--prev, .nex-lightbox__nav--prev, .da-lightbox__nav--prev, .imp-lightbox__nav--prev, .neep-lightbox__nav--prev, .inova-lightbox__nav--prev) {
+  left: var(--unv-space-3);
+}
+
+.unv-nucleos :is(.natep-lightbox__nav--next, .naia-lightbox__nav--next, .nap-lightbox__nav--next, .npc-lightbox__nav--next, .cep-lightbox__nav--next, .ceua-lightbox__nav--next, .nuc-lightbox__nav--next, .nex-lightbox__nav--next, .da-lightbox__nav--next, .imp-lightbox__nav--next, .neep-lightbox__nav--next, .inova-lightbox__nav--next) {
+  right: var(--unv-space-3);
+}
+
+.unv-nucleos :is(.natep-lightbox__caption, .naia-lightbox__caption, .nap-lightbox__caption, .npc-lightbox__caption, .cep-lightbox__caption, .ceua-lightbox__caption, .nuc-lightbox__caption, .nex-lightbox__caption, .da-lightbox__caption, .imp-lightbox__caption, .neep-lightbox__caption, .inova-lightbox__caption) {
+  padding: var(--unv-space-4);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background: #161d19;
+}
+
+.unv-nucleos :is(.natep-lightbox__title, .naia-lightbox__title, .nap-lightbox__title, .npc-lightbox__title, .cep-lightbox__title, .ceua-lightbox__title, .nuc-lightbox__title, .nex-lightbox__title, .da-lightbox__title, .imp-lightbox__title, .neep-lightbox__title, .inova-lightbox__title) {
+  margin: 0;
+  color: var(--unv-on-inverse);
+  font-size: var(--unv-text-base);
+  font-weight: var(--unv-weight-bold);
+}
+
+.unv-nucleos :is(.natep-lightbox__text, .naia-lightbox__text, .nap-lightbox__text, .npc-lightbox__text, .cep-lightbox__text, .ceua-lightbox__text, .nuc-lightbox__text, .nex-lightbox__text, .da-lightbox__text, .imp-lightbox__text, .neep-lightbox__text, .inova-lightbox__text) {
+  margin: var(--unv-space-1) 0 0;
+  color: var(--unv-green-100);
+  font-size: var(--unv-text-xs);
+  line-height: var(--unv-leading-body);
+}
+
+
+.unv-nucleos .imp-section {
+  gap: 12px;
+}
+
+.unv-nucleos .imp-intro {
+  margin: 0;
+  color: #1f1f1f;
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+.unv-nucleos .imp-search {
+  position: relative;
+  z-index: 5;
+  margin-top: 14px;
+}
+
+.unv-nucleos .imp-search__combobox {
+  position: relative;
+  max-width: 28rem;
+}
+
+.unv-nucleos .imp-search__panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  left: 0;
+  z-index: 30;
+  max-height: 18rem;
+  padding: 4px 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #dedede;
+  border-radius: 4px;
+  background: #ffffff;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+.unv-nucleos .imp-suggest-group {
+  padding: 2px 0 4px;
+}
+
+.unv-nucleos .imp-suggest-group + .imp-suggest-group {
+  border-top: 1px solid #ededed;
+}
+
+.unv-nucleos .imp-suggest-group__title {
+  margin: 0;
+  padding: 6px 14px 4px;
+  color: #086300;
+  font-size: 1em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.unv-nucleos .imp-suggest {
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 46%);
+  column-gap: 12px;
+  align-items: baseline;
+  padding: 7px 14px;
+  border: 0;
+  background: transparent;
+  color: #1f1f1f;
+  font-family: var(--unv-font-body);
+  font-size: 0.875em;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+}
+
+.unv-nucleos .imp-suggest:hover,
+.unv-nucleos .imp-suggest.is-active {
+  background: #f1f8ee;
+}
+
+.unv-nucleos .imp-suggest:focus-visible {
+  outline: none;
+  background: #f1f8ee;
+  box-shadow: inset 3px 0 0 #086300;
+}
+
+.unv-nucleos .imp-suggest__hint {
+  overflow: hidden;
+  color: #8a8a8a;
+  font-size: 0.75em;
+  line-height: 1.35;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.unv-nucleos .imp-suggest__empty {
+  margin: 0;
+  padding: 10px 14px 12px;
+  color: #666666;
+  font-size: 1em;
+}
+
+.unv-nucleos .imp-search__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.unv-nucleos .imp-search__count {
+  margin: 0;
+  color: #4d4d4d;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+.unv-nucleos .imp-search__clear {
+  padding: 2px 0;
+  border: 0;
+  background: none;
+  color: #086300;
+  font-family: var(--unv-font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.unv-nucleos .imp-search__clear:hover {
+  color: #0a7300;
+}
+
+.unv-nucleos .imp-search__clear:focus-visible {
+  outline: none;
+  border-radius: 2px;
+  box-shadow: var(--unv-focus-ring);
+}
+
+.unv-nucleos .imp-search__empty {
+  margin: 10px 0 0;
+  color: #4d4d4d;
+  font-size: 1em;
+  line-height: 1.5;
+}
+
+.unv-nucleos .imp-heading {
+  color: #086300;
+  font-family: var(--unv-font-heading);
+  font-size: clamp(1.35rem, 1.1rem + 0.5vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+
+.unv-nucleos :is(.imp-toc nav, .imp-search__panel)::-webkit-scrollbar {
+  width: 4px;
+}
+
+.unv-nucleos :is(.imp-toc nav, .imp-search__panel)::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: #bfc6bf;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .unv-nucleos :is(.imp-toc nav, .imp-search__panel) {
+    scrollbar-width: thin;
+    scrollbar-color: #bfc6bf transparent;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .unv-nucleos .imp-toc {
+    max-height: none;
+    overflow: visible;
+  }
+
+  .unv-nucleos .imp-toc__card {
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100vh - var(--unv-admin-bar) - var(--unv-space-8));
+  }
+
+  .unv-nucleos .imp-toc nav {
+    flex: 0 1 auto;
+    min-height: 0;
+    align-content: start;
+    max-height: 24rem;
+    padding-right: 6px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+
+.unv-nucleos .imp-content {
+  --reveal-y: 32px;
+  --reveal-duration: 700ms;
+}
+
+.unv-nucleos .imp-cards {
+  display: grid;
+  margin-top: 14px;
+  gap: 16px;
+}
+
+.unv-nucleos .imp-card {
+  min-width: 0;
+  padding: 14px 16px 16px;
+  border: 1px solid #dedede;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.unv-nucleos .imp-card__name {
+  margin: 0;
+  color: #086300;
+  font-family: var(--unv-font-body);
+  font-size: 1em;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.unv-nucleos .imp-card__formation {
+  margin: 11px 0 0;
+  color: #4d4d4d;
+  font-size: 1em;
+  line-height: 1.5;
+}
+
+.unv-nucleos .imp-card__label {
+  margin: 6px 0 0;
+  color: #086300;
+  font-size: 1em;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+}
+
+.unv-nucleos .imp-card__areas {
+  margin: 6px 0 0;
+  color: #4d4d4d;
+  font-size: 1em;
+  line-height: 1.5;
+}
+
+.unv-nucleos .imp-card__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 7px;
+  margin-top: 20px;
+  padding-top: 8px;
+  border-top: 1px solid #dedede;
+  color: #4d4d4d;
+  font-size: 0.875em;
+  line-height: 1.4;
+}
+
+.unv-nucleos .imp-card__phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #086300;
+  font-weight: 500;
+}
+
+.unv-nucleos .imp-card__phone .fi {
+  font-size: 1em;
+}
+
+.unv-nucleos .imp-card__phone a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.unv-nucleos .imp-card__phone a:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.unv-nucleos .imp-card__sep {
+  color: #b3b3b3;
+}
+
+.unv-nucleos .imp-card__formats {
+  font-size: 0.9em;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.unv-nucleos .imp-mailing-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 0;
+}
+
+.unv-nucleos .imp-mailing__intro p {
+  margin: 0 0 10px;
+  color: #4d4d4d;
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+.unv-nucleos .imp-mailing__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.unv-nucleos .imp-mailing__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.unv-nucleos .imp-mailing__field--antibot {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+}
+
+.unv-nucleos .imp-mailing__field--full {
+  grid-column: 1 / -1;
+}
+
+.unv-nucleos .imp-mailing__field[hidden],
+.unv-nucleos .imp-mailing-form [hidden] {
+  display: none;
+}
+
+.unv-nucleos .imp-mailing__field .wpcf7-form-control-wrap {
+  display: block;
+  width: 100%;
+}
+
+.unv-nucleos .imp-toc-mobile .imp-toc__promo {
+  margin: 0 var(--unv-space-3) var(--unv-space-3);
+}
+
+.unv-nucleos .imp-mailing-form label,
+.unv-nucleos .imp-mailing-form legend {
+  margin: 0 0 2px;
+  color: #1d1d1b;
+  font-family: "Roboto", BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !important;
+  font-size: 1.025em;
+  font-weight: 500 !important;
+  line-height: 1.4;
+}
+
+.unv-nucleos .imp-mailing__field .required {
+  color: #086300;
+}
+
+.unv-nucleos .imp-mailing-form :is(input:not([type="checkbox"]), select, textarea) {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #bfc6bf !important;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1d1d1b;
+  font: inherit;
+}
+
+.unv-nucleos .imp-mailing-form select {
+  appearance: none;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234d4d4d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+}
+
+.unv-nucleos .imp-mailing-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.unv-nucleos .imp-mailing-form :is(input, select, textarea):focus {
+  outline: none;
+  border-color: #178a19 !important;
+  box-shadow: 0 0 0 3px rgba(27, 206, 30, 0.2) !important;
+}
+
+.unv-nucleos .imp-mailing-form input[type="file"] {
+  width: 100%;
+  padding: 12px !important;
+  border: 1px dashed #bfc6bf !important;
+  border-radius: 8px !important;
+  background: #ffffff;
+  font-size: 0.95rem !important;
+}
+
+.unv-nucleos .imp-mailing__field fieldset {
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid #bfc6bf;
+  border-radius: 8px;
+}
+
+.unv-nucleos .imp-mailing__field legend {
+  padding: 0 6px;
+}
+
+.unv-nucleos .imp-mailing__field fieldset label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 16px;
+  cursor: pointer;
+}
+
+.unv-nucleos .imp-mailing__submit {
+  margin-top: 4px;
+}
+
+.unv-nucleos .imp-mailing-form .imp-mailing__btn {
+  display: inline-block;
+  padding: 13px 26px !important;
+  border: 0;
+  border-radius: 8px;
+  background: #086300 !important;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.unv-nucleos .imp-mailing-form .imp-mailing__btn:focus-visible {
+  outline: none;
+  box-shadow: var(--unv-focus-ring);
+}
+
+@media (min-width: 640px) {
+  .unv-nucleos .imp-mailing__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+}
+
+@media (max-width: 639px) {
+  .unv-nucleos .imp-card {
+    padding: 14px;
+  }
+}
+
+@media print {
+  .unv-nucleos .imp-search,
+  .unv-nucleos .imp-toc-mobile {
+    display: none !important;
+  }
+
+  .unv-nucleos .imp-layout {
+    display: block !important;
+  }
+
+  .unv-nucleos .imp-card {
+    break-inside: avoid;
+  }
+}
+
+
+@media (max-width: 639px) {
+  .unv-nucleos .neep-table.neep-table--compact {
+    min-width: 0;
+  }
+
+  .unv-nucleos .neep-table th.neep-table__actions,
+  .unv-nucleos .neep-table td.neep-table__actions {
+    white-space: normal;
+  }
+
+  .unv-nucleos .neep-table__actions a {
+    display: block;
+    padding-block: 0.25rem;
+    white-space: nowrap;
+  }
+
+  .unv-nucleos .neep-table__actions .neep-table__sep {
+    display: none;
+  }
+}
+
+.unv-nucleos .inova-photo {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--unv-radius-md);
+  background: var(--unv-surface-alt) center / cover no-repeat;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+.unv-nucleos .inova-photo--fachada {
+  background-image: url("../img/inova-polo-fachada.webp");
+}
+
+.unv-nucleos .inova-photo--convivencia {
+  background-image: url("../img/inova-polo-convivencia.webp");
+}
+
+.unv-nucleos .inova-photo--cafe {
+  background-image: url("../img/inova-polo-cafe.webp");
+}
+
+.unv-nucleos .inova-photo--sala-envidracada {
+  background-image: url("../img/inova-polo-sala-envidracada.webp");
+}
+
+.unv-nucleos .inova-photo--auditorio {
+  background-image: url("../img/inova-polo-auditorio.webp");
+}
+
+.unv-nucleos .inova-photo--reuniao {
+  background-image: url("../img/inova-polo-reuniao.webp");
+}
+
+.unv-nucleos .inova-carousel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--unv-space-3);
+}
+
+.unv-nucleos .inova-track {
+  display: flex;
+  gap: var(--unv-space-3);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  padding: 4px;
+}
+
+.unv-nucleos .inova-track .inova-gallery__item {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+.unv-nucleos .inova-track .inova-photo {
+  display: block;
+  width: 100%;
+}
+
+.unv-nucleos .inova-carousel__nav {
+  justify-content: flex-end;
+  gap: var(--unv-space-2);
+}
+
+.unv-nucleos .inova-carousel__btn {
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--unv-border);
+  border-radius: 50%;
+  background: var(--unv-surface);
+  color: var(--unv-primary);
+  cursor: pointer;
+}
+
+.unv-nucleos .inova-carousel__btn:focus-visible {
+  outline: none;
+  box-shadow: var(--unv-focus-ring);
+}
+
+@media (min-width: 640px) {
+  .unv-nucleos .inova-track .inova-gallery__item {
+    flex-basis: calc((100% - var(--unv-space-3)) / 2);
+  }
+}
+
+@media print {
+  .unv-nucleos .inova-track {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+
+  .unv-nucleos .inova-track .inova-gallery__item {
+    flex-basis: calc(50% - var(--unv-space-3));
+  }
+}
+
+.unv-nucleos .inova-hint {
+  display: block;
+  color: var(--unv-muted);
+  font-size: var(--unv-text-sm);
+}
+
+.unv-nucleos .inova-accept {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--unv-space-2);
+  font-size: var(--unv-text-sm);
+}
+
+.unv-nucleos .inova-accept input {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: none;
+}
+
+.unv-nucleos.uniavan-inova-wrapper {
+  --unv-green-950: #14254a;
+  --unv-green-900: #1d3566;
+  --unv-green-800: #25437f;
+  --unv-green-700: #2e529d;
+  --unv-green-700-alt: #2e529d;
+  --unv-green-600: #3286cb;
+  --unv-green-500: #3286cb;
+  --unv-green-200: #a9cdec;
+  --unv-green-100: #e3f0fa;
+  --unv-green-50: #eef5fc;
+  --unv-ink: #242424;
+  --unv-ink-strong: #242424;
+  --unv-surface-alt: #eeeeee;
+  --unv-surface-inverse: #2e529d;
+  --unv-border-brand: #a9cdec;
+  --unv-info-bg: #eef5fc;
+  --unv-info-text: #25437f;
+  --unv-info-border: #a9cdec;
+  --unv-focus-ring: 0 0 0 3px rgba(50, 134, 203, 0.45);
+}
+
+.unv-nucleos.uniavan-inova-wrapper .inova-progress-track {
+  background: rgba(46, 82, 157, 0.12);
+}
+
+.unv-nucleos.uniavan-inova-wrapper .inova-hero {
+  background-color: #1d3566;
+  background-image: linear-gradient(115deg, #14254a 0%, #1d3566 50%, #2e529d 100%);
+}
+
+.unv-nucleos.uniavan-inova-wrapper .inova-hero__inner {
+  padding-block: clamp(2.5rem, 8vw, 6.5rem);
+}
+
+.unv-nucleos.uniavan-inova-wrapper .inova-hero::before {
+  display: none;
+}
+
+.unv-nucleos.uniavan-inova-wrapper .inova-hero__title {
+  width: 100%;
+}
+
+.unv-nucleos.uniavan-inova-wrapper .inova-hero__logo {
+  display: block;
+  width: min(48vw, 180px);
+  aspect-ratio: 720 / 267;
+  margin-block: var(--unv-space-3);
+  background: url("../img/inova-logo-branca.webp") left center / contain no-repeat;
+}
+
+.unv-nucleos.uniavan-inova-wrapper .imp-mailing-form .imp-mailing__btn {
+  background: var(--unv-primary) !important;
+}
+
+.unv-nucleos.uniavan-inova-wrapper .imp-mailing__field .required {
+  color: var(--unv-primary);
+}
+
+@media (min-width: 1024px) {
+  .unv-nucleos.uniavan-inova-wrapper .inova-hero {
+    display: grid;
+    align-items: center;
+    min-height: 27rem;
+  }
+}
+
+@media print {
+  .unv-nucleos.uniavan-inova-wrapper .inova-hero__logo {
+    display: none;
+  }
+
+  .unv-nucleos.uniavan-inova-wrapper .inova-hero__title .unv-sr-only {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    clip: auto;
+    white-space: normal;
+  }
+}
+
+.unv-nucleos.uniavan-inova-wrapper .inova-hero::after {
+  display: none;
+}

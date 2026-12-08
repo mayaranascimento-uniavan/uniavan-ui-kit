@@ -1,0 +1,39 @@
+# Regras para agentes de IA
+
+Vale para qualquer agente (Claude Code, OpenCode, Hermes, Codex, Cursor, Gemini CLI e outros). Leia este arquivo e o [README.md](README.md) antes de gerar ou alterar uma página.
+
+## O que é este repositório
+
+Padrões de página da Uniavan em duas versões, cada uma com um exemplo que abre direto no navegador, sem build.
+
+| Versão | Base | Classe no `body` | Estilos |
+| --- | --- | --- | --- |
+| Núcleo (verde) | `exemplo-nucleo.html` | `gp-nucleo` | `nucleo/assets/` + `comum.css` |
+| Conteúdo (roxo) | `exemplo-conteudo.html` | `gp-conteudo` | `ds/assets/` + `comum.css` |
+
+Se o pedido não disser a versão, pergunte. Não misture componentes das duas na mesma página.
+
+## Passos para criar uma página
+
+1. Copie o exemplo da versão escolhida.
+2. Troque os textos e itens de menu de exemplo pelo conteúdo fornecido.
+3. Rode `node auditar-contraste.mjs` se tiver criado ou mudado alguma cor, após incluir o par no script.
+4. Confira no navegador em 1280 px e 390 px: sem rolagem lateral, foco visível pelo teclado.
+
+## Obrigatório
+
+- Logo da Uniavan no cabeçalho e no rodapé (`alt="Uniavan"`, 120 × 49 px, sem distorcer nem recolorir).
+- Link "Ir para o conteúdo" como primeiro elemento do `body`.
+- `lang="pt-BR"`, um único `h1`, títulos sem saltos.
+- Rodapé `gp-footer` copiado do exemplo, sem alterar textos, links, razão social ou CNPJ.
+- Texto com contraste mínimo de 7:1, usando os pares da tabela do README.
+- Alvos de toque com 44 px ou mais.
+
+## Não faça
+
+- Não invente conteúdo, nomes, e-mails, números ou datas: peça o que faltar.
+- Não edite `nucleo/assets/` nem `ds/assets/`: são cópias geradas em outros projetos. Ajustes vão em `comum.css`.
+- Não use Tailwind via CDN nem crie tokens ou componentes novos sem pedido.
+- Não use as cores decorativas do README em texto sobre fundo claro.
+- Na versão conteúdo, não use `<nav>` no cabeçalho `gp-header`: o `inicio.min.css` o transformaria em menu fixo.
+- Não faça commit nem push sem pedido do usuário. Não acrescente linhas de coautoria.

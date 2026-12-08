@@ -1,0 +1,43 @@
+/* Paleta auditada + cabeçalho e rodapé (não existem no design-system.html). Auditoria: node auditar-contraste.mjs */
+.gp-nucleo{--gp-bar:#00331a;--gp-on-bar:#ffffff;--gp-on-bar-muted:#d8f5c8;--gp-line:#86efac;--gp-focus:#f6e184}
+.gp-conteudo{--gp-bar:#1a0033;--gp-on-bar:#ffffff;--gp-on-bar-muted:#e4d9ff;--gp-line:#b79cff;--gp-focus:#f6e184}
+
+.gp-skip{position:absolute;left:-9999px}
+.gp-skip:focus{left:8px;top:8px;z-index:2000;background:#fff;color:#111827;padding:12px 16px;border-radius:8px}
+
+.gp-header{background:var(--gp-bar);color:var(--gp-on-bar);font-family:Roboto,Arial,sans-serif}
+.gp-header__inner,.gp-footer__inner{max-width:72rem;margin:0 auto;padding-left:clamp(16px,4vw,32px);padding-right:clamp(16px,4vw,32px)}
+.gp-header__inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;min-height:72px}
+.gp-header img,.gp-footer img{display:block;width:120px;height:49px}
+.gp-header ul{display:flex;flex-wrap:wrap;gap:4px 24px;list-style:none;margin:0;padding:0}
+.gp-header ul a{display:inline-flex;align-items:center;min-height:44px;color:var(--gp-on-bar);font-weight:500;text-decoration:none}
+.gp-header ul a:hover,.gp-header ul a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+
+.gp-footer{background:var(--gp-bar);color:var(--gp-on-bar-muted);border-top:4px solid var(--gp-line);font:400 .875rem/1.6 Roboto,Arial,sans-serif;text-align:left}
+.gp-footer__inner{display:grid;gap:16px;padding-top:40px;padding-bottom:32px}
+.gp-footer p{margin:0;color:inherit;max-width:none;font-size:inherit}
+.gp-footer ul{display:flex;flex-wrap:wrap;gap:0 24px;list-style:none;margin:0;padding:0}
+.gp-footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--gp-on-bar);text-decoration:underline;text-underline-offset:3px}
+.gp-footer__legal{border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.gp-header a:focus-visible,.gp-footer a:focus-visible{outline:3px solid var(--gp-focus);outline-offset:2px}
+
+/* Ajustes de contraste (AAA) sobre os CSS originais */
+.gp-nucleo .unv-nucleos{--unv-primary:#005c29;--unv-subtle:#4b5563}
+body.gp-conteudo{--ua-gold-warning:#f6e184;--text-muted-l:#454545;--ua-green-btn:#1d5c1b}
+
+/* Layout da versão conteúdo (o header acima não usa <nav> para não herdar o menu fixo do inicio.css) */
+.gp-conteudo .gp-wrap{max-width:72rem;margin:0 auto;padding-left:var(--ua-gutter);padding-right:var(--ua-gutter)}
+.gp-hero{background:#1a0033;color:#fff;padding:var(--ua-section-y) 0}
+.gp-hero h1{color:#fff;font-size:clamp(2rem,5vw,3.25rem);margin:8px 0 16px}
+.gp-eyebrow{color:#f6e184;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
+.gp-btn{display:inline-flex;align-items:center;min-height:44px;margin-top:24px;padding:0 24px;border-radius:var(--radius-btn);background:var(--ua-green-btn);color:#fff;font-weight:700;text-decoration:none}
+.gp-conteudo .gp-sec{padding-top:48px;padding-bottom:16px}
+.gp-sec h2{color:var(--title-l);margin-bottom:16px}
+.gp-sec>p>a{color:#39027c}
+.gp-muted{color:var(--text-muted-l)}
+.gp-conteudo .gp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;list-style:none;padding:0 0 32px}
+.gp-card{background:#fff;border:1px solid var(--border-l);border-radius:var(--radius-ua);padding:24px;box-shadow:var(--shadow-l)}
+.gp-card h3{color:var(--title-l);margin-bottom:8px}
+.gp-btn:focus-visible,.gp-sec a:focus-visible{outline:3px solid #39027c;outline-offset:2px}
+.gp-hero .gp-btn:focus-visible{outline-color:#f6e184}
+@media print{.gp-header,.gp-skip{display:none}.gp-footer{background:#fff;color:#000}.gp-footer a{color:#000}}
