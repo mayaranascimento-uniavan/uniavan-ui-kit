@@ -1,4 +1,4 @@
-/* Paleta auditada + cabeçalho e rodapé (não existem no design-system.html). Auditoria: node auditar-contraste.mjs */
+/* Paleta auditada + cabeçalho e rodapé (não existem no design-system.html). Auditoria: node ferramentas/auditar-contraste.mjs */
 .gp-nucleo{--gp-bar:#00331a;--gp-on-bar:#ffffff;--gp-on-bar-muted:#d8f5c8;--gp-line:#86efac;--gp-focus:#f6e184}
 .gp-conteudo{--gp-bar:#1a0033;--gp-on-bar:#ffffff;--gp-on-bar-muted:#e4d9ff;--gp-line:#b79cff;--gp-focus:#f6e184}
 

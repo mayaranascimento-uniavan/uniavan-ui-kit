@@ -8,8 +8,8 @@ Padrões de página da Uniavan em duas versões, cada uma com um exemplo que abr
 
 | Versão | Base | Classe no `body` | Estilos |
 | --- | --- | --- | --- |
-| Núcleo (verde) | `exemplo-nucleo.html` | `gp-nucleo` | `nucleo/assets/` + `comum.css` |
-| Conteúdo (roxo) | `exemplo-conteudo.html` | `gp-conteudo` | `ds/assets/` + `comum.css` |
+| Núcleo (verde) | `nucleo/exemplo.html` | `gp-nucleo` | `nucleo/assets/` + `comum/comum.css` |
+| Conteúdo (roxo) | `conteudo/exemplo.html` | `gp-conteudo` | `conteudo/assets/` + `comum/comum.css` |
 
 Se o pedido não disser a versão, pergunte. Não misture componentes das duas na mesma página.
 
@@ -17,7 +17,7 @@ Se o pedido não disser a versão, pergunte. Não misture componentes das duas n
 
 1. Copie o exemplo da versão escolhida.
 2. Troque os textos e itens de menu de exemplo pelo conteúdo fornecido.
-3. Rode `node auditar-contraste.mjs` se tiver criado ou mudado alguma cor, após incluir o par no script.
+3. Rode `node ferramentas/auditar-contraste.mjs` se tiver criado ou mudado alguma cor, após incluir o par no script.
 4. Confira no navegador em 1280 px e 390 px: sem rolagem lateral, foco visível pelo teclado.
 
 ## Obrigatório
@@ -32,7 +32,7 @@ Se o pedido não disser a versão, pergunte. Não misture componentes das duas n
 ## Não faça
 
 - Não invente conteúdo, nomes, e-mails, números ou datas: peça o que faltar.
-- Não edite `nucleo/assets/` nem `ds/assets/`: são cópias geradas em outros projetos. Ajustes vão em `comum.css`.
+- Não edite `nucleo/assets/` nem `conteudo/assets/`: são cópias geradas em outros projetos. Ajustes vão em `comum/comum.css`.
 - Não use Tailwind via CDN nem crie tokens ou componentes novos sem pedido.
 - Não use as cores decorativas do README em texto sobre fundo claro.
 - Na versão conteúdo, não use `<nav>` no cabeçalho `gp-header`: o `inicio.min.css` o transformaria em menu fixo.

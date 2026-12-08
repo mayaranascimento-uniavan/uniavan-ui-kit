@@ -4,7 +4,7 @@ Como montar uma página nova nas duas versões visuais, com exemplos que abrem d
 
 | | Núcleo | Conteúdo |
 | --- | --- | --- |
-| Exemplo | [exemplo-nucleo.html](exemplo-nucleo.html) | [exemplo-conteudo.html](exemplo-conteudo.html) |
+| Exemplo | [nucleo/exemplo.html](nucleo/exemplo.html) | [conteudo/exemplo.html](conteudo/exemplo.html) |
 | Para | páginas institucionais dos núcleos (WordPress/Elementor) | site estático da Equipe Multidisciplinar EAD |
 | Cor de marca | verde | roxo, com verde nos botões |
 | Fontes | Pacaembu/Onest (títulos), Roboto (texto) | Pacaembu (títulos), Montserrat (texto) |
@@ -30,7 +30,7 @@ Como montar uma página nova nas duas versões visuais, com exemplos que abrem d
 | 4 | Contato | Contato |
 | 5 | Rodapé | Rodapé |
 
-O cabeçalho e o rodapé **não fazem parte do `design-system.html`**: são definidos aqui, em [comum.css](comum.css).
+O cabeçalho e o rodapé **não fazem parte do `design-system.html`**: são definidos aqui, em [comum/comum.css](comum/comum.css).
 
 ## Paleta
 
@@ -50,7 +50,7 @@ Alguns valores são mais escuros que os originais para chegar a AAA. A troca é 
 
 ### Auditoria de contraste
 
-Gerada por `node auditar-contraste.mjs`, que falha se algum par ficar abaixo de 7:1. Ao criar uma cor nova, acrescente o par no script. Texto sobre imagem (hero do núcleo) não entra no cálculo: confira visualmente.
+Gerada por `node ferramentas/auditar-contraste.mjs`, que falha se algum par ficar abaixo de 7:1. Ao criar uma cor nova, acrescente o par no script. Texto sobre imagem (hero do núcleo) não entra no cálculo: confira visualmente.
 
 | Versão | Uso | Texto | Fundo | Contraste | Nível |
 | --- | --- | --- | --- | --- | --- |
@@ -86,15 +86,15 @@ A classe no `body` define as cores: `gp-nucleo` ou `gp-conteudo`.
 
 **Núcleo:** não copie o HTML à mão para produção. Crie `prototipos-nucleos/src/paginas/<pagina>.mjs` e siga o fluxo do projeto das páginas dos núcleos. Nos exemplos, o prefixo `natep-` representa o prefixo da sua página. No WordPress, cabeçalho e rodapé vêm do tema: o widget do Elementor leva só o miolo.
 
-**Conteúdo:** use `exemplo-conteudo.html` como base e leve para `src/` do `uniavan-project` o HTML e as regras `.gp-*` de `comum.css`. Os scripts `ua-privacy` (aviso de privacidade) e `ua-a11y` (acessibilidade) já estão incluídos.
+**Conteúdo:** use `conteudo/exemplo.html` como base e leve para `src/` do `uniavan-project` o HTML e as regras `.gp-*` de `comum.css`. Os scripts `ua-privacy` (aviso de privacidade) e `ua-a11y` (acessibilidade) já estão incluídos.
 
 ## Arquivos
 
 | Arquivo | Função |
 | --- | --- |
-| `comum.css` | cabeçalho, rodapé, ajustes de contraste e layout do exemplo de conteúdo |
-| `auditar-contraste.mjs` | cálculo de contraste WCAG |
-| `ds/assets/` | cópia de CSS, fontes, scripts e logos da versão conteúdo |
+| `comum/comum.css` | cabeçalho, rodapé, ajustes de contraste e layout do exemplo de conteúdo |
+| `ferramentas/auditar-contraste.mjs` | cálculo de contraste WCAG |
+| `conteudo/assets/` | cópia de CSS, fontes, scripts e logos (as logos servem às duas versões) |
 | `nucleo/assets/` | cópia do CSS, do script e das imagens da versão núcleo |
 | [AGENTS.md](AGENTS.md) | regras para agentes de IA |
 
