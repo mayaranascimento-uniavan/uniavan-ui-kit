@@ -20,6 +20,10 @@ Se o pedido não disser a versão, pergunte. Não misture componentes das duas n
 3. Rode `node ferramentas/auditar-contraste.mjs` se tiver criado ou mudado alguma cor, após incluir o par no script.
 4. Confira no navegador em 1280 px e 390 px: sem rolagem lateral, foco visível pelo teclado.
 
+## Testes
+
+A bateria (`cd ferramentas && npm test`) só roda depois que o usuário aprovar o visual da página. Se algo falhar, corrija e rode de novo; não reduza metas nem remova verificações para passar.
+
 ## Obrigatório
 
 - Logo da Uniavan no cabeçalho e no rodapé (`alt="Uniavan"`, 120 × 49 px, sem distorcer nem recolorir).

@@ -1,0 +1,16 @@
+{
+  "name": "uniavan-ui-kit-testes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node rodar.mjs",
+    "contraste": "node rodar.mjs contraste",
+    "responsividade": "node rodar.mjs responsividade",
+    "lighthouse": "node rodar.mjs lighthouse"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "lighthouse": "^12.8.2",
+    "playwright-core": "^1.65.1"
+  }
+}

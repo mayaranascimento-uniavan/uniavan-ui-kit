@@ -88,12 +88,31 @@ A classe no `body` define as cores: `gp-nucleo` ou `gp-conteudo`.
 
 **Conteúdo:** use `conteudo/exemplo.html` como base e leve para `src/` do `uniavan-project` o HTML e as regras `.gp-*` de `comum.css`. Os scripts `ua-privacy` (aviso de privacidade) e `ua-a11y` (acessibilidade) já estão incluídos.
 
+## Testes
+
+Precisa de Node 18.17 ou mais novo e do Google Chrome (ou `CHROME_PATH` apontando para o executável).
+
+```bash
+cd ferramentas
+npm install   # uma vez
+npm test      # bateria completa
+```
+
+| Etapa | Comando | Aprova quando |
+| --- | --- | --- |
+| Contraste | `npm run contraste` | pares da paleta e texto renderizado (390 e 1280 px) em 7:1 ou mais |
+| Responsividade | `npm run responsividade` | sem rolagem horizontal de 320 a 1440 px e em zoom 200%; botões e links de cabeçalho e rodapé com 44 px; sem erro de script ou arquivo ausente |
+| Lighthouse | `npm run lighthouse` | 90 ou mais em desempenho, acessibilidade, boas práticas e SEO, no celular e no computador (mediana de 3) |
+
+São testadas todas as páginas `.html` de `nucleo/` e `conteudo/`. O relatório e os prints ficam em `ferramentas/relatorios/` (não versionados). Texto sobre imagem não é medido automaticamente: confira os prints.
+
 ## Arquivos
 
 | Arquivo | Função |
 | --- | --- |
 | `comum/comum.css` | cabeçalho, rodapé, ajustes de contraste e layout do exemplo de conteúdo |
 | `ferramentas/auditar-contraste.mjs` | cálculo de contraste WCAG |
+| `ferramentas/rodar.mjs` | bateria de testes |
 | `conteudo/assets/` | cópia de CSS, fontes, scripts e logos (as logos servem às duas versões) |
 | `nucleo/assets/` | cópia do CSS, do script e das imagens da versão núcleo |
 | [AGENTS.md](AGENTS.md) | regras para agentes de IA |

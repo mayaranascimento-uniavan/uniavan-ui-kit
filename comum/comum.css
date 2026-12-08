@@ -10,7 +10,7 @@
 .gp-header__inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;min-height:72px}
 .gp-header img,.gp-footer img{display:block;width:120px;height:49px}
 .gp-header ul{display:flex;flex-wrap:wrap;gap:4px 24px;list-style:none;margin:0;padding:0}
-.gp-header ul a{display:inline-flex;align-items:center;min-height:44px;color:var(--gp-on-bar);font-weight:500;text-decoration:none}
+.gp-header ul a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:var(--gp-on-bar);font-weight:500;text-decoration:none}
 .gp-header ul a:hover,.gp-header ul a[aria-current]{text-decoration:underline;text-underline-offset:6px}
 
 .gp-footer{background:var(--gp-bar);color:var(--gp-on-bar-muted);border-top:4px solid var(--gp-line);font:400 .875rem/1.6 Roboto,Arial,sans-serif;text-align:left}
@@ -27,6 +27,7 @@ body.gp-conteudo{--ua-gold-warning:#f6e184;--text-muted-l:#454545;--ua-green-btn
 
 /* Layout da versão conteúdo (o header acima não usa <nav> para não herdar o menu fixo do inicio.css) */
 .gp-conteudo .gp-wrap{max-width:72rem;margin:0 auto;padding-left:var(--ua-gutter);padding-right:var(--ua-gutter)}
+body.gp-conteudo [class*="ua-consent"] button{min-height:44px}
 .gp-hero{background:#1a0033;color:#fff;padding:var(--ua-section-y) 0}
 .gp-hero h1{color:#fff;font-size:clamp(2rem,5vw,3.25rem);margin:8px 0 16px}
 .gp-eyebrow{color:#f6e184;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
