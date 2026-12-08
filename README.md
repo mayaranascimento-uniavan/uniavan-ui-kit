@@ -21,6 +21,8 @@ Antes de qualquer alteração, leiam o [AGENTS.md](AGENTS.md), os [relatórios](
 
 ## Hub de modelos
 
+No ar: <https://mayaranascimento-uniavan.github.io/uniavan-ui-kit/>. O site é público e é atualizado a cada envio para a branch `main`.
+
 - [index.html](index.html): um modelo de referência de cada frente.
 - [mapa.html](mapa.html): todos os links reunidos.
 - [sitemap/](sitemap/README.md): a mesma lista em tabela e em `sitemap.xml`, e os [erros conhecidos](sitemap/ERROS.md).
