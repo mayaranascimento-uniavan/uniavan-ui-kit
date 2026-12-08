@@ -102,6 +102,8 @@ npm test      # bateria completa
 | --- | --- | --- |
 | Contraste | `npm run contraste` | pares da paleta e texto renderizado (390 e 1280 px) em 7:1 ou mais |
 | Responsividade | `npm run responsividade` | sem rolagem horizontal de 320 a 1440 px e em zoom 200%; botões e links de cabeçalho e rodapé com 44 px; sem erro de script ou arquivo ausente |
+| Links | `npm run links` | âncoras com destino; arquivos e endereços externos (páginas e documentos .md) em HTTP 200; e-mail e telefone bem formados. Precisa de internet |
+| Sintaxe | `npm run sintaxe` | html-validate, stylelint, ESLint e `node --check` sem erro; sem evento inline, `console`, comentário HTML, Tailwind CDN ou jQuery |
 | Lighthouse | `npm run lighthouse` | 90 ou mais em desempenho, acessibilidade, boas práticas e SEO, no celular e no computador (mediana de 3) |
 
 São testadas todas as páginas `.html` de `nucleo/` e `conteudo/`. O relatório e os prints ficam em `ferramentas/relatorios/` (não versionados). Texto sobre imagem não é medido automaticamente: confira os prints.

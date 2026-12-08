@@ -39,5 +39,5 @@ A bateria (`cd ferramentas && npm test`) só roda depois que o usuário aprovar 
 - Não edite `nucleo/assets/` nem `conteudo/assets/`: são cópias geradas em outros projetos. Ajustes vão em `comum/comum.css`.
 - Não use Tailwind via CDN nem crie tokens ou componentes novos sem pedido.
 - Não use as cores decorativas do README em texto sobre fundo claro.
-- Na versão conteúdo, não use `<nav>` no cabeçalho `gp-header`: o `inicio.min.css` o transformaria em menu fixo.
+- Na versão conteúdo, o `inicio.min.css` transforma todo `<nav>` em menu fixo: mantenha a regra `.gp-header nav` de `comum/comum.css` e não crie outro `<nav>` sem anular esse estilo.
 - Não faça commit nem push sem pedido do usuário. Não acrescente linhas de coautoria.

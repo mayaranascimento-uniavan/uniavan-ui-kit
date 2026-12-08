@@ -1,5 +1,5 @@
-// Bateria de testes do UI Kit: contraste, responsividade e Lighthouse.
-// Uso: npm test   |   node rodar.mjs [contraste] [responsividade] [lighthouse]
+// Bateria de testes do UI Kit: contraste, responsividade, links, sintaxe e Lighthouse.
+// Uso: npm test   |   node rodar.mjs [contraste] [responsividade] [links] [sintaxe] [lighthouse]
 // Páginas testadas: todo .html em nucleo/ e conteudo/.
 import { createServer } from "node:http";
 import { readFile, writeFile, mkdir, readdir } from "node:fs/promises";
@@ -15,7 +15,7 @@ const raiz = join(aqui, "..");
 const out = join(aqui, "relatorios");
 const LARGURAS = [320, 360, 390, 414, 768, 1024, 1280, 1440];
 const META = 90;
-const ETAPAS = ["contraste", "responsividade", "lighthouse"];
+const ETAPAS = ["contraste", "responsividade", "links", "sintaxe", "lighthouse"];
 const etapas = process.argv.slice(2).length ? process.argv.slice(2) : ETAPAS;
 if (etapas.some((e) => !ETAPAS.includes(e))) throw new Error(`Etapas válidas: ${ETAPAS.join(", ")}`);
 const TIPOS = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp", ".jpg": "image/jpeg", ".woff2": "font/woff2" };
@@ -121,6 +121,90 @@ async function responsividade(browser) {
   linhas.push("");
 }
 
+async function links() {
+  linhas.push("## Links", "");
+  const cache = new Map();
+  const status = async (url) => {
+    if (!cache.has(url)) {
+      const pedir = (method) => fetch(url, { method, redirect: "follow", signal: AbortSignal.timeout(20000), headers: { "user-agent": "Uniavan-LinkAudit/1.0" } });
+      cache.set(url, (async () => {
+        try {
+          let r = await pedir("HEAD");
+          if (r.status >= 400) r = await pedir("GET");
+          return /accounts\.google\.com/.test(r.url) ? "exige login" : r.status;
+        } catch (error) {
+          return error.cause?.code || error.message;
+        }
+      })());
+    }
+    return cache.get(url);
+  };
+
+  for (const [nome, arquivo] of paginas) {
+    const html = await readFile(join(raiz, arquivo), "utf8");
+    const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
+    const semPreconnect = html.replace(/<link[^>]+rel="preconnect"[^>]*>/g, "");
+    // inclui os endereços carregados por script (atribuição a .href)
+    const refs = new Set([...semPreconnect.matchAll(/(?:\s(?:href|src)="|\.href\s*=\s*["'])([^"']+)["']/g)].map((m) => m[1].replace(/&amp;/g, "&")));
+    const problemas = [];
+    for (const ref of refs) {
+      if (ref === "#") problemas.push('link vazio (href="#")');
+      else if (ref.startsWith("#")) { if (!ids.has(ref.slice(1))) problemas.push(`âncora sem destino: ${ref}`); }
+      else if (ref.startsWith("mailto:")) { if (!/^mailto:[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(ref)) problemas.push(`e-mail inválido: ${ref}`); }
+      else if (ref.startsWith("tel:")) { if (!/^tel:\+?\d{8,15}$/.test(ref)) problemas.push(`telefone inválido: ${ref}`); }
+      else if (!ref.startsWith("data:")) {
+        const r = await status(new URL(ref, `${base}/${arquivo}`).href);
+        if (r !== 200) problemas.push(`${ref}: ${r}`);
+      }
+    }
+    registrar("links", nome, problemas, `${refs.size} endereço(s)`);
+  }
+
+  for (const doc of ["README.md", "AGENTS.md", "CLAUDE.md"]) {
+    const texto = await readFile(join(raiz, doc), "utf8");
+    const problemas = [];
+    for (const [, ref] of texto.matchAll(/\]\(([^)\s]+)\)/g)) {
+      const alvo = /^https?:/.test(ref) ? ref : new URL(ref.split("#")[0], `${base}/${doc}`).href;
+      const r = await status(alvo);
+      if (r !== 200) problemas.push(`${ref}: ${r}`);
+    }
+    registrar("links", doc, problemas);
+  }
+  linhas.push("");
+}
+
+async function sintaxe() {
+  linhas.push("## Sintaxe", "");
+  const modulo = (...partes) => join(aqui, "node_modules", ...partes);
+  const exec = async (nome, args) => {
+    try {
+      await run(process.execPath, args, { cwd: raiz, maxBuffer: 1 << 24 });
+      registrar("sintaxe", nome, []);
+    } catch (error) {
+      registrar("sintaxe", nome, `${error.stdout || ""}${error.stderr || ""}`.trim().split("\n").filter(Boolean).slice(0, 40));
+    }
+  };
+  const arquivos = paginas.map(([, a]) => a);
+  await exec("HTML (html-validate)", [modulo("html-validate", "bin", "html-validate.mjs"), "--config", "ferramentas/.htmlvalidate.json", ...arquivos]);
+  await exec("CSS (stylelint)", [modulo("stylelint", "bin", "stylelint.mjs"), "--config", "ferramentas/.stylelintrc.json", "comum/comum.css", "nucleo/assets/css/nucleos.css"]);
+  await exec("JavaScript dos testes (ESLint)", [modulo("eslint", "bin", "eslint.js"), "--config", "ferramentas/eslint.config.mjs", "ferramentas/rodar.mjs", "ferramentas/auditar-contraste.mjs"]);
+  for (const pasta of ["nucleo/assets/js", "conteudo/assets/js"]) {
+    for (const js of await readdir(join(raiz, pasta))) await exec(`JavaScript ${pasta}/${js}`, ["--check", `${pasta}/${js}`]);
+  }
+  for (const arquivo of arquivos) {
+    const html = await readFile(join(raiz, arquivo), "utf8");
+    const regras = [
+      [/<!--/, "comentário HTML"],
+      [/console\.(log|debug|info)|debugger/, "console/debugger"],
+      [/\son[a-z]+="/, "evento inline (onclick, onload...)"],
+      [/cdn\.tailwindcss|jquery/i, "dependência proibida"],
+      [/<a(?![^>]*rel="[^"]*noopener)[^>]*target="_blank"/, 'target="_blank" sem rel="noopener"'],
+    ];
+    registrar("sintaxe", `regras do projeto em ${arquivo}`, regras.filter(([re]) => re.test(html)).map(([, texto]) => texto));
+  }
+  linhas.push("");
+}
+
 async function lighthouse() {
   linhas.push("## Lighthouse", "", `Meta: ${META} ou mais nas 4 categorias (mediana de 3 execuções).`, "");
   const cli = join(aqui, "node_modules", "lighthouse", "cli", "index.js");
@@ -158,7 +242,7 @@ async function lighthouse() {
 }
 
 const browser = await abrirChrome();
-for (const etapa of etapas) await { contraste, responsividade, lighthouse }[etapa](browser);
+for (const etapa of etapas) await { contraste, responsividade, links, sintaxe, lighthouse }[etapa](browser);
 await browser.close();
 server.close();
 

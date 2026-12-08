@@ -6,11 +6,18 @@
     "test": "node rodar.mjs",
     "contraste": "node rodar.mjs contraste",
     "responsividade": "node rodar.mjs responsividade",
-    "lighthouse": "node rodar.mjs lighthouse"
+    "lighthouse": "node rodar.mjs lighthouse",
+    "links": "node rodar.mjs links",
+    "sintaxe": "node rodar.mjs sintaxe"
   },
   "devDependencies": {
+    "@eslint/js": "^9.39.5",
     "axe-core": "^4.14.1",
+    "eslint": "^9.39.5",
+    "globals": "^15.15.0",
+    "html-validate": "^9.7.2",
     "lighthouse": "^12.8.2",
-    "playwright-core": "^1.65.1"
+    "playwright-core": "^1.65.1",
+    "stylelint": "^16.26.1"
   }
 }
