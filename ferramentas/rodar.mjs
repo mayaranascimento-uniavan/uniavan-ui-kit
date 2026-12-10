@@ -1,6 +1,6 @@
 // Bateria de testes do UI Kit: contraste, responsividade, links, sintaxe e Lighthouse.
 // Uso: npm test   |   node rodar.mjs [contraste] [responsividade] [links] [sintaxe] [lighthouse]
-// Páginas testadas: index, mapa e todo .html em nucleo/ e conteudo/.
+// Páginas testadas: index, mapa, todo .html em nucleo/ e conteudo/ e o site de tutoriais (menos os modelos "_*.html").
 import { createServer } from "node:http";
 import { readFile, writeFile, mkdir, readdir } from "node:fs/promises";
 import { join, extname, dirname, normalize, sep } from "node:path";
@@ -24,6 +24,11 @@ const paginas = ["index", "mapa"].map((nome) => [nome, `${nome}.html`]);
 for (const versao of ["nucleo", "conteudo"]) {
   for (const arquivo of await readdir(join(raiz, versao))) {
     if (arquivo.endsWith(".html")) paginas.push([`${versao}-${arquivo.slice(0, -5)}`, `${versao}/${arquivo}`]);
+  }
+}
+for (const pasta of ["tutoriais", "tutoriais/tutoriais"]) {
+  for (const arquivo of await readdir(join(raiz, pasta))) {
+    if (arquivo.endsWith(".html") && !arquivo.startsWith("_")) paginas.push([`${pasta.replace("/", "-")}-${arquivo.slice(0, -5)}`, `${pasta}/${arquivo}`]);
   }
 }
 

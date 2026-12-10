@@ -1,0 +1,6 @@
+uniavan-ui-kit (versão Conteúdo)
+https://github.com/mayaranascimento-uniavan/uniavan-ui-kit
+commit 42047ed219fe47e415ceaefcf89300bafae12ad9 (2026-12-08)
+Copiados sem alteração: conteudo/assets/{css,fonts,js,img/logo-uniavan-branco.webp} e comum/comum.css.
+Ajustes do site ficam em css/tutoriais.css e js/tutoriais.js.
+Também: img/u-icon.svg (ícone do site, de uniavan.edu.br/wp-content/uploads/2022/07/u-icon.svg).

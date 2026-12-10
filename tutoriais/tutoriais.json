@@ -1,0 +1,50 @@
+[
+  {
+    "arquivo": "notas-estagio-tcc.html",
+    "titulo": "Como lançar a nota de Estágio e TCC no EPS",
+    "resumo": "Aprovar o relatório final e lançar a nota do aluno em Arquivos TCC e Atividades de Estágio.",
+    "publico": "Professores",
+    "sistema": "EPS",
+    "atualizado": "08/12/2026"
+  },
+  {
+    "arquivo": "funcionalidades-professor.html",
+    "titulo": "Principais funcionalidades do EPS para professores",
+    "resumo": "Encontrar a sua turma em Professor Tutor / Turmas e entender cada cartão: conteúdo, mensagens, encontros, materiais, atividades e relatório.",
+    "publico": "Professores",
+    "sistema": "EPS",
+    "atualizado": "10/12/2026"
+  },
+  {
+    "arquivo": "criacao-ap.html",
+    "titulo": "Como criar e avaliar uma AP (Atividade Prática) no EPS",
+    "resumo": "Criar a AP em Atividades / AP, escrever o enunciado, anexar arquivos, notificar os alunos e lançar a nota do envio.",
+    "publico": "Professores",
+    "sistema": "EPS",
+    "atualizado": "10/12/2026"
+  },
+  {
+    "arquivo": "simular-aluno.html",
+    "titulo": "Como simular o usuário do aluno no EPS",
+    "resumo": "Abrir o Ambiente Virtual do Aluno como o próprio aluno, pelo link de acesso em Admin > Pessoas > Usuários.",
+    "publico": "Gestores",
+    "sistema": "EPS",
+    "atualizado": "10/12/2026"
+  },
+  {
+    "arquivo": "avaliacoes-supervisionadas.html",
+    "titulo": "Avaliações Supervisionadas: token, horários e folha de agendamentos",
+    "resumo": "Ver o token do dia, liberar horários e vagas no calendário e imprimir a ata de agendamentos do dia.",
+    "publico": "Gestores",
+    "sistema": "EPS",
+    "atualizado": "10/12/2026"
+  },
+  {
+    "arquivo": "rda-mensagens-whatsapp.html",
+    "titulo": "RDA: como enviar mensagens aos alunos ou obter o WhatsApp",
+    "resumo": "Gerar a relação de alunos por probabilidade de evasão, baixar os números de WhatsApp e notificar por e-mail.",
+    "publico": "Gestores",
+    "sistema": "EPS",
+    "atualizado": "10/12/2026"
+  }
+]

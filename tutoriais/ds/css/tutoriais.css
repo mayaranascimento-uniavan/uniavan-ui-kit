@@ -1,0 +1,145 @@
+/* Tutoriais site: page-level layout on top of the Uniavan UI kit (versão Conteúdo).
+   Only tokens from inicio.min.css / comum.css; every text pair checked for 7:1 (AAA). */
+
+/* Home: search, filters, list */
+.tu-barra{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:12px}
+.tu-rotulo{flex-basis:100%;font-weight:700;color:#39027c}
+.tu-busca{flex:1 1 280px;min-width:0;min-height:48px;padding:0 16px;font:inherit;color:var(--text-body-l);
+ background:#fff;border:1px solid #767676;border-radius:var(--md-shape-sm)}
+.tu-busca::placeholder{color:#595959}
+.tu-busca:focus-visible{outline:3px solid #39027c;outline-offset:2px}
+.tu-filtros{display:flex;flex-wrap:wrap;gap:8px}
+.tu-filtros button{min-height:44px;padding:0 20px;font:inherit;font-weight:600;color:#39027c;background:#fff;
+ border:1px solid #39027c;border-radius:var(--radius-btn);cursor:pointer}
+.tu-filtros button[aria-pressed="true"]{background:#39027c;color:#fff}
+.tu-filtros button:focus-visible{outline:3px solid #39027c;outline-offset:2px}
+.tu-contagem{margin:0 0 20px;color:var(--text-muted-l);font-size:.9rem}
+.gp-conteudo .gp-grid.tu-grade{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.gp-card.tu-item{position:relative;display:flex;flex-direction:column;gap:8px;transition:box-shadow .2s,transform .2s}
+.gp-card.tu-item[hidden]{display:none}
+.tu-item h3{margin:0;font-size:1.15rem;line-height:1.3}
+.tu-item h3 a{color:var(--title-l);text-decoration:none}
+.tu-item h3 a::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.tu-item:hover{box-shadow:var(--float-l-hover);transform:translateY(-2px)}
+.tu-item:hover h3 a{text-decoration:underline;text-underline-offset:3px}
+.tu-item:focus-within{outline:3px solid #39027c;outline-offset:3px}
+.tu-item h3 a:focus-visible{outline:none}
+.tu-meta{margin:0;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#39027c}
+.tu-item p{margin:0}
+.tu-rodape{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin-top:auto;
+ padding-top:12px;border-top:1px solid var(--border-l);font-size:.875rem}
+.tu-ir{font-weight:700;color:#39027c}
+.tu-aviso{display:none;margin:0 0 24px;padding:16px 20px;background:#fff;border-left:4px solid #8c1d18;
+ border-radius:var(--md-shape-sm);color:#8c1d18;font-weight:600}
+
+/* Tutorial pages */
+.tu-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tu-atalhos{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0}
+.tu-atalhos a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #39027c;
+ border-radius:var(--radius-btn);background:#fff;color:#39027c;font-weight:600;text-decoration:none}
+.tu-atalhos a:hover{background:#39027c;color:#fff}
+.tu-resumo ol{margin:0;padding-left:20px}
+.tu-resumo li{margin:6px 0}
+.tu-parte{padding-bottom:8px;border-bottom:3px solid #39027c;scroll-margin-top:16px}
+.gp-sec [id]{scroll-margin-top:16px}
+.tu-passo{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px}
+.gp-card.tu-passo{margin:0 0 20px}
+.tu-passo>div{min-width:0}
+.tu-num{width:44px;height:44px;border-radius:50%;background:#39027c;color:#fff;font-weight:700;display:flex;
+ align-items:center;justify-content:center;flex:none}
+.tu-passo h3{margin:6px 0 8px;line-height:1.3}
+.tu-passo p{margin:0 0 12px}
+.tu-passo ul{margin:0 0 12px;padding-left:20px}
+.tu-passo li{margin:4px 0}
+.tu-passo p,.tu-passo li,.tu-resumo li{overflow-wrap:anywhere}
+.tu-nota{padding:12px 16px;background:#f3f3f3;border-left:4px solid #39027c;border-radius:var(--md-shape-xs)}
+
+/* Screenshots */
+.tu-figura{margin:16px 0 0}
+.tu-quadro{background:#f3f3f3;border-radius:var(--md-shape-md);padding:36px 18px 40px 44px}
+.tu-print{position:relative}
+.tu-print.tu-estreito{max-width:420px;margin:0 auto}
+.tu-print.tu-fino{max-width:120px;margin:0 auto}
+.tu-print img{display:block;width:100%;height:auto;border:1px solid var(--border-l);border-radius:var(--md-shape-xs);
+ background:#fff;cursor:zoom-in}
+.tu-figura figcaption{display:flex;align-items:flex-start;justify-content:space-between;gap:8px 16px;margin-top:8px;
+ font-size:.875rem;color:var(--text-muted-l)}
+.tu-ampliar{display:inline-flex;align-items:center;gap:6px;flex:none;min-height:44px;margin-top:-6px;padding:0 14px;
+ font:inherit;font-weight:700;color:#39027c;background:#fff;border:1px solid #39027c;border-radius:var(--radius-btn);cursor:pointer}
+.tu-ampliar:hover{background:#39027c;color:#fff}
+.tu-ampliar:focus-visible{outline:3px solid #39027c;outline-offset:2px}
+.tu-ampliar svg{width:18px;height:18px;flex:none}
+/* Red frames are decorative; the numbered badge carries text, so it uses a darker red (7.86:1 on white text). */
+.tu-marca{position:absolute;border:3px solid #e1251b;border-radius:6px;pointer-events:none}
+.tu-marca b{position:absolute;width:26px;height:26px;border-radius:50%;background:#a3150f;color:#fff;font-size:14px;
+ display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tu-marca b.l{left:-36px;top:50%;transform:translateY(-50%)}
+.tu-marca b.t{top:-33px;left:50%;transform:translateX(-50%)}
+.tu-marca b.b{bottom:-33px;left:50%;transform:translateX(-50%)}
+.tu-marca b.bl{bottom:-33px;left:0}
+
+/* Common questions */
+.tu-tabela{width:100%;border-collapse:collapse;font-size:.95rem}
+.tu-tabela th,.tu-tabela td{padding:12px 8px;border-bottom:1px solid var(--border-l);text-align:left;vertical-align:top}
+.tu-tabela th{color:var(--title-l)}
+.tu-tabela td:first-child{width:36%;font-weight:600;color:var(--title-l)}
+.tu-tabela tr:last-child td{border-bottom:0}
+.tu-tabela a{color:#39027c}
+
+/* Screenshot viewer */
+.tu-zoom{display:none;position:fixed;inset:0;z-index:3000;flex-direction:column;background:rgba(26,0,51,.95)}
+.tu-zoom.aberto{display:flex}
+.tu-zoom__barra{display:flex;align-items:center;gap:12px;padding:8px 12px 8px 16px;background:#1a0033;color:#fff;
+ border-bottom:1px solid rgba(255,255,255,.2)}
+.tu-zoom__texto{flex:1;min-width:0}
+.tu-zoom__legenda{margin:0;max-height:4.2em;overflow:auto;color:#fff;font-size:.9rem;line-height:1.4}
+.tu-zoom__dica{margin:2px 0 0;color:#e4d9ff;font-size:.8rem}
+.tu-zoom__fechar{display:inline-flex;align-items:center;gap:6px;flex:none;min-height:44px;padding:0 16px;font:inherit;
+ font-weight:700;color:#fff;background:transparent;border:2px solid #fff;border-radius:var(--radius-btn);cursor:pointer}
+.tu-zoom__fechar:hover{background:#fff;color:#1a0033}
+.tu-zoom__fechar:focus-visible{outline:3px solid #f6e184;outline-offset:2px}
+.tu-zoom__area{flex:1;overflow:auto;overscroll-behavior:contain;padding:44px 24px 48px 48px;cursor:zoom-out}
+.tu-zoom__print{position:relative;margin:0 auto;cursor:default}
+.tu-zoom__print img{display:block;width:100%;height:auto;border-radius:6px;background:#fff}
+body.tu-sem-rolagem{overflow:hidden}
+
+/* Tablet */
+@media (max-width:900px){
+ .tu-quadro{padding:32px 12px 36px 38px}
+}
+
+/* Phone */
+@media (max-width:640px){
+ .gp-conteudo .gp-sec{padding-top:32px}
+ .gp-card.tu-passo,.gp-card.tu-resumo{padding:18px 16px}
+ .tu-passo{display:block}
+ .tu-passo::after{content:"";display:table;clear:both}
+ .tu-num{float:left;width:36px;height:36px;margin:0 12px 6px 0;font-size:.95rem}
+ .tu-passo h3{margin:5px 0 12px;font-size:1.1rem}
+ .tu-passo>div>h3~*{clear:left}
+ .tu-figura{margin-left:-8px;margin-right:-8px}
+ .tu-quadro{padding:28px 8px 30px 30px}
+ .tu-marca{border-width:2px}
+ .tu-marca b{width:22px;height:22px;font-size:12px}
+ .tu-marca b.l{left:-28px}
+ .tu-marca b.t{top:-27px}
+ .tu-marca b.b{bottom:-27px}
+ .tu-marca b.bl{bottom:-27px}
+ .tu-figura figcaption{flex-direction:column;align-items:stretch}
+ .tu-ampliar{justify-content:center;margin-top:0}
+ .tu-tabela thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .tu-tabela,.tu-tabela tbody,.tu-tabela tr,.tu-tabela td{display:block;width:auto}
+ .tu-tabela tr{padding:12px 0;border-bottom:1px solid var(--border-l)}
+ .tu-tabela tr:last-child{border-bottom:0}
+ .tu-tabela td{padding:0;border:0}
+ .tu-tabela td:first-child{width:auto;margin-bottom:4px}
+ .tu-zoom__area{padding:36px 16px 40px 40px}
+ .tu-zoom__fechar span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+}
+
+@media (prefers-reduced-motion:reduce){.gp-card.tu-item{transition:none}.tu-item:hover{transform:none}}
+@media print{
+ .tu-ampliar,.tu-zoom,.tu-atalhos,.gp-hero .gp-btn{display:none!important}
+ .gp-card.tu-passo,.tu-figura{break-inside:avoid}
+ .tu-quadro{background:none}
+}

@@ -1,0 +1,62 @@
+/* Paleta auditada + cabeçalho e rodapé (não existem no design-system.html). Auditoria: node ferramentas/auditar-contraste.mjs */
+.gp-nucleo{--gp-bar:#00331a;--gp-on-bar:#ffffff;--gp-on-bar-muted:#d8f5c8;--gp-line:#86efac;--gp-focus:#f6e184}
+.gp-conteudo{--gp-bar:#1a0033;--gp-on-bar:#ffffff;--gp-on-bar-muted:#e4d9ff;--gp-line:#b79cff;--gp-focus:#f6e184}
+
+.gp-skip{position:absolute;left:-9999px}
+.gp-skip:focus{left:8px;top:8px;z-index:2000;background:#fff;color:#111827;padding:12px 16px;border-radius:8px}
+
+.gp-header{background:var(--gp-bar);color:var(--gp-on-bar);font-family:Roboto,Arial,sans-serif}
+.gp-header__inner,.gp-footer__inner{max-width:72rem;margin:0 auto;padding-left:clamp(16px,4vw,32px);padding-right:clamp(16px,4vw,32px)}
+.gp-header__inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;min-height:72px}
+/* anula o menu fixo que o inicio.css aplica a todo <nav> */
+.gp-header nav{position:static;display:block;height:auto;padding:0;background:none;box-shadow:none;backdrop-filter:none;transition:none}
+.gp-header img,.gp-footer img{display:block;width:120px;height:49px}
+.gp-header ul{display:flex;flex-wrap:wrap;gap:4px 24px;list-style:none;margin:0;padding:0}
+.gp-header ul a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:var(--gp-on-bar);font-weight:500;text-decoration:none}
+.gp-header ul a:hover,.gp-header ul a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+
+.gp-footer{background:var(--gp-bar);color:var(--gp-on-bar-muted);border-top:4px solid var(--gp-line);font:400 .875rem/1.6 Roboto,Arial,sans-serif;text-align:left}
+.gp-footer__inner{display:grid;gap:16px;padding-top:40px;padding-bottom:32px}
+.gp-footer p{margin:0;color:inherit;max-width:none;font-size:inherit}
+.gp-footer ul{display:flex;flex-wrap:wrap;gap:0 24px;list-style:none;margin:0;padding:0}
+.gp-footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--gp-on-bar);text-decoration:underline;text-underline-offset:3px}
+.gp-footer__legal{border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.gp-header a:focus-visible,.gp-footer a:focus-visible{outline:3px solid var(--gp-focus);outline-offset:2px}
+
+/* Ajustes de contraste (AAA) sobre os CSS originais */
+.gp-nucleo .unv-nucleos{--unv-primary:#005c29;--unv-muted:#374151;--unv-subtle:#374151}
+.gp-nucleo .unv-nucleos .ds-callout--warning .ds-callout__text{color:#78350f}
+.gp-nucleo .unv-nucleos .ds-code__copy{min-height:44px}
+body.gp-conteudo{--ua-gold-warning:#f6e184;--text-muted-l:#454545;--ua-green-btn:#1d5c1b}
+
+/* Layout da versão conteúdo (o header acima não usa <nav> para não herdar o menu fixo do inicio.css) */
+.gp-conteudo .gp-wrap{max-width:72rem;margin:0 auto;padding-left:var(--ua-gutter);padding-right:var(--ua-gutter)}
+body.gp-conteudo [class*="ua-consent"] button{min-height:44px}
+.gp-hero{background:#1a0033;color:#fff;padding:var(--ua-section-y) 0}
+.gp-hero h1{color:#fff;font-size:clamp(2rem,5vw,3.25rem);margin:8px 0 16px}
+.gp-eyebrow{color:#f6e184;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
+.gp-btn{display:inline-flex;align-items:center;min-height:44px;margin-top:24px;padding:0 24px;border-radius:var(--radius-btn);background:var(--ua-green-btn);color:#fff;font-weight:700;text-decoration:none}
+.gp-conteudo .gp-sec{padding-top:48px;padding-bottom:16px}
+.gp-sec h2{color:var(--title-l);margin-bottom:16px}
+.gp-sec>p>a{color:#39027c}
+.gp-muted{color:var(--text-muted-l)}
+.gp-conteudo .gp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;list-style:none;padding:0 0 32px}
+.gp-card{background:#fff;border:1px solid var(--border-l);border-radius:var(--radius-ua);padding:24px;box-shadow:var(--shadow-l)}
+.gp-card h3{color:var(--title-l);margin-bottom:8px}
+.gp-btn:focus-visible,.gp-sec a:focus-visible{outline:3px solid #39027c;outline-offset:2px}
+.gp-hero .gp-btn:focus-visible{outline-color:#f6e184}
+/* Mapa de links (mapa.html): estrutura do modelo de núcleo + busca e cartões */
+.gp-mapa{margin:0}
+.gp-mapa [hidden]{display:none!important}
+.mapa-busca{margin-bottom:16px}
+.mapa-busca label{display:block;margin-bottom:8px;font-weight:700;color:#004d25}
+.mapa-busca input{box-sizing:border-box;width:100%;min-height:52px;padding:0 20px;border:2px solid #005c29;border-radius:9999px;background:#fff;color:#1f2933;font:inherit}
+.mapa-busca p{margin:8px 0 0;min-height:1.5em;color:#4b5563}
+.gp-mapa .unv-nucleos .mapa-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px;list-style:none;margin:0;padding:0}
+.gp-mapa .unv-nucleos .mapa-lista li{margin:0;padding:0}
+.gp-mapa .unv-nucleos .mapa-lista a{box-sizing:border-box;display:block;height:100%;min-height:44px;padding:12px 16px;border:1px solid #e2e8e5;border-radius:12px;background:#f5f7f6;color:#005c29;font-weight:700;text-decoration:none}
+.gp-mapa .unv-nucleos .mapa-lista a:hover{text-decoration:underline}
+.gp-mapa .unv-nucleos .mapa-lista span{display:block;color:#4b5563;font-size:.8125rem;font-weight:400;overflow-wrap:anywhere}
+.mapa-busca input:focus-visible,.gp-mapa .unv-nucleos .mapa-lista a:focus-visible{outline:3px solid #005c29;outline-offset:2px}
+
+@media print{.gp-header,.gp-skip{display:none}.gp-footer{background:#fff;color:#000}.gp-footer a{color:#000}}
