@@ -46,6 +46,14 @@ Continuam listadas no mapa de links até serem publicadas ou retiradas.
 
 O "Link para inscrição" era o formulário da Semana de Iniciação Científica (SIC), do NPC, que exige login no e-mail. Foi removido do modelo deste repositório. Não é um erro na página publicada do NPC.
 
+## Reprovações conhecidas na bateria de testes
+
+| Página | Etapa | Situação |
+| --- | --- | --- |
+| `tutoriais/` (página inicial e os 6 tutoriais) | Lighthouse, SEO 63 (celular e desktop) | **Exceção intencional.** As páginas são de uso interno e têm `<meta name="robots" content="noindex, nofollow">` para não aparecer no Google. O único item reprovado é "página bloqueada para indexação". Não retire o `noindex`. |
+| `index.html` | Lighthouse, desempenho no celular 87 | já existia antes dos tutoriais (verificação de 10/12/2026) |
+| `nucleo/exemplo.html` | Lighthouse, desempenho no celular 80 | já existia antes dos tutoriais (verificação de 10/12/2026) |
+
 ## Pendências de publicação
 
 Não há endereço publicado confirmado para INOVA, Sala de Imprensa e Destaque Acadêmico.
